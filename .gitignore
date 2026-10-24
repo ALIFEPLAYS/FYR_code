@@ -1,0 +1,22 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+LCA/outputs/
+MILP/results/
+electricity/outputs/
+mAb_SupplyChain_model/results/
+run_logs/
+.vscode/
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+~$*
+**/~$*
+.env
+.env.*
+!.env.example
+
+# Locally supplied/generated LCA factors: review redistribution rights separately.
+electricity/input_data/current_canonical_lca*.xlsx
+SuperPro_Reports_Data_Extraction/plastic_composition/brightway_lca_results.xlsx
+SuperPro_Reports_Data_Extraction/plastic_composition/superpro_output_waste_lca_defensible.xlsx

@@ -1,0 +1,25 @@
+neso_type,neso_subtype,ecoinvent_code,activity_name,location,mapping_status
+Biomass,Biomass,d5cc81bd5922b1dd0c4e223de4d5c975,"heat and power co-generation, wood chips, 6667 kW, state-of-the-art 2014",GB,proxy_biomass_fuel
+Biomass,Biomass CHP,d5cc81bd5922b1dd0c4e223de4d5c975,"heat and power co-generation, wood chips, 6667 kW, state-of-the-art 2014",GB,proxy_biomass_fuel
+CCS Biomass,CCS Biomass,d5cc81bd5922b1dd0c4e223de4d5c975,"heat and power co-generation, wood chips, 6667 kW, state-of-the-art 2014",GB,proxy_no_capture
+CCS Gas,CCS Gas,3b4a0a618d416003adea94e478a18ba6,"electricity production, natural gas, combined cycle power plant",GB,proxy_no_capture
+Gas,CCGT,3b4a0a618d416003adea94e478a18ba6,"electricity production, natural gas, combined cycle power plant",GB,exact_technology
+Gas,Gas CHP,282919702cec5bccaec0323cbb02e2ed,"heat and power co-generation, natural gas, combined cycle power plant, 400MW electrical",GB,exact_technology
+Gas,Gas CCGT CHP,282919702cec5bccaec0323cbb02e2ed,"heat and power co-generation, natural gas, combined cycle power plant, 400MW electrical",GB,proxy_ccgt_chp
+Gas,Gas Reciprocating Engines,affbf6777cf87bb39778aa4a2bef90a1,"electricity production, natural gas, conventional power plant",GB,proxy_engine
+Gas,OCGT,affbf6777cf87bb39778aa4a2bef90a1,"electricity production, natural gas, conventional power plant",GB,proxy_ocgt
+Hydro,Hydro,e693da92aa0f06c780f9933048f7ec1c,"electricity production, hydro, run-of-river",GB,proxy_hydro_mix
+Hydrogen,Hydrogen,3b4a0a618d416003adea94e478a18ba6,"electricity production, natural gas, combined cycle power plant",GB,proxy_hydrogen_unavailable
+Hydrogen,Hydrogen CHP,3b4a0a618d416003adea94e478a18ba6,"electricity production, natural gas, combined cycle power plant",GB,proxy_hydrogen_unavailable
+Hydrogen,Hydrogen Peaking,affbf6777cf87bb39778aa4a2bef90a1,"electricity production, natural gas, conventional power plant",GB,proxy_hydrogen_unavailable
+Nuclear,Nuclear - Large,00a29be6eb564a55327a4bb23eb5e3b5,"electricity production, nuclear, pressure water reactor",GB,proxy_nuclear_mix
+Nuclear,Nuclear - Small,00a29be6eb564a55327a4bb23eb5e3b5,"electricity production, nuclear, pressure water reactor",GB,proxy_small_reactor_unavailable
+Offshore Wind,Offshore Wind,7dee0c65cba8a624395da060c34bac04,"electricity production, wind, 1-3MW turbine, offshore",GB,exact_technology
+Onshore Wind,Onshore Wind,da3a498dbb48d99f9c8051ae0d8a6f5f,"electricity production, wind, 1-3MW turbine, onshore",GB,canonical_wind_activity
+Other Renewable,Geothermal CHP,74b295f7d33f084585bb7161105ededf,"electricity production, deep geothermal",GB,proxy_no_chp_heat_allocation
+Other Renewable,Marine,e693da92aa0f06c780f9933048f7ec1c,"electricity production, hydro, run-of-river",GB,proxy_marine_unavailable
+Other Thermal,Diesel,81d46dde522eeafd94a5ff87687f624b,"electricity production, oil",GB,proxy_diesel
+Other Thermal,Fuel Oil,81d46dde522eeafd94a5ff87687f624b,"electricity production, oil",GB,proxy_fuel_oil
+Solar PV,Solar PV,eabd4f6609bcfeb9c5db66e69c7c6960,"electricity production, photovoltaic, 570kWp open ground installation, multi-Si",GB,proxy_pv_mix
+Waste,Waste,d193e56ff8aa83e84689af726e99af65,"electricity, from municipal waste incineration to generic market for electricity, medium voltage",GB,proxy_waste_mix
+Waste,Waste CHP,d193e56ff8aa83e84689af726e99af65,"electricity, from municipal waste incineration to generic market for electricity, medium voltage",GB,proxy_no_chp_heat_allocation
