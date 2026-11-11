@@ -8,16 +8,27 @@ The ecoinvent database is stored separately in the local Brightway data director
 
 This folder contains the numerical workflows for the mAb supply-chain model, SuperPro extraction, Brightway LCA, industrial-symbiosis MILP, and prospective electricity cases. The Python scripts in `LCA/`, `MILP/`, and `electricity/` write data tables and workbooks. They do not create figures.
 
-## Layout
+## Project folders
 
-| Directory | Role |
+The folders are numbered in workflow order. Start with `01_SuperPro` and `02_LCA`; the modelling and assessment modules follow. Each module retains its existing code, inputs, results and README.
+
+| Folder | Contents |
 | --- | --- |
-| `SuperPro_Reports_Data_Extraction/` | Supplied raw reports, extraction notebooks, and processed workbooks |
-| `mAb_SupplyChain_model/` | Supplied upstream network model and its CSV result |
-| `parameters/` | Supplied parameter and scenario JSON files |
-| `LCA/` | Processed inventory and Brightway route-factor calculations |
-| `MILP/` | Central optimisation and numerical analyses |
-| `electricity/` | Annual prospective calculations |
+| `01_SuperPro/` | Raw SuperPro reports, extraction notebooks, processed datasets and plastic composition |
+| `02_LCA/` | Brightway LCA pipeline and environmental factor outputs |
+| `03_mAb_Supply_Chain/` | Manufacturing and distribution supply-chain model |
+| `04_Industrial_Symbiosis_MILP/` | Industrial-symbiosis optimisation, analyses and results |
+| `05_Joint_MILP/` | Combined supply-chain and industrial-symbiosis model and results |
+| `06_Electricity/` | Electricity scenarios, source inputs and prospective calculations |
+| `07_PB/` | Planetary-boundary assessment code, datasets, tests, results and review |
+| `08_Parameters/` | Shared configuration and scenario JSON files |
+| `09_Documentation/` | Research papers, analysis reports, research notes, guides and folder map |
+| `10_Run_Logs/` | Workflow execution logs |
+| `11_Collaboration/` | Existing Alfie collaboration checkout, kept separate from the main models |
+
+Keep `run_all.py`, `run_all.command`, `requirements.txt` and this README at the project root for easy access. The existing Python environment remains in `.venv`.
+
+**Existing paths continue to work.** Previous names such as `LCA/`, `MILP/` and `PB/` are relative compatibility links to the numbered folders. VS Code hides those links, the environment and caches to keep Explorer tidy. Existing imports, notebook references and run commands can continue using their original paths. The folder move did not change model equations or scientific data. See `09_Documentation/05_Project_Structure/folder_map.json` for the complete mapping.
 
 The runner reads the supplied raw reports, electricity inputs, and reviewed workbooks directly. The LCA runner accepts explicit workbook paths because the paths in `parameters/lca_parameters.json` refer to an earlier folder layout. Scenario and LCA parameter changes made for this submission are described below; they should be reviewed as study assumptions.
 

@@ -1,0 +1,27 @@
+{
+    "python-envs.defaultEnvManager": "ms-python.python:conda",
+    "python-envs.defaultPackageManager": "ms-python.python:conda",
+    "files.exclude": {
+        "SuperPro_Reports_Data_Extraction": true,
+        "LCA": true,
+        "mAb_SupplyChain_model": true,
+        "MILP": true,
+        "Joint_MILP": true,
+        "electricity": true,
+        "PB": true,
+        "parameters": true,
+        "Report": true,
+        "reports": true,
+        "research_notes": true,
+        "mAb_Supply_Chain_MILP_Guide.md": true,
+        "THESIS_CHANGE_RECORD.md": true,
+        "run_logs": true,
+        "ALIFEPLAYS_FYR_code": true,
+        "**/__pycache__": true,
+        "**/.DS_Store": true,
+        ".venv": true,
+        ".vscode": true,
+        "**/.runtime": true
+    },
+    "explorer.sortOrder": "default"
+}

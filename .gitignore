@@ -20,3 +20,29 @@ run_logs/
 electricity/input_data/current_canonical_lca*.xlsx
 SuperPro_Reports_Data_Extraction/plastic_composition/brightway_lca_results.xlsx
 SuperPro_Reports_Data_Extraction/plastic_composition/superpro_output_waste_lca_defensible.xlsx
+
+# Separate checkout of Alfie's collaboration repository.
+/ALIFEPLAYS_FYR_code/
+
+# Numbered project folders (same exclusions as legacy paths).
+02_LCA/outputs/
+04_Industrial_Symbiosis_MILP/results/
+06_Electricity/outputs/
+03_mAb_Supply_Chain/results/
+10_Run_Logs/
+06_Electricity/input_data/current_canonical_lca*.xlsx
+01_SuperPro/plastic_composition/brightway_lca_results.xlsx
+01_SuperPro/plastic_composition/superpro_output_waste_lca_defensible.xlsx
+/11_Collaboration/
+
+# Local generated assessments and reference-paper copies.
+/ALIFEPLAYS_FYR_code
+/07_PB/results/
+/07_PB/review/
+/05_Joint_MILP/results/
+/09_Documentation/01_Research_Papers/*.pdf
+/03_mAb_Supply_Chain/*.pdf
+/01_SuperPro/data/interim/superpro_brightway_overall_inventory_review.xlsx
+# Retain a visible logs folder in fresh checkouts without uploading logs.
+/10_Run_Logs/*
+!/10_Run_Logs/README.md
