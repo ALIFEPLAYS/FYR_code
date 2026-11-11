@@ -46,3 +46,8 @@ SuperPro_Reports_Data_Extraction/plastic_composition/superpro_output_waste_lca_d
 # Retain a visible logs folder in fresh checkouts without uploading logs.
 /10_Run_Logs/*
 !/10_Run_Logs/README.md
+
+# Re-include the log directory itself so its placeholder can be tracked.
+!/10_Run_Logs/
+/10_Run_Logs/*
+!/10_Run_Logs/README.md
