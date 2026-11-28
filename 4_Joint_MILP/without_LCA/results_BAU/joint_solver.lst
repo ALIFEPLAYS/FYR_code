@@ -1,0 +1,97 @@
+GAMS 54.6.0  38ab6eeb Oct 14, 2026          WEX-WEI x86 64bit/MS Windows - 11/24/26 15:35:28 Page 1
+G e n e r a l   A l g e b r a i c   M o d e l i n g   S y s t e m
+C o m p i l a t i o n
+
+
+
+
+COMPILATION TIME     =        0.016 SECONDS      2 MB  54.6.0 38ab6eeb WEX-WEI
+GAMS 54.6.0  38ab6eeb Oct 14, 2026          WEX-WEI x86 64bit/MS Windows - 11/24/26 15:35:28 Page 2
+G e n e r a l   A l g e b r a i c   M o d e l i n g   S y s t e m
+Range Statistics    SOLVE GAMS_MODEL Using MIP From line 1591
+
+
+RANGE STATISTICS (ABSOLUTE NON-ZERO FINITE VALUES)
+
+RHS       [min, max] : [ 3.290E+02, 8.000E+02] - Zero values observed as well
+Bound     [min, max] : [ 1.000E+00, 3.547E+07] - Zero values observed as well
+Matrix    [min, max] : [ 3.441E-03, 1.023E+12]
+
+GAMS 54.6.0  38ab6eeb Oct 14, 2026          WEX-WEI x86 64bit/MS Windows - 11/24/26 15:35:28 Page 3
+G e n e r a l   A l g e b r a i c   M o d e l i n g   S y s t e m
+Model Statistics    SOLVE GAMS_MODEL Using MIP From line 1591
+
+
+MODEL STATISTICS
+
+BLOCKS OF EQUATIONS         562     SINGLE EQUATIONS          541
+BLOCKS OF VARIABLES         355     SINGLE VARIABLES          355
+NON ZERO ELEMENTS         1,388     DISCRETE VARIABLES        165
+
+
+GENERATION TIME      =        0.000 SECONDS      3 MB  54.6.0 38ab6eeb WEX-WEI
+GAMS 54.6.0  38ab6eeb Oct 14, 2026          WEX-WEI x86 64bit/MS Windows - 11/24/26 15:35:28 Page 4
+G e n e r a l   A l g e b r a i c   M o d e l i n g   S y s t e m
+Solution Report     SOLVE GAMS_MODEL Using MIP From line 1591
+
+
+               S O L V E      S U M M A R Y
+
+     MODEL   GAMS_MODEL          OBJECTIVE  GAMS_OBJECTIVE
+     TYPE    MIP                 DIRECTION  MINIMIZE
+     SOLVER  CPLEX               FROM LINE  1591
+
+**** SOLVER STATUS     1 Normal Completion
+**** MODEL STATUS      1 Optimal
+**** OBJECTIVE VALUE        480066835.2932
+
+ RESOURCE USAGE, LIMIT          0.407 10000000000.000
+ ITERATION COUNT, LIMIT     24942    2147483647
+*** This solver runs with a demo license. No commercial use.
+--- GMO setup time: 0.00s
+--- Space for names approximately 0.03 Mb
+--- Use option 'names no' to turn use of names off
+--- GMO memory 0.60 Mb (peak 0.60 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.0 link memory 0.01 Mb (peak 0.07 Mb)
+--- Starting Cplex
+
+
+--- MIP status (101): integer optimal solution.
+--- Cplex Time: 0.41sec (det. 137.90 ticks)
+
+
+Proven optimal solution
+MIP Solution:    480066835.293158    (24942 iterations, 9420 nodes)
+
+Best possible:   480066835.293158
+Absolute gap:            0.000000
+Relative gap:            0.000000
+
+
+
+**** REPORT SUMMARY :        0     NONOPT
+                             0 INFEASIBLE
+                             0  UNBOUNDED
+GAMS 54.6.0  38ab6eeb Oct 14, 2026          WEX-WEI x86 64bit/MS Windows - 11/24/26 15:35:28 Page 5
+G e n e r a l   A l g e b r a i c   M o d e l i n g   S y s t e m
+E x e c u t i o n
+
+
+**** REPORT FILE SUMMARY
+
+results C:\UNIWORK\First Term project\FYR_code-main\FYR_code-main\4_Joint_MILP\without_LCA\results_BAU\joint_solution.dat
+statresults C:\UNIWORK\First Term project\FYR_code-main\FYR_code-main\4_Joint_MILP\without_LCA\results_BAU\joint_solutionstat.dat
+
+
+EXECUTION TIME       =        0.422 SECONDS      5 MB  54.6.0 38ab6eeb WEX-WEI
+
+
+USER: GAMS Demo, for EULA and demo limitations see   G260530+0003Cc-GEN
+      https://www.gams.com/latest/docs/UG%5FLicense.html         DC0000
+
+
+**** FILE SUMMARY
+
+Input      C:\UNIWORK\First Term project\FYR_code-main\FYR_code-main\4_Joint_MILP\without_LCA\results_BAU\joint_supply_chain_is.gms
+Output     C:\UNIWORK\First Term project\FYR_code-main\FYR_code-main\4_Joint_MILP\without_LCA\results_BAU\joint_solver.lst

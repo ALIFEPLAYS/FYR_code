@@ -1,0 +1,2561 @@
+$offlisting
+$offdigit
+
+EQUATIONS
+	COST_S1_mAb_
+	capital_riskkk_S1_mAb_
+	transport_cost_cons_S1_
+	manufacturing_cost_cons_S1_mAb_
+	storage_cost_cons_S1_
+	total_capital_cost_constraint_1_S1_mAb_
+	capital_cost_1_j1_S1_mAb_
+	capital_cost_1_j2_S1_mAb_
+	capital_cost_1_j3_S1_mAb_
+	total_operating_cost_1_S1_mAb_
+	total_varlab_cost_S1_mAb_
+	operating_cost_1_j1_S1_mAb_
+	operating_cost_1_j2_S1_mAb_
+	operating_cost_1_j3_S1_mAb_
+	total_operating_storage_cost_1_S1_
+	operating_storage_cost_1_k1_S1_
+	total_freight_cost_1_S1_
+	freight_jk_cost_1_j1_k1_S1_
+	freight_jk_cost_1_j2_k1_S1_
+	freight_jk_cost_1_j3_k1_S1_
+	freight_kl_cost_1_k1_l1_S1_
+	freight_kl_cost_1_k1_l2_S1_
+	freight_kl_cost_1_k1_l3_S1_
+	freight_kl_cost_1_k1_l4_S1_
+	freight_kl_cost_1_k1_l5_S1_
+	existence_1_j1_
+	existence_1_j2_
+	existence_1_j3_
+	usp_scale_selection_1_j1_L_1_S1__hi
+	usp_scale_selection_1_j1_L_2_S1__hi
+	usp_scale_selection_1_j1_L_3_S1__hi
+	usp_scale_selection_1_j1_L_4_S1__hi
+	usp_scale_selection_1_j2_L_1_S1__hi
+	usp_scale_selection_1_j2_L_2_S1__hi
+	usp_scale_selection_1_j2_L_3_S1__hi
+	usp_scale_selection_1_j2_L_4_S1__hi
+	usp_scale_selection_1_j3_L_1_S1__hi
+	usp_scale_selection_1_j3_L_2_S1__hi
+	usp_scale_selection_1_j3_L_3_S1__hi
+	usp_scale_selection_1_j3_L_4_S1__hi
+	dsp_scale_selection_1_j1_L_1_S1__hi
+	dsp_scale_selection_1_j1_L_2_S1__hi
+	dsp_scale_selection_1_j1_L_3_S1__hi
+	dsp_scale_selection_1_j1_L_4_S1__hi
+	dsp_scale_selection_1_j2_L_1_S1__hi
+	dsp_scale_selection_1_j2_L_2_S1__hi
+	dsp_scale_selection_1_j2_L_3_S1__hi
+	dsp_scale_selection_1_j2_L_4_S1__hi
+	dsp_scale_selection_1_j3_L_1_S1__hi
+	dsp_scale_selection_1_j3_L_2_S1__hi
+	dsp_scale_selection_1_j3_L_3_S1__hi
+	dsp_scale_selection_1_j3_L_4_S1__hi
+	ff_scale_selection_1_j1_L_1_S1__hi
+	ff_scale_selection_1_j1_L_2_S1__hi
+	ff_scale_selection_1_j1_L_3_S1__hi
+	ff_scale_selection_1_j1_L_4_S1__hi
+	ff_scale_selection_1_j2_L_1_S1__hi
+	ff_scale_selection_1_j2_L_2_S1__hi
+	ff_scale_selection_1_j2_L_3_S1__hi
+	ff_scale_selection_1_j2_L_4_S1__hi
+	ff_scale_selection_1_j3_L_1_S1__hi
+	ff_scale_selection_1_j3_L_2_S1__hi
+	ff_scale_selection_1_j3_L_3_S1__hi
+	ff_scale_selection_1_j3_L_4_S1__hi
+	degeneracy_usp_1_j1_L_2__hi
+	degeneracy_usp_1_j1_L_3__hi
+	degeneracy_usp_1_j1_L_4__hi
+	degeneracy_usp_1_j2_L_2__hi
+	degeneracy_usp_1_j2_L_3__hi
+	degeneracy_usp_1_j2_L_4__hi
+	degeneracy_usp_1_j3_L_2__hi
+	degeneracy_usp_1_j3_L_3__hi
+	degeneracy_usp_1_j3_L_4__hi
+	degeneracy_dsp_1_j1_L_2__hi
+	degeneracy_dsp_1_j1_L_3__hi
+	degeneracy_dsp_1_j1_L_4__hi
+	degeneracy_dsp_1_j2_L_2__hi
+	degeneracy_dsp_1_j2_L_3__hi
+	degeneracy_dsp_1_j2_L_4__hi
+	degeneracy_dsp_1_j3_L_2__hi
+	degeneracy_dsp_1_j3_L_3__hi
+	degeneracy_dsp_1_j3_L_4__hi
+	degeneracy_ff_1_j1_L_2__hi
+	degeneracy_ff_1_j1_L_3__hi
+	degeneracy_ff_1_j1_L_4__hi
+	degeneracy_ff_1_j2_L_2__hi
+	degeneracy_ff_1_j2_L_3__hi
+	degeneracy_ff_1_j2_L_4__hi
+	degeneracy_ff_1_j3_L_2__hi
+	degeneracy_ff_1_j3_L_3__hi
+	degeneracy_ff_1_j3_L_4__hi
+	production_order_usp_1_j1_L_2_mAb_S1__hi
+	production_order_usp_1_j1_L_3_mAb_S1__hi
+	production_order_usp_1_j1_L_4_mAb_S1__hi
+	production_order_usp_1_j2_L_2_mAb_S1__hi
+	production_order_usp_1_j2_L_3_mAb_S1__hi
+	production_order_usp_1_j2_L_4_mAb_S1__hi
+	production_order_usp_1_j3_L_2_mAb_S1__hi
+	production_order_usp_1_j3_L_3_mAb_S1__hi
+	production_order_usp_1_j3_L_4_mAb_S1__hi
+	production_order_dsp_1_j1_L_2_mAb_S1__hi
+	production_order_dsp_1_j1_L_3_mAb_S1__hi
+	production_order_dsp_1_j1_L_4_mAb_S1__hi
+	production_order_dsp_1_j2_L_2_mAb_S1__hi
+	production_order_dsp_1_j2_L_3_mAb_S1__hi
+	production_order_dsp_1_j2_L_4_mAb_S1__hi
+	production_order_dsp_1_j3_L_2_mAb_S1__hi
+	production_order_dsp_1_j3_L_3_mAb_S1__hi
+	production_order_dsp_1_j3_L_4_mAb_S1__hi
+	production_order_ff_1_j1_L_2_mAb_S1__hi
+	production_order_ff_1_j1_L_3_mAb_S1__hi
+	production_order_ff_1_j1_L_4_mAb_S1__hi
+	production_order_ff_1_j2_L_2_mAb_S1__hi
+	production_order_ff_1_j2_L_3_mAb_S1__hi
+	production_order_ff_1_j2_L_4_mAb_S1__hi
+	production_order_ff_1_j3_L_2_mAb_S1__hi
+	production_order_ff_1_j3_L_3_mAb_S1__hi
+	production_order_ff_1_j3_L_4_mAb_S1__hi
+	usp_product_allocation_1_j1_L_1_mAb__hi
+	usp_product_allocation_1_j1_L_2_mAb__hi
+	usp_product_allocation_1_j1_L_3_mAb__hi
+	usp_product_allocation_1_j1_L_4_mAb__hi
+	usp_product_allocation_1_j2_L_1_mAb__hi
+	usp_product_allocation_1_j2_L_2_mAb__hi
+	usp_product_allocation_1_j2_L_3_mAb__hi
+	usp_product_allocation_1_j2_L_4_mAb__hi
+	usp_product_allocation_1_j3_L_1_mAb__hi
+	usp_product_allocation_1_j3_L_2_mAb__hi
+	usp_product_allocation_1_j3_L_3_mAb__hi
+	usp_product_allocation_1_j3_L_4_mAb__hi
+	dsp_product_allocation_1_j1_L_1_mAb__hi
+	dsp_product_allocation_1_j1_L_2_mAb__hi
+	dsp_product_allocation_1_j1_L_3_mAb__hi
+	dsp_product_allocation_1_j1_L_4_mAb__hi
+	dsp_product_allocation_1_j2_L_1_mAb__hi
+	dsp_product_allocation_1_j2_L_2_mAb__hi
+	dsp_product_allocation_1_j2_L_3_mAb__hi
+	dsp_product_allocation_1_j2_L_4_mAb__hi
+	dsp_product_allocation_1_j3_L_1_mAb__hi
+	dsp_product_allocation_1_j3_L_2_mAb__hi
+	dsp_product_allocation_1_j3_L_3_mAb__hi
+	dsp_product_allocation_1_j3_L_4_mAb__hi
+	ff_product_allocation_1_j1_L_1_mAb__hi
+	ff_product_allocation_1_j1_L_2_mAb__hi
+	ff_product_allocation_1_j1_L_3_mAb__hi
+	ff_product_allocation_1_j1_L_4_mAb__hi
+	ff_product_allocation_1_j2_L_1_mAb__hi
+	ff_product_allocation_1_j2_L_2_mAb__hi
+	ff_product_allocation_1_j2_L_3_mAb__hi
+	ff_product_allocation_1_j2_L_4_mAb__hi
+	ff_product_allocation_1_j3_L_1_mAb__hi
+	ff_product_allocation_1_j3_L_2_mAb__hi
+	ff_product_allocation_1_j3_L_3_mAb__hi
+	ff_product_allocation_1_j3_L_4_mAb__hi
+	usp_product_compatible_1_j1_L_1_mAb_S1__hi
+	usp_product_compatible_1_j1_L_2_mAb_S1__hi
+	usp_product_compatible_1_j1_L_3_mAb_S1__hi
+	usp_product_compatible_1_j1_L_4_mAb_S1__hi
+	usp_product_compatible_1_j2_L_1_mAb_S1__hi
+	usp_product_compatible_1_j2_L_2_mAb_S1__hi
+	usp_product_compatible_1_j2_L_3_mAb_S1__hi
+	usp_product_compatible_1_j2_L_4_mAb_S1__hi
+	usp_product_compatible_1_j3_L_1_mAb_S1__hi
+	usp_product_compatible_1_j3_L_2_mAb_S1__hi
+	usp_product_compatible_1_j3_L_3_mAb_S1__hi
+	usp_product_compatible_1_j3_L_4_mAb_S1__hi
+	dsp_product_compatible_1_j1_L_1_mAb_S1__hi
+	dsp_product_compatible_1_j1_L_2_mAb_S1__hi
+	dsp_product_compatible_1_j1_L_3_mAb_S1__hi
+	dsp_product_compatible_1_j1_L_4_mAb_S1__hi
+	dsp_product_compatible_1_j2_L_1_mAb_S1__hi
+	dsp_product_compatible_1_j2_L_2_mAb_S1__hi
+	dsp_product_compatible_1_j2_L_3_mAb_S1__hi
+	dsp_product_compatible_1_j2_L_4_mAb_S1__hi
+	dsp_product_compatible_1_j3_L_1_mAb_S1__hi
+	dsp_product_compatible_1_j3_L_2_mAb_S1__hi
+	dsp_product_compatible_1_j3_L_3_mAb_S1__hi
+	dsp_product_compatible_1_j3_L_4_mAb_S1__hi
+	ff_product_compatible_1_j1_L_1_mAb_S1__hi
+	ff_product_compatible_1_j1_L_2_mAb_S1__hi
+	ff_product_compatible_1_j1_L_3_mAb_S1__hi
+	ff_product_compatible_1_j1_L_4_mAb_S1__hi
+	ff_product_compatible_1_j2_L_1_mAb_S1__hi
+	ff_product_compatible_1_j2_L_2_mAb_S1__hi
+	ff_product_compatible_1_j2_L_3_mAb_S1__hi
+	ff_product_compatible_1_j2_L_4_mAb_S1__hi
+	ff_product_compatible_1_j3_L_1_mAb_S1__hi
+	ff_product_compatible_1_j3_L_2_mAb_S1__hi
+	ff_product_compatible_1_j3_L_3_mAb_S1__hi
+	ff_product_compatible_1_j3_L_4_mAb_S1__hi
+	network_link_jk_1_j1_k1__hi
+	network_link_jk_1_j2_k1__hi
+	network_link_jk_1_j3_k1__hi
+	network_link_kl_1_k1_l1__hi
+	network_link_kl_1_k1_l2__hi
+	network_link_kl_1_k1_l3__hi
+	network_link_kl_1_k1_l4__hi
+	network_link_kl_1_k1_l5__hi
+	sourcing_link_jk_1_k1__hi
+	inventory_ud_1_j1_L_mAb_S1_
+	inventory_ud_1_j2_L_mAb_S1_
+	inventory_ud_1_j3_L_mAb_S1_
+	inventory_dg_1_j1_L_mAb_S1_
+	inventory_dg_1_j2_L_mAb_S1_
+	inventory_dg_1_j3_L_mAb_S1_
+	inventory_j_1_j1_L_mAb_S1_
+	inventory_j_1_j2_L_mAb_S1_
+	inventory_j_1_j3_L_mAb_S1_
+	inventory_k_1_k1_L_mAb_S1_
+	inventory_l_1_l1_L_mAb_S1_
+	inventory_l_1_l2_L_mAb_S1_
+	inventory_l_1_l3_L_mAb_S1_
+	inventory_l_1_l4_L_mAb_S1_
+	inventory_l_1_l5_L_mAb_S1_
+	transport_flow_jk_1_j1_k1_mAb_S1_
+	transport_flow_jk_1_j2_k1_mAb_S1_
+	transport_flow_jk_1_j3_k1_mAb_S1_
+	transport_flow_kl_1_k1_l1_mAb_S1_
+	transport_flow_kl_1_k1_l2_mAb_S1_
+	transport_flow_kl_1_k1_l3_mAb_S1_
+	transport_flow_kl_1_k1_l4_mAb_S1_
+	transport_flow_kl_1_k1_l5_mAb_S1_
+	sales_product_1_l1_mAb_S1_
+	sales_product_1_l2_mAb_S1_
+	sales_product_1_l3_mAb_S1_
+	sales_product_1_l4_mAb_S1_
+	sales_product_1_l5_mAb_S1_
+	usp_time_allocation_max_1_j1_L_1_mAb_S1__hi
+	usp_time_allocation_max_1_j1_L_2_mAb_S1__hi
+	usp_time_allocation_max_1_j1_L_3_mAb_S1__hi
+	usp_time_allocation_max_1_j1_L_4_mAb_S1__hi
+	usp_time_allocation_max_1_j2_L_1_mAb_S1__hi
+	usp_time_allocation_max_1_j2_L_2_mAb_S1__hi
+	usp_time_allocation_max_1_j2_L_3_mAb_S1__hi
+	usp_time_allocation_max_1_j2_L_4_mAb_S1__hi
+	usp_time_allocation_max_1_j3_L_1_mAb_S1__hi
+	usp_time_allocation_max_1_j3_L_2_mAb_S1__hi
+	usp_time_allocation_max_1_j3_L_3_mAb_S1__hi
+	usp_time_allocation_max_1_j3_L_4_mAb_S1__hi
+	usp_time_allocation_min_1_j1_L_1_mAb_S1__hi
+	usp_time_allocation_min_1_j1_L_2_mAb_S1__hi
+	usp_time_allocation_min_1_j1_L_3_mAb_S1__hi
+	usp_time_allocation_min_1_j1_L_4_mAb_S1__hi
+	usp_time_allocation_min_1_j2_L_1_mAb_S1__hi
+	usp_time_allocation_min_1_j2_L_2_mAb_S1__hi
+	usp_time_allocation_min_1_j2_L_3_mAb_S1__hi
+	usp_time_allocation_min_1_j2_L_4_mAb_S1__hi
+	usp_time_allocation_min_1_j3_L_1_mAb_S1__hi
+	usp_time_allocation_min_1_j3_L_2_mAb_S1__hi
+	usp_time_allocation_min_1_j3_L_3_mAb_S1__hi
+	usp_time_allocation_min_1_j3_L_4_mAb_S1__hi
+	max_utilisation_rule_1_j1_L_1_S1_mAb__hi
+	max_utilisation_rule_1_j1_L_2_S1_mAb__hi
+	max_utilisation_rule_1_j1_L_3_S1_mAb__hi
+	max_utilisation_rule_1_j1_L_4_S1_mAb__hi
+	max_utilisation_rule_1_j2_L_1_S1_mAb__hi
+	max_utilisation_rule_1_j2_L_2_S1_mAb__hi
+	max_utilisation_rule_1_j2_L_3_S1_mAb__hi
+	max_utilisation_rule_1_j2_L_4_S1_mAb__hi
+	max_utilisation_rule_1_j3_L_1_S1_mAb__hi
+	max_utilisation_rule_1_j3_L_2_S1_mAb__hi
+	max_utilisation_rule_1_j3_L_3_S1_mAb__hi
+	max_utilisation_rule_1_j3_L_4_S1_mAb__hi
+	dsp_time_allocation_max_1_j1_L_1_mAb_S1__hi
+	dsp_time_allocation_max_1_j1_L_2_mAb_S1__hi
+	dsp_time_allocation_max_1_j1_L_3_mAb_S1__hi
+	dsp_time_allocation_max_1_j1_L_4_mAb_S1__hi
+	dsp_time_allocation_max_1_j2_L_1_mAb_S1__hi
+	dsp_time_allocation_max_1_j2_L_2_mAb_S1__hi
+	dsp_time_allocation_max_1_j2_L_3_mAb_S1__hi
+	dsp_time_allocation_max_1_j2_L_4_mAb_S1__hi
+	dsp_time_allocation_max_1_j3_L_1_mAb_S1__hi
+	dsp_time_allocation_max_1_j3_L_2_mAb_S1__hi
+	dsp_time_allocation_max_1_j3_L_3_mAb_S1__hi
+	dsp_time_allocation_max_1_j3_L_4_mAb_S1__hi
+	dsp_time_allocation_min_1_j1_L_1_mAb_S1__hi
+	dsp_time_allocation_min_1_j1_L_2_mAb_S1__hi
+	dsp_time_allocation_min_1_j1_L_3_mAb_S1__hi
+	dsp_time_allocation_min_1_j1_L_4_mAb_S1__hi
+	dsp_time_allocation_min_1_j2_L_1_mAb_S1__hi
+	dsp_time_allocation_min_1_j2_L_2_mAb_S1__hi
+	dsp_time_allocation_min_1_j2_L_3_mAb_S1__hi
+	dsp_time_allocation_min_1_j2_L_4_mAb_S1__hi
+	dsp_time_allocation_min_1_j3_L_1_mAb_S1__hi
+	dsp_time_allocation_min_1_j3_L_2_mAb_S1__hi
+	dsp_time_allocation_min_1_j3_L_3_mAb_S1__hi
+	dsp_time_allocation_min_1_j3_L_4_mAb_S1__hi
+	ff_time_allocation_max_1_j1_L_1_mAb_S1__hi
+	ff_time_allocation_max_1_j1_L_2_mAb_S1__hi
+	ff_time_allocation_max_1_j1_L_3_mAb_S1__hi
+	ff_time_allocation_max_1_j1_L_4_mAb_S1__hi
+	ff_time_allocation_max_1_j2_L_1_mAb_S1__hi
+	ff_time_allocation_max_1_j2_L_2_mAb_S1__hi
+	ff_time_allocation_max_1_j2_L_3_mAb_S1__hi
+	ff_time_allocation_max_1_j2_L_4_mAb_S1__hi
+	ff_time_allocation_max_1_j3_L_1_mAb_S1__hi
+	ff_time_allocation_max_1_j3_L_2_mAb_S1__hi
+	ff_time_allocation_max_1_j3_L_3_mAb_S1__hi
+	ff_time_allocation_max_1_j3_L_4_mAb_S1__hi
+	ff_time_allocation_min_1_j1_L_1_mAb_S1__hi
+	ff_time_allocation_min_1_j1_L_2_mAb_S1__hi
+	ff_time_allocation_min_1_j1_L_3_mAb_S1__hi
+	ff_time_allocation_min_1_j1_L_4_mAb_S1__hi
+	ff_time_allocation_min_1_j2_L_1_mAb_S1__hi
+	ff_time_allocation_min_1_j2_L_2_mAb_S1__hi
+	ff_time_allocation_min_1_j2_L_3_mAb_S1__hi
+	ff_time_allocation_min_1_j2_L_4_mAb_S1__hi
+	ff_time_allocation_min_1_j3_L_1_mAb_S1__hi
+	ff_time_allocation_min_1_j3_L_2_mAb_S1__hi
+	ff_time_allocation_min_1_j3_L_3_mAb_S1__hi
+	ff_time_allocation_min_1_j3_L_4_mAb_S1__hi
+	ff_batches_1_j1_L_1_mAb_S1_
+	ff_batches_1_j1_L_2_mAb_S1_
+	ff_batches_1_j1_L_3_mAb_S1_
+	ff_batches_1_j1_L_4_mAb_S1_
+	ff_batches_1_j2_L_1_mAb_S1_
+	ff_batches_1_j2_L_2_mAb_S1_
+	ff_batches_1_j2_L_3_mAb_S1_
+	ff_batches_1_j2_L_4_mAb_S1_
+	ff_batches_1_j3_L_1_mAb_S1_
+	ff_batches_1_j3_L_2_mAb_S1_
+	ff_batches_1_j3_L_3_mAb_S1_
+	ff_batches_1_j3_L_4_mAb_S1_
+	usp_batches_1_j1_L_1_mAb_S1_
+	usp_batches_1_j1_L_2_mAb_S1_
+	usp_batches_1_j1_L_3_mAb_S1_
+	usp_batches_1_j1_L_4_mAb_S1_
+	usp_batches_1_j2_L_1_mAb_S1_
+	usp_batches_1_j2_L_2_mAb_S1_
+	usp_batches_1_j2_L_3_mAb_S1_
+	usp_batches_1_j2_L_4_mAb_S1_
+	usp_batches_1_j3_L_1_mAb_S1_
+	usp_batches_1_j3_L_2_mAb_S1_
+	usp_batches_1_j3_L_3_mAb_S1_
+	usp_batches_1_j3_L_4_mAb_S1_
+	dsp_batches_1_j1_L_1_mAb_S1_
+	dsp_batches_1_j1_L_2_mAb_S1_
+	dsp_batches_1_j1_L_3_mAb_S1_
+	dsp_batches_1_j1_L_4_mAb_S1_
+	dsp_batches_1_j2_L_1_mAb_S1_
+	dsp_batches_1_j2_L_2_mAb_S1_
+	dsp_batches_1_j2_L_3_mAb_S1_
+	dsp_batches_1_j2_L_4_mAb_S1_
+	dsp_batches_1_j3_L_1_mAb_S1_
+	dsp_batches_1_j3_L_2_mAb_S1_
+	dsp_batches_1_j3_L_3_mAb_S1_
+	dsp_batches_1_j3_L_4_mAb_S1_
+	usp_mass_produced_1_j1_L_1_mAb_S1_
+	usp_mass_produced_1_j1_L_2_mAb_S1_
+	usp_mass_produced_1_j1_L_3_mAb_S1_
+	usp_mass_produced_1_j1_L_4_mAb_S1_
+	usp_mass_produced_1_j2_L_1_mAb_S1_
+	usp_mass_produced_1_j2_L_2_mAb_S1_
+	usp_mass_produced_1_j2_L_3_mAb_S1_
+	usp_mass_produced_1_j2_L_4_mAb_S1_
+	usp_mass_produced_1_j3_L_1_mAb_S1_
+	usp_mass_produced_1_j3_L_2_mAb_S1_
+	usp_mass_produced_1_j3_L_3_mAb_S1_
+	usp_mass_produced_1_j3_L_4_mAb_S1_
+	dsp_mass_produced_1_j1_L_1_mAb_S1_
+	dsp_mass_produced_1_j1_L_2_mAb_S1_
+	dsp_mass_produced_1_j1_L_3_mAb_S1_
+	dsp_mass_produced_1_j1_L_4_mAb_S1_
+	dsp_mass_produced_1_j2_L_1_mAb_S1_
+	dsp_mass_produced_1_j2_L_2_mAb_S1_
+	dsp_mass_produced_1_j2_L_3_mAb_S1_
+	dsp_mass_produced_1_j2_L_4_mAb_S1_
+	dsp_mass_produced_1_j3_L_1_mAb_S1_
+	dsp_mass_produced_1_j3_L_2_mAb_S1_
+	dsp_mass_produced_1_j3_L_3_mAb_S1_
+	dsp_mass_produced_1_j3_L_4_mAb_S1_
+	ff_mass_produced_1_j1_L_1_mAb_S1_
+	ff_mass_produced_1_j1_L_2_mAb_S1_
+	ff_mass_produced_1_j1_L_3_mAb_S1_
+	ff_mass_produced_1_j1_L_4_mAb_S1_
+	ff_mass_produced_1_j2_L_1_mAb_S1_
+	ff_mass_produced_1_j2_L_2_mAb_S1_
+	ff_mass_produced_1_j2_L_3_mAb_S1_
+	ff_mass_produced_1_j2_L_4_mAb_S1_
+	ff_mass_produced_1_j3_L_1_mAb_S1_
+	ff_mass_produced_1_j3_L_2_mAb_S1_
+	ff_mass_produced_1_j3_L_3_mAb_S1_
+	ff_mass_produced_1_j3_L_4_mAb_S1_
+	min_transport_jk_1_j1_k1_S1__hi
+	min_transport_jk_1_j2_k1_S1__hi
+	min_transport_jk_1_j3_k1_S1__hi
+	max_transport_jk_1_j1_k1_S1__hi
+	max_transport_jk_1_j2_k1_S1__hi
+	max_transport_jk_1_j3_k1_S1__hi
+	min_transport_kl_1_k1_l1_S1__hi
+	min_transport_kl_1_k1_l2_S1__hi
+	min_transport_kl_1_k1_l3_S1__hi
+	min_transport_kl_1_k1_l4_S1__hi
+	min_transport_kl_1_k1_l5_S1__hi
+	max_transport_kl_1_k1_l1_S1__hi
+	max_transport_kl_1_k1_l2_S1__hi
+	max_transport_kl_1_k1_l3_S1__hi
+	max_transport_kl_1_k1_l4_S1__hi
+	max_transport_kl_1_k1_l5_S1__hi
+	inventory_max_usp_1_j1_L_mAb_S1__hi
+	inventory_max_usp_1_j2_L_mAb_S1__hi
+	inventory_max_usp_1_j3_L_mAb_S1__hi
+	inventory_max_dsp_1_j1_L_mAb_S1__hi
+	inventory_max_dsp_1_j2_L_mAb_S1__hi
+	inventory_max_dsp_1_j3_L_mAb_S1__hi
+	inventory_max_ff_1_j1_L_mAb_S1__hi
+	inventory_max_ff_1_j2_L_mAb_S1__hi
+	inventory_max_ff_1_j3_L_mAb_S1__hi
+	inventory_max_stor_1_k1_L_mAb_S1__hi
+	inventory_max_demand_1_l1_L_mAb_S1__hi
+	inventory_max_demand_1_l2_L_mAb_S1__hi
+	inventory_max_demand_1_l3_L_mAb_S1__hi
+	inventory_max_demand_1_l4_L_mAb_S1__hi
+	inventory_max_demand_1_l5_L_mAb_S1__hi
+	expect_cost
+	missed_deliveries_1_l1_mAb_S1__lo
+	missed_deliveries_1_l2_mAb_S1__lo
+	missed_deliveries_1_l3_mAb_S1__lo
+	missed_deliveries_1_l4_mAb_S1__lo
+	missed_deliveries_1_l5_mAb_S1__lo
+	actual_1_l1_mAb_
+	actual_1_l2_mAb_
+	actual_1_l3_mAb_
+	actual_1_l4_mAb_
+	actual_1_l5_mAb_
+	expected_saleszzz_mAb_
+	line_batch_capacity_1__hi
+	line_batch_capacity_2__hi
+	line_batch_capacity_3__hi
+	line_batch_capacity_4__hi
+	line_batch_capacity_5__hi
+	line_batch_capacity_6__hi
+	line_batch_capacity_7__hi
+	line_batch_capacity_8__hi
+	line_batch_capacity_9__hi
+	line_batch_capacity_10__hi
+	line_batch_capacity_11__hi
+	line_batch_capacity_12__hi
+	line_batch_capacity_13__hi
+	line_batch_capacity_14__hi
+	line_batch_capacity_15__hi
+	line_batch_capacity_16__hi
+	line_batch_capacity_17__hi
+	line_batch_capacity_18__hi
+	line_batch_capacity_19__hi
+	line_batch_capacity_20__hi
+	line_batch_capacity_21__hi
+	line_batch_capacity_22__hi
+	line_batch_capacity_23__hi
+	line_batch_capacity_24__hi
+	line_batch_capacity_25__hi
+	line_batch_capacity_26__hi
+	line_batch_capacity_27__hi
+	line_batch_capacity_28__hi
+	line_batch_capacity_29__hi
+	line_batch_capacity_30__hi
+	line_batch_capacity_31__hi
+	line_batch_capacity_32__hi
+	line_batch_capacity_33__hi
+	line_batch_capacity_34__hi
+	line_batch_capacity_35__hi
+	line_batch_capacity_36__hi
+	is_block_constraints_1__hi
+	is_block_constraints_2_
+	is_block_constraints_3_
+	is_block_constraints_4__hi
+	is_block_constraints_5__hi
+	is_block_constraints_6_
+	is_block_constraints_7_
+	is_block_constraints_8_
+	is_block_constraints_9_
+	is_block_constraints_10_
+	is_block_constraints_11_
+	is_block_constraints_12__hi
+	is_block_constraints_13__hi
+	is_block_constraints_14__hi
+	is_block_constraints_15__hi
+	is_block_constraints_16__hi
+	is_block_constraints_17__hi
+	is_block_constraints_18__hi
+	is_block_constraints_19__hi
+	is_block_constraints_20__hi
+	is_block_constraints_21__hi
+	is_block_constraints_22__hi
+	is_block_constraints_23__hi
+	is_block_constraints_24__hi
+	is_block_constraints_25__hi
+	is_block_constraints_26__hi
+	is_block_constraints_27__hi
+	is_block_constraints_28_
+	is_block_constraints_29_
+	is_block_constraints_30_
+	is_block_constraints_31_
+	is_block_constraints_32_
+	is_block_constraints_33__hi
+	is_block_constraints_34__hi
+	is_block_constraints_35_
+	is_block_constraints_36_
+	is_block_constraints_37__hi
+	is_block_constraints_38__hi
+	is_block_constraints_39_
+	is_block_constraints_40_
+	is_block_constraints_41_
+	is_block_constraints_42_
+	is_block_constraints_43_
+	is_block_constraints_44_
+	is_block_constraints_45__hi
+	is_block_constraints_46__hi
+	is_block_constraints_47__hi
+	is_block_constraints_48__hi
+	is_block_constraints_49__hi
+	is_block_constraints_50__hi
+	is_block_constraints_51__hi
+	is_block_constraints_52__hi
+	is_block_constraints_53__hi
+	is_block_constraints_54__hi
+	is_block_constraints_55__hi
+	is_block_constraints_56__hi
+	is_block_constraints_57__hi
+	is_block_constraints_58__hi
+	is_block_constraints_59__hi
+	is_block_constraints_60__hi
+	is_block_constraints_61_
+	is_block_constraints_62_
+	is_block_constraints_63_
+	is_block_constraints_64_
+	is_block_constraints_65_
+	is_block_constraints_66__hi
+	is_block_constraints_67__hi
+	is_block_constraints_68_
+	is_block_constraints_69_
+	is_block_constraints_70__hi
+	is_block_constraints_71__hi
+	is_block_constraints_72_
+	is_block_constraints_73_
+	is_block_constraints_74_
+	is_block_constraints_75_
+	is_block_constraints_76_
+	is_block_constraints_77_
+	is_block_constraints_78__hi
+	is_block_constraints_79__hi
+	is_block_constraints_80__hi
+	is_block_constraints_81__hi
+	is_block_constraints_82__hi
+	is_block_constraints_83__hi
+	is_block_constraints_84__hi
+	is_block_constraints_85__hi
+	is_block_constraints_86__hi
+	is_block_constraints_87__hi
+	is_block_constraints_88__hi
+	is_block_constraints_89__hi
+	is_block_constraints_90__hi
+	is_block_constraints_91__hi
+	is_block_constraints_92__hi
+	is_block_constraints_93__hi
+	is_block_constraints_94_
+	is_block_constraints_95_
+	is_block_constraints_96_
+	is_block_constraints_97_
+	is_block_constraints_98_
+	is_block_constraints_99__hi
+	joint_objective;
+
+BINARY VARIABLES
+	Y_j_1_j1_
+	Y_j_1_j2_
+	Y_j_1_j3_
+	M_u_1_j1_L_1_mAb_
+	M_u_1_j1_L_2_mAb_
+	M_u_1_j1_L_3_mAb_
+	M_u_1_j1_L_4_mAb_
+	M_d_1_j1_L_1_mAb_
+	M_d_1_j1_L_2_mAb_
+	M_d_1_j1_L_3_mAb_
+	M_d_1_j1_L_4_mAb_
+	M_u_1_j2_L_1_mAb_
+	M_u_1_j2_L_2_mAb_
+	M_u_1_j2_L_3_mAb_
+	M_u_1_j2_L_4_mAb_
+	M_d_1_j2_L_1_mAb_
+	M_d_1_j2_L_2_mAb_
+	M_d_1_j2_L_3_mAb_
+	M_d_1_j2_L_4_mAb_
+	M_u_1_j3_L_1_mAb_
+	M_u_1_j3_L_2_mAb_
+	M_u_1_j3_L_3_mAb_
+	M_u_1_j3_L_4_mAb_
+	M_d_1_j3_L_1_mAb_
+	M_d_1_j3_L_2_mAb_
+	M_d_1_j3_L_3_mAb_
+	M_d_1_j3_L_4_mAb_
+	Y_ja_1_j1_L_
+	Y_ja_1_j2_L_
+	Y_ja_1_j3_L_
+	Z_u_1_j1_L_1_
+	Z_u_1_j1_L_2_
+	Z_u_1_j1_L_3_
+	Z_u_1_j1_L_4_
+	Z_u_1_j2_L_1_
+	Z_u_1_j2_L_2_
+	Z_u_1_j2_L_3_
+	Z_u_1_j2_L_4_
+	Z_u_1_j3_L_1_
+	Z_u_1_j3_L_2_
+	Z_u_1_j3_L_3_
+	Z_u_1_j3_L_4_
+	Z_d_1_j1_L_1_
+	Z_d_1_j1_L_2_
+	Z_d_1_j1_L_3_
+	Z_d_1_j1_L_4_
+	Z_d_1_j2_L_1_
+	Z_d_1_j2_L_2_
+	Z_d_1_j2_L_3_
+	Z_d_1_j2_L_4_
+	Z_d_1_j3_L_1_
+	Z_d_1_j3_L_2_
+	Z_d_1_j3_L_3_
+	Z_d_1_j3_L_4_
+	Z_g_1_j1_L_1_
+	Z_g_1_j1_L_2_
+	Z_g_1_j1_L_3_
+	Z_g_1_j1_L_4_
+	Z_g_1_j2_L_1_
+	Z_g_1_j2_L_2_
+	Z_g_1_j2_L_3_
+	Z_g_1_j2_L_4_
+	Z_g_1_j3_L_1_
+	Z_g_1_j3_L_2_
+	Z_g_1_j3_L_3_
+	Z_g_1_j3_L_4_
+	M_g_1_j1_L_1_mAb_
+	M_g_1_j1_L_2_mAb_
+	M_g_1_j1_L_3_mAb_
+	M_g_1_j1_L_4_mAb_
+	M_g_1_j2_L_1_mAb_
+	M_g_1_j2_L_2_mAb_
+	M_g_1_j2_L_3_mAb_
+	M_g_1_j2_L_4_mAb_
+	M_g_1_j3_L_1_mAb_
+	M_g_1_j3_L_2_mAb_
+	M_g_1_j3_L_3_mAb_
+	M_g_1_j3_L_4_mAb_
+	W_u_1_j1_L_1_mAb_S1_
+	W_u_1_j1_L_2_mAb_S1_
+	W_u_1_j1_L_3_mAb_S1_
+	W_u_1_j1_L_4_mAb_S1_
+	W_u_1_j2_L_1_mAb_S1_
+	W_u_1_j2_L_2_mAb_S1_
+	W_u_1_j2_L_3_mAb_S1_
+	W_u_1_j2_L_4_mAb_S1_
+	W_u_1_j3_L_1_mAb_S1_
+	W_u_1_j3_L_2_mAb_S1_
+	W_u_1_j3_L_3_mAb_S1_
+	W_u_1_j3_L_4_mAb_S1_
+	W_d_1_j1_L_1_mAb_S1_
+	W_d_1_j1_L_2_mAb_S1_
+	W_d_1_j1_L_3_mAb_S1_
+	W_d_1_j1_L_4_mAb_S1_
+	W_d_1_j2_L_1_mAb_S1_
+	W_d_1_j2_L_2_mAb_S1_
+	W_d_1_j2_L_3_mAb_S1_
+	W_d_1_j2_L_4_mAb_S1_
+	W_d_1_j3_L_1_mAb_S1_
+	W_d_1_j3_L_2_mAb_S1_
+	W_d_1_j3_L_3_mAb_S1_
+	W_d_1_j3_L_4_mAb_S1_
+	W_g_1_j1_L_1_mAb_S1_
+	W_g_1_j1_L_2_mAb_S1_
+	W_g_1_j1_L_3_mAb_S1_
+	W_g_1_j1_L_4_mAb_S1_
+	W_g_1_j2_L_1_mAb_S1_
+	W_g_1_j2_L_2_mAb_S1_
+	W_g_1_j2_L_3_mAb_S1_
+	W_g_1_j2_L_4_mAb_S1_
+	W_g_1_j3_L_1_mAb_S1_
+	W_g_1_j3_L_2_mAb_S1_
+	W_g_1_j3_L_3_mAb_S1_
+	W_g_1_j3_L_4_mAb_S1_
+	X_jk_1_j1_k1_
+	X_jk_1_j2_k1_
+	X_jk_1_j3_k1_
+	X_kl_1_k1_l1_
+	Y_k_1_k1_
+	X_kl_1_k1_l2_
+	X_kl_1_k1_l3_
+	X_kl_1_k1_l4_
+	X_kl_1_k1_l5_
+	is_block_bio_y_j1_ad_gas_supply_
+	is_block_bio_y_j2_ad_gas_supply_
+	is_block_bio_y_j3_ad_gas_supply_;
+
+INTEGER VARIABLES
+	B_u_1_j1_L_1_mAb_S1_
+	B_u_1_j2_L_1_mAb_S1_
+	B_u_1_j3_L_1_mAb_S1_
+	B_u_1_j1_L_2_mAb_S1_
+	B_u_1_j2_L_2_mAb_S1_
+	B_u_1_j3_L_2_mAb_S1_
+	B_u_1_j1_L_3_mAb_S1_
+	B_u_1_j2_L_3_mAb_S1_
+	B_u_1_j3_L_3_mAb_S1_
+	B_u_1_j1_L_4_mAb_S1_
+	B_u_1_j2_L_4_mAb_S1_
+	B_u_1_j3_L_4_mAb_S1_
+	B_d_1_j1_L_1_mAb_S1_
+	B_d_1_j2_L_1_mAb_S1_
+	B_d_1_j3_L_1_mAb_S1_
+	B_d_1_j1_L_2_mAb_S1_
+	B_d_1_j2_L_2_mAb_S1_
+	B_d_1_j3_L_2_mAb_S1_
+	B_d_1_j1_L_3_mAb_S1_
+	B_d_1_j2_L_3_mAb_S1_
+	B_d_1_j3_L_3_mAb_S1_
+	B_d_1_j1_L_4_mAb_S1_
+	B_d_1_j2_L_4_mAb_S1_
+	B_d_1_j3_L_4_mAb_S1_
+	B_g_1_j1_L_1_mAb_S1_
+	B_g_1_j1_L_2_mAb_S1_
+	B_g_1_j1_L_3_mAb_S1_
+	B_g_1_j1_L_4_mAb_S1_
+	B_g_1_j2_L_1_mAb_S1_
+	B_g_1_j2_L_2_mAb_S1_
+	B_g_1_j2_L_3_mAb_S1_
+	B_g_1_j2_L_4_mAb_S1_
+	B_g_1_j3_L_1_mAb_S1_
+	B_g_1_j3_L_2_mAb_S1_
+	B_g_1_j3_L_3_mAb_S1_
+	B_g_1_j3_L_4_mAb_S1_
+	is_block_n_j1_landfill_all_diesel_articulated_hgv_
+	is_block_n_j2_landfill_all_diesel_articulated_hgv_
+	is_block_n_j3_landfill_all_diesel_articulated_hgv_;
+
+POSITIVE VARIABLES
+	s_cost_S1_mAb__1_
+	C_CAPj_1_j1_S1_mAb_
+	C_CAPj_1_j2_S1_mAb_
+	C_CAPj_1_j3_S1_mAb_
+	C_OPj_1_j1_S1_mAb_
+	C_OPj_1_j2_S1_mAb_
+	C_OPj_1_j3_S1_mAb_
+	C_OPk_1_k1_S1_
+	Q_kl_1_k1_l1_L_mAb_S1_
+	Q_kl_1_k1_l2_L_mAb_S1_
+	Q_kl_1_k1_l3_L_mAb_S1_
+	Q_kl_1_k1_l4_L_mAb_S1_
+	Q_kl_1_k1_l5_L_mAb_S1_
+	C_freight_jk_1_j1_k1_S1_
+	C_freight_jk_1_j2_k1_S1_
+	C_freight_jk_1_j3_k1_S1_
+	C_freight_kl_1_k1_l1_S1_
+	C_freight_kl_1_k1_l2_S1_
+	C_freight_kl_1_k1_l3_S1_
+	C_freight_kl_1_k1_l4_S1_
+	C_freight_kl_1_k1_l5_S1_
+	Q_jk_1_j1_k1_L_mAb_S1_
+	Q_jk_1_j2_k1_L_mAb_S1_
+	Q_jk_1_j3_k1_L_mAb_S1_
+	P_u_1_j1_L_2_mAb_S1_
+	P_u_1_j1_L_1_mAb_S1_
+	P_u_1_j1_L_3_mAb_S1_
+	P_u_1_j1_L_4_mAb_S1_
+	P_u_1_j2_L_2_mAb_S1_
+	P_u_1_j2_L_1_mAb_S1_
+	P_u_1_j2_L_3_mAb_S1_
+	P_u_1_j2_L_4_mAb_S1_
+	P_u_1_j3_L_2_mAb_S1_
+	P_u_1_j3_L_1_mAb_S1_
+	P_u_1_j3_L_3_mAb_S1_
+	P_u_1_j3_L_4_mAb_S1_
+	P_d_1_j1_L_2_mAb_S1_
+	P_d_1_j1_L_1_mAb_S1_
+	P_d_1_j1_L_3_mAb_S1_
+	P_d_1_j1_L_4_mAb_S1_
+	P_d_1_j2_L_2_mAb_S1_
+	P_d_1_j2_L_1_mAb_S1_
+	P_d_1_j2_L_3_mAb_S1_
+	P_d_1_j2_L_4_mAb_S1_
+	P_d_1_j3_L_2_mAb_S1_
+	P_d_1_j3_L_1_mAb_S1_
+	P_d_1_j3_L_3_mAb_S1_
+	P_d_1_j3_L_4_mAb_S1_
+	P_g_1_j1_L_2_mAb_S1_
+	P_g_1_j1_L_1_mAb_S1_
+	P_g_1_j1_L_3_mAb_S1_
+	P_g_1_j1_L_4_mAb_S1_
+	P_g_1_j2_L_2_mAb_S1_
+	P_g_1_j2_L_1_mAb_S1_
+	P_g_1_j2_L_3_mAb_S1_
+	P_g_1_j2_L_4_mAb_S1_
+	P_g_1_j3_L_2_mAb_S1_
+	P_g_1_j3_L_1_mAb_S1_
+	P_g_1_j3_L_3_mAb_S1_
+	P_g_1_j3_L_4_mAb_S1_
+	I_u_1_j1_L_mAb_S1_
+	I_u_1_j2_L_mAb_S1_
+	I_u_1_j3_L_mAb_S1_
+	I_d_1_j1_L_mAb_S1_
+	I_d_1_j2_L_mAb_S1_
+	I_d_1_j3_L_mAb_S1_
+	I_g_1_j1_L_mAb_S1_
+	I_g_1_j2_L_mAb_S1_
+	I_g_1_j3_L_mAb_S1_
+	I_k_1_k1_L_mAb_S1_
+	I_l_1_l1_L_mAb_S1_
+	S_l_1_l1_L_mAb_S1_
+	I_l_1_l2_L_mAb_S1_
+	S_l_1_l2_L_mAb_S1_
+	I_l_1_l3_L_mAb_S1_
+	S_l_1_l3_L_mAb_S1_
+	I_l_1_l4_L_mAb_S1_
+	S_l_1_l4_L_mAb_S1_
+	I_l_1_l5_L_mAb_S1_
+	S_l_1_l5_L_mAb_S1_
+	transport_jk_1_j1_k1_mAb_S1_
+	transport_jk_1_j2_k1_mAb_S1_
+	transport_jk_1_j3_k1_mAb_S1_
+	transport_kl_1_k1_l1_mAb_S1_
+	transport_kl_1_k1_l2_mAb_S1_
+	transport_kl_1_k1_l3_mAb_S1_
+	transport_kl_1_k1_l4_mAb_S1_
+	transport_kl_1_k1_l5_mAb_S1_
+	Sales_1_l1_mAb_S1_
+	Sales_1_l2_mAb_S1_
+	Sales_1_l3_mAb_S1_
+	Sales_1_l4_mAb_S1_
+	Sales_1_l5_mAb_S1_
+	T_u_1_j1_L_1_mAb_S1_
+	T_u_1_j1_L_2_mAb_S1_
+	T_u_1_j1_L_3_mAb_S1_
+	T_u_1_j1_L_4_mAb_S1_
+	T_u_1_j2_L_1_mAb_S1_
+	T_u_1_j2_L_2_mAb_S1_
+	T_u_1_j2_L_3_mAb_S1_
+	T_u_1_j2_L_4_mAb_S1_
+	T_u_1_j3_L_1_mAb_S1_
+	T_u_1_j3_L_2_mAb_S1_
+	T_u_1_j3_L_3_mAb_S1_
+	T_u_1_j3_L_4_mAb_S1_
+	T_d_1_j1_L_1_mAb_S1_
+	T_d_1_j1_L_2_mAb_S1_
+	T_d_1_j1_L_3_mAb_S1_
+	T_d_1_j1_L_4_mAb_S1_
+	T_d_1_j2_L_1_mAb_S1_
+	T_d_1_j2_L_2_mAb_S1_
+	T_d_1_j2_L_3_mAb_S1_
+	T_d_1_j2_L_4_mAb_S1_
+	T_d_1_j3_L_1_mAb_S1_
+	T_d_1_j3_L_2_mAb_S1_
+	T_d_1_j3_L_3_mAb_S1_
+	T_d_1_j3_L_4_mAb_S1_
+	T_g_1_j1_L_1_mAb_S1_
+	T_g_1_j1_L_2_mAb_S1_
+	T_g_1_j1_L_3_mAb_S1_
+	T_g_1_j1_L_4_mAb_S1_
+	T_g_1_j2_L_1_mAb_S1_
+	T_g_1_j2_L_2_mAb_S1_
+	T_g_1_j2_L_3_mAb_S1_
+	T_g_1_j2_L_4_mAb_S1_
+	T_g_1_j3_L_1_mAb_S1_
+	T_g_1_j3_L_2_mAb_S1_
+	T_g_1_j3_L_3_mAb_S1_
+	T_g_1_j3_L_4_mAb_S1_
+	Slack_1_l1_mAb_S1_
+	Slack_1_l2_mAb_S1_
+	Slack_1_l3_mAb_S1_
+	Slack_1_l4_mAb_S1_
+	Slack_1_l5_mAb_S1_
+	expected_sales_mAb_
+	is_block_bio_q_j1_ad_gas_supply_
+	is_block_bio_q_j1_ad_external_steam_
+	is_block_x_j1_EVOH_landfill_all_diesel_articulated_hgv_
+	is_block_x_j1_LDPE_landfill_all_diesel_articulated_hgv_
+	is_block_x_j1_LLDPE_landfill_all_diesel_articulated_hgv_
+	is_block_x_j1_Other_landfill_all_diesel_articulated_hgv_
+	is_block_x_j1_PP_landfill_all_diesel_articulated_hgv_
+	is_block_x_j1_TPE_landfill_all_diesel_articulated_hgv_
+	is_block_E_j1_grid_
+	is_block_qDIR_j1_
+	is_block_u_j1_
+	is_block_f_j1_
+	is_block_d_j1_
+	is_block_bio_q_j2_ad_gas_supply_
+	is_block_bio_q_j2_ad_external_steam_
+	is_block_x_j2_EVOH_landfill_all_diesel_articulated_hgv_
+	is_block_x_j2_LDPE_landfill_all_diesel_articulated_hgv_
+	is_block_x_j2_LLDPE_landfill_all_diesel_articulated_hgv_
+	is_block_x_j2_Other_landfill_all_diesel_articulated_hgv_
+	is_block_x_j2_PP_landfill_all_diesel_articulated_hgv_
+	is_block_x_j2_TPE_landfill_all_diesel_articulated_hgv_
+	is_block_E_j2_grid_
+	is_block_qDIR_j2_
+	is_block_u_j2_
+	is_block_f_j2_
+	is_block_d_j2_
+	is_block_bio_q_j3_ad_gas_supply_
+	is_block_bio_q_j3_ad_external_steam_
+	is_block_x_j3_EVOH_landfill_all_diesel_articulated_hgv_
+	is_block_x_j3_LDPE_landfill_all_diesel_articulated_hgv_
+	is_block_x_j3_LLDPE_landfill_all_diesel_articulated_hgv_
+	is_block_x_j3_Other_landfill_all_diesel_articulated_hgv_
+	is_block_x_j3_PP_landfill_all_diesel_articulated_hgv_
+	is_block_x_j3_TPE_landfill_all_diesel_articulated_hgv_
+	is_block_E_j3_grid_
+	is_block_qDIR_j3_
+	is_block_u_j3_
+	is_block_f_j3_
+	is_block_d_j3_;
+
+VARIABLES
+	GAMS_OBJECTIVE
+	TC_OPj_1_S1_mAb_
+	TC_freight_1_S1_
+	TC_OPk_1_S1_
+	capital_risk_S1_mAb_
+	TC_CAPj_1_S1_mAb_
+	transport_cost_S1_
+	manufacturing_cost_S1_mAb_
+	storage_cost_S1_
+	production_cost_S1_mAb_
+	expected_cost
+	demand_1_l1_mAb_
+	demand_1_l2_mAb_
+	demand_1_l3_mAb_
+	demand_1_l4_mAb_
+	demand_1_l5_mAb_;
+
+
+COST_S1_mAb_.. s_cost_S1_mAb__1_ - (TC_OPj_1_S1_mAb_ + TC_freight_1_S1_ + TC_OPk_1_S1_ + 100*(Y_j_1_j1_ + Y_j_1_j2_ + Y_j_1_j3_)) =e= 0 ;
+capital_riskkk_S1_mAb_.. capital_risk_S1_mAb_ - TC_CAPj_1_S1_mAb_ =e= 0 ;
+transport_cost_cons_S1_.. transport_cost_S1_ - TC_freight_1_S1_ =e= 0 ;
+manufacturing_cost_cons_S1_mAb_.. manufacturing_cost_S1_mAb_ - TC_OPj_1_S1_mAb_ =e= 0 ;
+storage_cost_cons_S1_.. storage_cost_S1_ - TC_OPk_1_S1_ =e= 0 ;
+total_capital_cost_constraint_1_S1_mAb_.. TC_CAPj_1_S1_mAb_ - (C_CAPj_1_j1_S1_mAb_ + C_CAPj_1_j2_S1_mAb_ + C_CAPj_1_j3_S1_mAb_) =e= 0 ;
+capital_cost_1_j1_S1_mAb_.. C_CAPj_1_j1_S1_mAb_ - (14467345.327312198*M_u_1_j1_L_1_mAb_ + 14467345.327312198*M_u_1_j1_L_2_mAb_ + 14467345.327312198*M_u_1_j1_L_3_mAb_ + 14467345.327312198*M_u_1_j1_L_4_mAb_ + 6697549.9431833038*M_d_1_j1_L_1_mAb_ + 6697549.9431833038*M_d_1_j1_L_2_mAb_ + 6697549.9431833038*M_d_1_j1_L_3_mAb_ + 6697549.9431833038*M_d_1_j1_L_4_mAb_ + 0 + 0 + 0 + 0) =e= 0 ;
+capital_cost_1_j2_S1_mAb_.. C_CAPj_1_j2_S1_mAb_ - (14467345.327312198*M_u_1_j2_L_1_mAb_ + 14467345.327312198*M_u_1_j2_L_2_mAb_ + 14467345.327312198*M_u_1_j2_L_3_mAb_ + 14467345.327312198*M_u_1_j2_L_4_mAb_ + 6697549.9431833038*M_d_1_j2_L_1_mAb_ + 6697549.9431833038*M_d_1_j2_L_2_mAb_ + 6697549.9431833038*M_d_1_j2_L_3_mAb_ + 6697549.9431833038*M_d_1_j2_L_4_mAb_ + 0 + 0 + 0 + 0) =e= 0 ;
+capital_cost_1_j3_S1_mAb_.. C_CAPj_1_j3_S1_mAb_ - (14467345.327312198*M_u_1_j3_L_1_mAb_ + 14467345.327312198*M_u_1_j3_L_2_mAb_ + 14467345.327312198*M_u_1_j3_L_3_mAb_ + 14467345.327312198*M_u_1_j3_L_4_mAb_ + 6697549.9431833038*M_d_1_j3_L_1_mAb_ + 6697549.9431833038*M_d_1_j3_L_2_mAb_ + 6697549.9431833038*M_d_1_j3_L_3_mAb_ + 6697549.9431833038*M_d_1_j3_L_4_mAb_ + 0 + 0 + 0 + 0) =e= 0 ;
+total_operating_cost_1_S1_mAb_.. TC_OPj_1_S1_mAb_ - (C_OPj_1_j1_S1_mAb_ + C_OPj_1_j2_S1_mAb_ + C_OPj_1_j3_S1_mAb_) =e= 0 ;
+total_varlab_cost_S1_mAb_.. production_cost_S1_mAb_ - (38226.314049586777*B_u_1_j1_L_1_mAb_S1_ + 47843.826446280989*B_u_1_j1_L_1_mAb_S1_ + 38226.314049586777*B_u_1_j2_L_1_mAb_S1_ + 47843.826446280989*B_u_1_j2_L_1_mAb_S1_ + 38226.314049586777*B_u_1_j3_L_1_mAb_S1_ + 47843.826446280989*B_u_1_j3_L_1_mAb_S1_ + 38226.314049586777*B_u_1_j1_L_2_mAb_S1_ + 47843.826446280989*B_u_1_j1_L_2_mAb_S1_ + 38226.314049586777*B_u_1_j2_L_2_mAb_S1_ + 47843.826446280989*B_u_1_j2_L_2_mAb_S1_ + 38226.314049586777*B_u_1_j3_L_2_mAb_S1_ + 47843.826446280989*B_u_1_j3_L_2_mAb_S1_ + 38226.314049586777*B_u_1_j1_L_3_mAb_S1_ + 47843.826446280989*B_u_1_j1_L_3_mAb_S1_ + 38226.314049586777*B_u_1_j2_L_3_mAb_S1_ + 47843.826446280989*B_u_1_j2_L_3_mAb_S1_ + 38226.314049586777*B_u_1_j3_L_3_mAb_S1_ + 47843.826446280989*B_u_1_j3_L_3_mAb_S1_ + 38226.314049586777*B_u_1_j1_L_4_mAb_S1_ + 47843.826446280989*B_u_1_j1_L_4_mAb_S1_ + 38226.314049586777*B_u_1_j2_L_4_mAb_S1_ + 47843.826446280989*B_u_1_j2_L_4_mAb_S1_ + 38226.314049586777*B_u_1_j3_L_4_mAb_S1_ + 47843.826446280989*B_u_1_j3_L_4_mAb_S1_ + 11488.900826446281*B_d_1_j1_L_1_mAb_S1_ + 98406.19834710743*B_d_1_j1_L_1_mAb_S1_ + 11488.900826446281*B_d_1_j2_L_1_mAb_S1_ + 98406.19834710743*B_d_1_j2_L_1_mAb_S1_ + 11488.900826446281*B_d_1_j3_L_1_mAb_S1_ + 98406.19834710743*B_d_1_j3_L_1_mAb_S1_ + 11488.900826446281*B_d_1_j1_L_2_mAb_S1_ + 98406.19834710743*B_d_1_j1_L_2_mAb_S1_ + 11488.900826446281*B_d_1_j2_L_2_mAb_S1_ + 98406.19834710743*B_d_1_j2_L_2_mAb_S1_ + 11488.900826446281*B_d_1_j3_L_2_mAb_S1_ + 98406.19834710743*B_d_1_j3_L_2_mAb_S1_ + 11488.900826446281*B_d_1_j1_L_3_mAb_S1_ + 98406.19834710743*B_d_1_j1_L_3_mAb_S1_ + 11488.900826446281*B_d_1_j2_L_3_mAb_S1_ + 98406.19834710743*B_d_1_j2_L_3_mAb_S1_ + 11488.900826446281*B_d_1_j3_L_3_mAb_S1_ + 98406.19834710743*B_d_1_j3_L_3_mAb_S1_ + 11488.900826446281*B_d_1_j1_L_4_mAb_S1_ + 98406.19834710743*B_d_1_j1_L_4_mAb_S1_ + 11488.900826446281*B_d_1_j2_L_4_mAb_S1_ + 98406.19834710743*B_d_1_j2_L_4_mAb_S1_ + 11488.900826446281*B_d_1_j3_L_4_mAb_S1_ + 98406.19834710743*B_d_1_j3_L_4_mAb_S1_ + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0) =e= 0 ;
+operating_cost_1_j1_S1_mAb_.. C_OPj_1_j1_S1_mAb_ - (38226.314049586777*B_u_1_j1_L_1_mAb_S1_ + 47843.826446280989*B_u_1_j1_L_1_mAb_S1_ + 16951300*M_u_1_j1_L_1_mAb_ + 38226.314049586777*B_u_1_j1_L_2_mAb_S1_ + 47843.826446280989*B_u_1_j1_L_2_mAb_S1_ + 16951300*M_u_1_j1_L_2_mAb_ + 38226.314049586777*B_u_1_j1_L_3_mAb_S1_ + 47843.826446280989*B_u_1_j1_L_3_mAb_S1_ + 16951300*M_u_1_j1_L_3_mAb_ + 38226.314049586777*B_u_1_j1_L_4_mAb_S1_ + 47843.826446280989*B_u_1_j1_L_4_mAb_S1_ + 16951300*M_u_1_j1_L_4_mAb_ + 11488.900826446281*B_d_1_j1_L_1_mAb_S1_ + 98406.19834710743*B_d_1_j1_L_1_mAb_S1_ + 7855864*M_d_1_j1_L_1_mAb_ + 11488.900826446281*B_d_1_j1_L_2_mAb_S1_ + 98406.19834710743*B_d_1_j1_L_2_mAb_S1_ + 7855864*M_d_1_j1_L_2_mAb_ + 11488.900826446281*B_d_1_j1_L_3_mAb_S1_ + 98406.19834710743*B_d_1_j1_L_3_mAb_S1_ + 7855864*M_d_1_j1_L_3_mAb_ + 11488.900826446281*B_d_1_j1_L_4_mAb_S1_ + 98406.19834710743*B_d_1_j1_L_4_mAb_S1_ + 7855864*M_d_1_j1_L_4_mAb_ + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0) =e= 0 ;
+operating_cost_1_j2_S1_mAb_.. C_OPj_1_j2_S1_mAb_ - (38226.314049586777*B_u_1_j2_L_1_mAb_S1_ + 47843.826446280989*B_u_1_j2_L_1_mAb_S1_ + 16951300*M_u_1_j2_L_1_mAb_ + 38226.314049586777*B_u_1_j2_L_2_mAb_S1_ + 47843.826446280989*B_u_1_j2_L_2_mAb_S1_ + 16951300*M_u_1_j2_L_2_mAb_ + 38226.314049586777*B_u_1_j2_L_3_mAb_S1_ + 47843.826446280989*B_u_1_j2_L_3_mAb_S1_ + 16951300*M_u_1_j2_L_3_mAb_ + 38226.314049586777*B_u_1_j2_L_4_mAb_S1_ + 47843.826446280989*B_u_1_j2_L_4_mAb_S1_ + 16951300*M_u_1_j2_L_4_mAb_ + 11488.900826446281*B_d_1_j2_L_1_mAb_S1_ + 98406.19834710743*B_d_1_j2_L_1_mAb_S1_ + 7855864*M_d_1_j2_L_1_mAb_ + 11488.900826446281*B_d_1_j2_L_2_mAb_S1_ + 98406.19834710743*B_d_1_j2_L_2_mAb_S1_ + 7855864*M_d_1_j2_L_2_mAb_ + 11488.900826446281*B_d_1_j2_L_3_mAb_S1_ + 98406.19834710743*B_d_1_j2_L_3_mAb_S1_ + 7855864*M_d_1_j2_L_3_mAb_ + 11488.900826446281*B_d_1_j2_L_4_mAb_S1_ + 98406.19834710743*B_d_1_j2_L_4_mAb_S1_ + 7855864*M_d_1_j2_L_4_mAb_ + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0) =e= 0 ;
+operating_cost_1_j3_S1_mAb_.. C_OPj_1_j3_S1_mAb_ - (38226.314049586777*B_u_1_j3_L_1_mAb_S1_ + 47843.826446280989*B_u_1_j3_L_1_mAb_S1_ + 16951300*M_u_1_j3_L_1_mAb_ + 38226.314049586777*B_u_1_j3_L_2_mAb_S1_ + 47843.826446280989*B_u_1_j3_L_2_mAb_S1_ + 16951300*M_u_1_j3_L_2_mAb_ + 38226.314049586777*B_u_1_j3_L_3_mAb_S1_ + 47843.826446280989*B_u_1_j3_L_3_mAb_S1_ + 16951300*M_u_1_j3_L_3_mAb_ + 38226.314049586777*B_u_1_j3_L_4_mAb_S1_ + 47843.826446280989*B_u_1_j3_L_4_mAb_S1_ + 16951300*M_u_1_j3_L_4_mAb_ + 11488.900826446281*B_d_1_j3_L_1_mAb_S1_ + 98406.19834710743*B_d_1_j3_L_1_mAb_S1_ + 7855864*M_d_1_j3_L_1_mAb_ + 11488.900826446281*B_d_1_j3_L_2_mAb_S1_ + 98406.19834710743*B_d_1_j3_L_2_mAb_S1_ + 7855864*M_d_1_j3_L_2_mAb_ + 11488.900826446281*B_d_1_j3_L_3_mAb_S1_ + 98406.19834710743*B_d_1_j3_L_3_mAb_S1_ + 7855864*M_d_1_j3_L_3_mAb_ + 11488.900826446281*B_d_1_j3_L_4_mAb_S1_ + 98406.19834710743*B_d_1_j3_L_4_mAb_S1_ + 7855864*M_d_1_j3_L_4_mAb_ + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0) =e= 0 ;
+total_operating_storage_cost_1_S1_.. TC_OPk_1_S1_ - C_OPk_1_k1_S1_ =e= 0 ;
+operating_storage_cost_1_k1_S1_.. C_OPk_1_k1_S1_ - (1.8600000000000003*Q_kl_1_k1_l1_L_mAb_S1_ + 1.8600000000000003*Q_kl_1_k1_l2_L_mAb_S1_ + 1.8600000000000003*Q_kl_1_k1_l3_L_mAb_S1_ + 1.8600000000000003*Q_kl_1_k1_l4_L_mAb_S1_ + 1.8600000000000003*Q_kl_1_k1_l5_L_mAb_S1_) =e= 0 ;
+total_freight_cost_1_S1_.. TC_freight_1_S1_ - (C_freight_jk_1_j1_k1_S1_ + C_freight_jk_1_j2_k1_S1_ + C_freight_jk_1_j3_k1_S1_ + C_freight_kl_1_k1_l1_S1_ + C_freight_kl_1_k1_l2_S1_ + C_freight_kl_1_k1_l3_S1_ + C_freight_kl_1_k1_l4_S1_ + C_freight_kl_1_k1_l5_S1_) =e= 0 ;
+freight_jk_cost_1_j1_k1_S1_.. C_freight_jk_1_j1_k1_S1_ + (-125.08500000000002)*Q_jk_1_j1_k1_L_mAb_S1_ =e= 0 ;
+freight_jk_cost_1_j2_k1_S1_.. C_freight_jk_1_j2_k1_S1_ + (-185.76750000000004)*Q_jk_1_j2_k1_L_mAb_S1_ =e= 0 ;
+freight_jk_cost_1_j3_k1_S1_.. C_freight_jk_1_j3_k1_S1_ + (-228.78000000000003)*Q_jk_1_j3_k1_L_mAb_S1_ =e= 0 ;
+freight_kl_cost_1_k1_l1_S1_.. C_freight_kl_1_k1_l1_S1_ + (-381.3)*Q_kl_1_k1_l1_L_mAb_S1_ =e= 0 ;
+freight_kl_cost_1_k1_l2_S1_.. C_freight_kl_1_k1_l2_S1_ + (-436.63500000000005)*Q_kl_1_k1_l2_L_mAb_S1_ =e= 0 ;
+freight_kl_cost_1_k1_l3_S1_.. C_freight_kl_1_k1_l3_S1_ + (-146.94000000000003)*Q_kl_1_k1_l3_L_mAb_S1_ =e= 0 ;
+freight_kl_cost_1_k1_l4_S1_.. C_freight_kl_1_k1_l4_S1_ + (-210.41250000000002)*Q_kl_1_k1_l4_L_mAb_S1_ =e= 0 ;
+freight_kl_cost_1_k1_l5_S1_.. C_freight_kl_1_k1_l5_S1_ + (-265.05)*Q_kl_1_k1_l5_L_mAb_S1_ =e= 0 ;
+existence_1_j1_.. Y_ja_1_j1_L_ - Y_j_1_j1_ =e= 0 ;
+existence_1_j2_.. Y_ja_1_j2_L_ - Y_j_1_j2_ =e= 0 ;
+existence_1_j3_.. Y_ja_1_j3_L_ - Y_j_1_j3_ =e= 0 ;
+usp_scale_selection_1_j1_L_1_S1__hi.. Z_u_1_j1_L_1_ - Y_ja_1_j1_L_ =l= 0 ;
+usp_scale_selection_1_j1_L_2_S1__hi.. Z_u_1_j1_L_2_ - Y_ja_1_j1_L_ =l= 0 ;
+usp_scale_selection_1_j1_L_3_S1__hi.. Z_u_1_j1_L_3_ - Y_ja_1_j1_L_ =l= 0 ;
+usp_scale_selection_1_j1_L_4_S1__hi.. Z_u_1_j1_L_4_ - Y_ja_1_j1_L_ =l= 0 ;
+usp_scale_selection_1_j2_L_1_S1__hi.. Z_u_1_j2_L_1_ - Y_ja_1_j2_L_ =l= 0 ;
+usp_scale_selection_1_j2_L_2_S1__hi.. Z_u_1_j2_L_2_ - Y_ja_1_j2_L_ =l= 0 ;
+usp_scale_selection_1_j2_L_3_S1__hi.. Z_u_1_j2_L_3_ - Y_ja_1_j2_L_ =l= 0 ;
+usp_scale_selection_1_j2_L_4_S1__hi.. Z_u_1_j2_L_4_ - Y_ja_1_j2_L_ =l= 0 ;
+usp_scale_selection_1_j3_L_1_S1__hi.. Z_u_1_j3_L_1_ - Y_ja_1_j3_L_ =l= 0 ;
+usp_scale_selection_1_j3_L_2_S1__hi.. Z_u_1_j3_L_2_ - Y_ja_1_j3_L_ =l= 0 ;
+usp_scale_selection_1_j3_L_3_S1__hi.. Z_u_1_j3_L_3_ - Y_ja_1_j3_L_ =l= 0 ;
+usp_scale_selection_1_j3_L_4_S1__hi.. Z_u_1_j3_L_4_ - Y_ja_1_j3_L_ =l= 0 ;
+dsp_scale_selection_1_j1_L_1_S1__hi.. Z_d_1_j1_L_1_ - Y_ja_1_j1_L_ =l= 0 ;
+dsp_scale_selection_1_j1_L_2_S1__hi.. Z_d_1_j1_L_2_ - Y_ja_1_j1_L_ =l= 0 ;
+dsp_scale_selection_1_j1_L_3_S1__hi.. Z_d_1_j1_L_3_ - Y_ja_1_j1_L_ =l= 0 ;
+dsp_scale_selection_1_j1_L_4_S1__hi.. Z_d_1_j1_L_4_ - Y_ja_1_j1_L_ =l= 0 ;
+dsp_scale_selection_1_j2_L_1_S1__hi.. Z_d_1_j2_L_1_ - Y_ja_1_j2_L_ =l= 0 ;
+dsp_scale_selection_1_j2_L_2_S1__hi.. Z_d_1_j2_L_2_ - Y_ja_1_j2_L_ =l= 0 ;
+dsp_scale_selection_1_j2_L_3_S1__hi.. Z_d_1_j2_L_3_ - Y_ja_1_j2_L_ =l= 0 ;
+dsp_scale_selection_1_j2_L_4_S1__hi.. Z_d_1_j2_L_4_ - Y_ja_1_j2_L_ =l= 0 ;
+dsp_scale_selection_1_j3_L_1_S1__hi.. Z_d_1_j3_L_1_ - Y_ja_1_j3_L_ =l= 0 ;
+dsp_scale_selection_1_j3_L_2_S1__hi.. Z_d_1_j3_L_2_ - Y_ja_1_j3_L_ =l= 0 ;
+dsp_scale_selection_1_j3_L_3_S1__hi.. Z_d_1_j3_L_3_ - Y_ja_1_j3_L_ =l= 0 ;
+dsp_scale_selection_1_j3_L_4_S1__hi.. Z_d_1_j3_L_4_ - Y_ja_1_j3_L_ =l= 0 ;
+ff_scale_selection_1_j1_L_1_S1__hi.. Z_g_1_j1_L_1_ - Y_ja_1_j1_L_ =l= 0 ;
+ff_scale_selection_1_j1_L_2_S1__hi.. Z_g_1_j1_L_2_ - Y_ja_1_j1_L_ =l= 0 ;
+ff_scale_selection_1_j1_L_3_S1__hi.. Z_g_1_j1_L_3_ - Y_ja_1_j1_L_ =l= 0 ;
+ff_scale_selection_1_j1_L_4_S1__hi.. Z_g_1_j1_L_4_ - Y_ja_1_j1_L_ =l= 0 ;
+ff_scale_selection_1_j2_L_1_S1__hi.. Z_g_1_j2_L_1_ - Y_ja_1_j2_L_ =l= 0 ;
+ff_scale_selection_1_j2_L_2_S1__hi.. Z_g_1_j2_L_2_ - Y_ja_1_j2_L_ =l= 0 ;
+ff_scale_selection_1_j2_L_3_S1__hi.. Z_g_1_j2_L_3_ - Y_ja_1_j2_L_ =l= 0 ;
+ff_scale_selection_1_j2_L_4_S1__hi.. Z_g_1_j2_L_4_ - Y_ja_1_j2_L_ =l= 0 ;
+ff_scale_selection_1_j3_L_1_S1__hi.. Z_g_1_j3_L_1_ - Y_ja_1_j3_L_ =l= 0 ;
+ff_scale_selection_1_j3_L_2_S1__hi.. Z_g_1_j3_L_2_ - Y_ja_1_j3_L_ =l= 0 ;
+ff_scale_selection_1_j3_L_3_S1__hi.. Z_g_1_j3_L_3_ - Y_ja_1_j3_L_ =l= 0 ;
+ff_scale_selection_1_j3_L_4_S1__hi.. Z_g_1_j3_L_4_ - Y_ja_1_j3_L_ =l= 0 ;
+degeneracy_usp_1_j1_L_2__hi.. Z_u_1_j1_L_2_ - Z_u_1_j1_L_1_ =l= 0 ;
+degeneracy_usp_1_j1_L_3__hi.. Z_u_1_j1_L_3_ - Z_u_1_j1_L_2_ =l= 0 ;
+degeneracy_usp_1_j1_L_4__hi.. Z_u_1_j1_L_4_ - Z_u_1_j1_L_3_ =l= 0 ;
+degeneracy_usp_1_j2_L_2__hi.. Z_u_1_j2_L_2_ - Z_u_1_j2_L_1_ =l= 0 ;
+degeneracy_usp_1_j2_L_3__hi.. Z_u_1_j2_L_3_ - Z_u_1_j2_L_2_ =l= 0 ;
+degeneracy_usp_1_j2_L_4__hi.. Z_u_1_j2_L_4_ - Z_u_1_j2_L_3_ =l= 0 ;
+degeneracy_usp_1_j3_L_2__hi.. Z_u_1_j3_L_2_ - Z_u_1_j3_L_1_ =l= 0 ;
+degeneracy_usp_1_j3_L_3__hi.. Z_u_1_j3_L_3_ - Z_u_1_j3_L_2_ =l= 0 ;
+degeneracy_usp_1_j3_L_4__hi.. Z_u_1_j3_L_4_ - Z_u_1_j3_L_3_ =l= 0 ;
+degeneracy_dsp_1_j1_L_2__hi.. Z_d_1_j1_L_2_ - Z_d_1_j1_L_1_ =l= 0 ;
+degeneracy_dsp_1_j1_L_3__hi.. Z_d_1_j1_L_3_ - Z_d_1_j1_L_2_ =l= 0 ;
+degeneracy_dsp_1_j1_L_4__hi.. Z_d_1_j1_L_4_ - Z_d_1_j1_L_3_ =l= 0 ;
+degeneracy_dsp_1_j2_L_2__hi.. Z_d_1_j2_L_2_ - Z_d_1_j2_L_1_ =l= 0 ;
+degeneracy_dsp_1_j2_L_3__hi.. Z_d_1_j2_L_3_ - Z_d_1_j2_L_2_ =l= 0 ;
+degeneracy_dsp_1_j2_L_4__hi.. Z_d_1_j2_L_4_ - Z_d_1_j2_L_3_ =l= 0 ;
+degeneracy_dsp_1_j3_L_2__hi.. Z_d_1_j3_L_2_ - Z_d_1_j3_L_1_ =l= 0 ;
+degeneracy_dsp_1_j3_L_3__hi.. Z_d_1_j3_L_3_ - Z_d_1_j3_L_2_ =l= 0 ;
+degeneracy_dsp_1_j3_L_4__hi.. Z_d_1_j3_L_4_ - Z_d_1_j3_L_3_ =l= 0 ;
+degeneracy_ff_1_j1_L_2__hi.. Z_g_1_j1_L_2_ - Z_g_1_j1_L_1_ =l= 0 ;
+degeneracy_ff_1_j1_L_3__hi.. Z_g_1_j1_L_3_ - Z_g_1_j1_L_2_ =l= 0 ;
+degeneracy_ff_1_j1_L_4__hi.. Z_g_1_j1_L_4_ - Z_g_1_j1_L_3_ =l= 0 ;
+degeneracy_ff_1_j2_L_2__hi.. Z_g_1_j2_L_2_ - Z_g_1_j2_L_1_ =l= 0 ;
+degeneracy_ff_1_j2_L_3__hi.. Z_g_1_j2_L_3_ - Z_g_1_j2_L_2_ =l= 0 ;
+degeneracy_ff_1_j2_L_4__hi.. Z_g_1_j2_L_4_ - Z_g_1_j2_L_3_ =l= 0 ;
+degeneracy_ff_1_j3_L_2__hi.. Z_g_1_j3_L_2_ - Z_g_1_j3_L_1_ =l= 0 ;
+degeneracy_ff_1_j3_L_3__hi.. Z_g_1_j3_L_3_ - Z_g_1_j3_L_2_ =l= 0 ;
+degeneracy_ff_1_j3_L_4__hi.. Z_g_1_j3_L_4_ - Z_g_1_j3_L_3_ =l= 0 ;
+production_order_usp_1_j1_L_2_mAb_S1__hi.. P_u_1_j1_L_2_mAb_S1_ - P_u_1_j1_L_1_mAb_S1_ =l= 0 ;
+production_order_usp_1_j1_L_3_mAb_S1__hi.. P_u_1_j1_L_3_mAb_S1_ - P_u_1_j1_L_2_mAb_S1_ =l= 0 ;
+production_order_usp_1_j1_L_4_mAb_S1__hi.. P_u_1_j1_L_4_mAb_S1_ - P_u_1_j1_L_3_mAb_S1_ =l= 0 ;
+production_order_usp_1_j2_L_2_mAb_S1__hi.. P_u_1_j2_L_2_mAb_S1_ - P_u_1_j2_L_1_mAb_S1_ =l= 0 ;
+production_order_usp_1_j2_L_3_mAb_S1__hi.. P_u_1_j2_L_3_mAb_S1_ - P_u_1_j2_L_2_mAb_S1_ =l= 0 ;
+production_order_usp_1_j2_L_4_mAb_S1__hi.. P_u_1_j2_L_4_mAb_S1_ - P_u_1_j2_L_3_mAb_S1_ =l= 0 ;
+production_order_usp_1_j3_L_2_mAb_S1__hi.. P_u_1_j3_L_2_mAb_S1_ - P_u_1_j3_L_1_mAb_S1_ =l= 0 ;
+production_order_usp_1_j3_L_3_mAb_S1__hi.. P_u_1_j3_L_3_mAb_S1_ - P_u_1_j3_L_2_mAb_S1_ =l= 0 ;
+production_order_usp_1_j3_L_4_mAb_S1__hi.. P_u_1_j3_L_4_mAb_S1_ - P_u_1_j3_L_3_mAb_S1_ =l= 0 ;
+production_order_dsp_1_j1_L_2_mAb_S1__hi.. P_d_1_j1_L_2_mAb_S1_ - P_d_1_j1_L_1_mAb_S1_ =l= 0 ;
+production_order_dsp_1_j1_L_3_mAb_S1__hi.. P_d_1_j1_L_3_mAb_S1_ - P_d_1_j1_L_2_mAb_S1_ =l= 0 ;
+production_order_dsp_1_j1_L_4_mAb_S1__hi.. P_d_1_j1_L_4_mAb_S1_ - P_d_1_j1_L_3_mAb_S1_ =l= 0 ;
+production_order_dsp_1_j2_L_2_mAb_S1__hi.. P_d_1_j2_L_2_mAb_S1_ - P_d_1_j2_L_1_mAb_S1_ =l= 0 ;
+production_order_dsp_1_j2_L_3_mAb_S1__hi.. P_d_1_j2_L_3_mAb_S1_ - P_d_1_j2_L_2_mAb_S1_ =l= 0 ;
+production_order_dsp_1_j2_L_4_mAb_S1__hi.. P_d_1_j2_L_4_mAb_S1_ - P_d_1_j2_L_3_mAb_S1_ =l= 0 ;
+production_order_dsp_1_j3_L_2_mAb_S1__hi.. P_d_1_j3_L_2_mAb_S1_ - P_d_1_j3_L_1_mAb_S1_ =l= 0 ;
+production_order_dsp_1_j3_L_3_mAb_S1__hi.. P_d_1_j3_L_3_mAb_S1_ - P_d_1_j3_L_2_mAb_S1_ =l= 0 ;
+production_order_dsp_1_j3_L_4_mAb_S1__hi.. P_d_1_j3_L_4_mAb_S1_ - P_d_1_j3_L_3_mAb_S1_ =l= 0 ;
+production_order_ff_1_j1_L_2_mAb_S1__hi.. P_g_1_j1_L_2_mAb_S1_ - P_g_1_j1_L_1_mAb_S1_ =l= 0 ;
+production_order_ff_1_j1_L_3_mAb_S1__hi.. P_g_1_j1_L_3_mAb_S1_ - P_g_1_j1_L_2_mAb_S1_ =l= 0 ;
+production_order_ff_1_j1_L_4_mAb_S1__hi.. P_g_1_j1_L_4_mAb_S1_ - P_g_1_j1_L_3_mAb_S1_ =l= 0 ;
+production_order_ff_1_j2_L_2_mAb_S1__hi.. P_g_1_j2_L_2_mAb_S1_ - P_g_1_j2_L_1_mAb_S1_ =l= 0 ;
+production_order_ff_1_j2_L_3_mAb_S1__hi.. P_g_1_j2_L_3_mAb_S1_ - P_g_1_j2_L_2_mAb_S1_ =l= 0 ;
+production_order_ff_1_j2_L_4_mAb_S1__hi.. P_g_1_j2_L_4_mAb_S1_ - P_g_1_j2_L_3_mAb_S1_ =l= 0 ;
+production_order_ff_1_j3_L_2_mAb_S1__hi.. P_g_1_j3_L_2_mAb_S1_ - P_g_1_j3_L_1_mAb_S1_ =l= 0 ;
+production_order_ff_1_j3_L_3_mAb_S1__hi.. P_g_1_j3_L_3_mAb_S1_ - P_g_1_j3_L_2_mAb_S1_ =l= 0 ;
+production_order_ff_1_j3_L_4_mAb_S1__hi.. P_g_1_j3_L_4_mAb_S1_ - P_g_1_j3_L_3_mAb_S1_ =l= 0 ;
+usp_product_allocation_1_j1_L_1_mAb__hi.. M_u_1_j1_L_1_mAb_ - Z_u_1_j1_L_1_ =l= 0 ;
+usp_product_allocation_1_j1_L_2_mAb__hi.. M_u_1_j1_L_2_mAb_ - Z_u_1_j1_L_2_ =l= 0 ;
+usp_product_allocation_1_j1_L_3_mAb__hi.. M_u_1_j1_L_3_mAb_ - Z_u_1_j1_L_3_ =l= 0 ;
+usp_product_allocation_1_j1_L_4_mAb__hi.. M_u_1_j1_L_4_mAb_ - Z_u_1_j1_L_4_ =l= 0 ;
+usp_product_allocation_1_j2_L_1_mAb__hi.. M_u_1_j2_L_1_mAb_ - Z_u_1_j2_L_1_ =l= 0 ;
+usp_product_allocation_1_j2_L_2_mAb__hi.. M_u_1_j2_L_2_mAb_ - Z_u_1_j2_L_2_ =l= 0 ;
+usp_product_allocation_1_j2_L_3_mAb__hi.. M_u_1_j2_L_3_mAb_ - Z_u_1_j2_L_3_ =l= 0 ;
+usp_product_allocation_1_j2_L_4_mAb__hi.. M_u_1_j2_L_4_mAb_ - Z_u_1_j2_L_4_ =l= 0 ;
+usp_product_allocation_1_j3_L_1_mAb__hi.. M_u_1_j3_L_1_mAb_ - Z_u_1_j3_L_1_ =l= 0 ;
+usp_product_allocation_1_j3_L_2_mAb__hi.. M_u_1_j3_L_2_mAb_ - Z_u_1_j3_L_2_ =l= 0 ;
+usp_product_allocation_1_j3_L_3_mAb__hi.. M_u_1_j3_L_3_mAb_ - Z_u_1_j3_L_3_ =l= 0 ;
+usp_product_allocation_1_j3_L_4_mAb__hi.. M_u_1_j3_L_4_mAb_ - Z_u_1_j3_L_4_ =l= 0 ;
+dsp_product_allocation_1_j1_L_1_mAb__hi.. M_d_1_j1_L_1_mAb_ - Z_d_1_j1_L_1_ =l= 0 ;
+dsp_product_allocation_1_j1_L_2_mAb__hi.. M_d_1_j1_L_2_mAb_ - Z_d_1_j1_L_2_ =l= 0 ;
+dsp_product_allocation_1_j1_L_3_mAb__hi.. M_d_1_j1_L_3_mAb_ - Z_d_1_j1_L_3_ =l= 0 ;
+dsp_product_allocation_1_j1_L_4_mAb__hi.. M_d_1_j1_L_4_mAb_ - Z_d_1_j1_L_4_ =l= 0 ;
+dsp_product_allocation_1_j2_L_1_mAb__hi.. M_d_1_j2_L_1_mAb_ - Z_d_1_j2_L_1_ =l= 0 ;
+dsp_product_allocation_1_j2_L_2_mAb__hi.. M_d_1_j2_L_2_mAb_ - Z_d_1_j2_L_2_ =l= 0 ;
+dsp_product_allocation_1_j2_L_3_mAb__hi.. M_d_1_j2_L_3_mAb_ - Z_d_1_j2_L_3_ =l= 0 ;
+dsp_product_allocation_1_j2_L_4_mAb__hi.. M_d_1_j2_L_4_mAb_ - Z_d_1_j2_L_4_ =l= 0 ;
+dsp_product_allocation_1_j3_L_1_mAb__hi.. M_d_1_j3_L_1_mAb_ - Z_d_1_j3_L_1_ =l= 0 ;
+dsp_product_allocation_1_j3_L_2_mAb__hi.. M_d_1_j3_L_2_mAb_ - Z_d_1_j3_L_2_ =l= 0 ;
+dsp_product_allocation_1_j3_L_3_mAb__hi.. M_d_1_j3_L_3_mAb_ - Z_d_1_j3_L_3_ =l= 0 ;
+dsp_product_allocation_1_j3_L_4_mAb__hi.. M_d_1_j3_L_4_mAb_ - Z_d_1_j3_L_4_ =l= 0 ;
+ff_product_allocation_1_j1_L_1_mAb__hi.. M_g_1_j1_L_1_mAb_ - Z_g_1_j1_L_1_ =l= 0 ;
+ff_product_allocation_1_j1_L_2_mAb__hi.. M_g_1_j1_L_2_mAb_ - Z_g_1_j1_L_2_ =l= 0 ;
+ff_product_allocation_1_j1_L_3_mAb__hi.. M_g_1_j1_L_3_mAb_ - Z_g_1_j1_L_3_ =l= 0 ;
+ff_product_allocation_1_j1_L_4_mAb__hi.. M_g_1_j1_L_4_mAb_ - Z_g_1_j1_L_4_ =l= 0 ;
+ff_product_allocation_1_j2_L_1_mAb__hi.. M_g_1_j2_L_1_mAb_ - Z_g_1_j2_L_1_ =l= 0 ;
+ff_product_allocation_1_j2_L_2_mAb__hi.. M_g_1_j2_L_2_mAb_ - Z_g_1_j2_L_2_ =l= 0 ;
+ff_product_allocation_1_j2_L_3_mAb__hi.. M_g_1_j2_L_3_mAb_ - Z_g_1_j2_L_3_ =l= 0 ;
+ff_product_allocation_1_j2_L_4_mAb__hi.. M_g_1_j2_L_4_mAb_ - Z_g_1_j2_L_4_ =l= 0 ;
+ff_product_allocation_1_j3_L_1_mAb__hi.. M_g_1_j3_L_1_mAb_ - Z_g_1_j3_L_1_ =l= 0 ;
+ff_product_allocation_1_j3_L_2_mAb__hi.. M_g_1_j3_L_2_mAb_ - Z_g_1_j3_L_2_ =l= 0 ;
+ff_product_allocation_1_j3_L_3_mAb__hi.. M_g_1_j3_L_3_mAb_ - Z_g_1_j3_L_3_ =l= 0 ;
+ff_product_allocation_1_j3_L_4_mAb__hi.. M_g_1_j3_L_4_mAb_ - Z_g_1_j3_L_4_ =l= 0 ;
+usp_product_compatible_1_j1_L_1_mAb_S1__hi.. W_u_1_j1_L_1_mAb_S1_ - M_u_1_j1_L_1_mAb_ =l= 0 ;
+usp_product_compatible_1_j1_L_2_mAb_S1__hi.. W_u_1_j1_L_2_mAb_S1_ - M_u_1_j1_L_2_mAb_ =l= 0 ;
+usp_product_compatible_1_j1_L_3_mAb_S1__hi.. W_u_1_j1_L_3_mAb_S1_ - M_u_1_j1_L_3_mAb_ =l= 0 ;
+usp_product_compatible_1_j1_L_4_mAb_S1__hi.. W_u_1_j1_L_4_mAb_S1_ - M_u_1_j1_L_4_mAb_ =l= 0 ;
+usp_product_compatible_1_j2_L_1_mAb_S1__hi.. W_u_1_j2_L_1_mAb_S1_ - M_u_1_j2_L_1_mAb_ =l= 0 ;
+usp_product_compatible_1_j2_L_2_mAb_S1__hi.. W_u_1_j2_L_2_mAb_S1_ - M_u_1_j2_L_2_mAb_ =l= 0 ;
+usp_product_compatible_1_j2_L_3_mAb_S1__hi.. W_u_1_j2_L_3_mAb_S1_ - M_u_1_j2_L_3_mAb_ =l= 0 ;
+usp_product_compatible_1_j2_L_4_mAb_S1__hi.. W_u_1_j2_L_4_mAb_S1_ - M_u_1_j2_L_4_mAb_ =l= 0 ;
+usp_product_compatible_1_j3_L_1_mAb_S1__hi.. W_u_1_j3_L_1_mAb_S1_ - M_u_1_j3_L_1_mAb_ =l= 0 ;
+usp_product_compatible_1_j3_L_2_mAb_S1__hi.. W_u_1_j3_L_2_mAb_S1_ - M_u_1_j3_L_2_mAb_ =l= 0 ;
+usp_product_compatible_1_j3_L_3_mAb_S1__hi.. W_u_1_j3_L_3_mAb_S1_ - M_u_1_j3_L_3_mAb_ =l= 0 ;
+usp_product_compatible_1_j3_L_4_mAb_S1__hi.. W_u_1_j3_L_4_mAb_S1_ - M_u_1_j3_L_4_mAb_ =l= 0 ;
+dsp_product_compatible_1_j1_L_1_mAb_S1__hi.. W_d_1_j1_L_1_mAb_S1_ - M_d_1_j1_L_1_mAb_ =l= 0 ;
+dsp_product_compatible_1_j1_L_2_mAb_S1__hi.. W_d_1_j1_L_2_mAb_S1_ - M_d_1_j1_L_2_mAb_ =l= 0 ;
+dsp_product_compatible_1_j1_L_3_mAb_S1__hi.. W_d_1_j1_L_3_mAb_S1_ - M_d_1_j1_L_3_mAb_ =l= 0 ;
+dsp_product_compatible_1_j1_L_4_mAb_S1__hi.. W_d_1_j1_L_4_mAb_S1_ - M_d_1_j1_L_4_mAb_ =l= 0 ;
+dsp_product_compatible_1_j2_L_1_mAb_S1__hi.. W_d_1_j2_L_1_mAb_S1_ - M_d_1_j2_L_1_mAb_ =l= 0 ;
+dsp_product_compatible_1_j2_L_2_mAb_S1__hi.. W_d_1_j2_L_2_mAb_S1_ - M_d_1_j2_L_2_mAb_ =l= 0 ;
+dsp_product_compatible_1_j2_L_3_mAb_S1__hi.. W_d_1_j2_L_3_mAb_S1_ - M_d_1_j2_L_3_mAb_ =l= 0 ;
+dsp_product_compatible_1_j2_L_4_mAb_S1__hi.. W_d_1_j2_L_4_mAb_S1_ - M_d_1_j2_L_4_mAb_ =l= 0 ;
+dsp_product_compatible_1_j3_L_1_mAb_S1__hi.. W_d_1_j3_L_1_mAb_S1_ - M_d_1_j3_L_1_mAb_ =l= 0 ;
+dsp_product_compatible_1_j3_L_2_mAb_S1__hi.. W_d_1_j3_L_2_mAb_S1_ - M_d_1_j3_L_2_mAb_ =l= 0 ;
+dsp_product_compatible_1_j3_L_3_mAb_S1__hi.. W_d_1_j3_L_3_mAb_S1_ - M_d_1_j3_L_3_mAb_ =l= 0 ;
+dsp_product_compatible_1_j3_L_4_mAb_S1__hi.. W_d_1_j3_L_4_mAb_S1_ - M_d_1_j3_L_4_mAb_ =l= 0 ;
+ff_product_compatible_1_j1_L_1_mAb_S1__hi.. W_g_1_j1_L_1_mAb_S1_ - M_g_1_j1_L_1_mAb_ =l= 0 ;
+ff_product_compatible_1_j1_L_2_mAb_S1__hi.. W_g_1_j1_L_2_mAb_S1_ - M_g_1_j1_L_2_mAb_ =l= 0 ;
+ff_product_compatible_1_j1_L_3_mAb_S1__hi.. W_g_1_j1_L_3_mAb_S1_ - M_g_1_j1_L_3_mAb_ =l= 0 ;
+ff_product_compatible_1_j1_L_4_mAb_S1__hi.. W_g_1_j1_L_4_mAb_S1_ - M_g_1_j1_L_4_mAb_ =l= 0 ;
+ff_product_compatible_1_j2_L_1_mAb_S1__hi.. W_g_1_j2_L_1_mAb_S1_ - M_g_1_j2_L_1_mAb_ =l= 0 ;
+ff_product_compatible_1_j2_L_2_mAb_S1__hi.. W_g_1_j2_L_2_mAb_S1_ - M_g_1_j2_L_2_mAb_ =l= 0 ;
+ff_product_compatible_1_j2_L_3_mAb_S1__hi.. W_g_1_j2_L_3_mAb_S1_ - M_g_1_j2_L_3_mAb_ =l= 0 ;
+ff_product_compatible_1_j2_L_4_mAb_S1__hi.. W_g_1_j2_L_4_mAb_S1_ - M_g_1_j2_L_4_mAb_ =l= 0 ;
+ff_product_compatible_1_j3_L_1_mAb_S1__hi.. W_g_1_j3_L_1_mAb_S1_ - M_g_1_j3_L_1_mAb_ =l= 0 ;
+ff_product_compatible_1_j3_L_2_mAb_S1__hi.. W_g_1_j3_L_2_mAb_S1_ - M_g_1_j3_L_2_mAb_ =l= 0 ;
+ff_product_compatible_1_j3_L_3_mAb_S1__hi.. W_g_1_j3_L_3_mAb_S1_ - M_g_1_j3_L_3_mAb_ =l= 0 ;
+ff_product_compatible_1_j3_L_4_mAb_S1__hi.. W_g_1_j3_L_4_mAb_S1_ - M_g_1_j3_L_4_mAb_ =l= 0 ;
+network_link_jk_1_j1_k1__hi.. X_jk_1_j1_k1_ - Y_j_1_j1_ =l= 0 ;
+network_link_jk_1_j2_k1__hi.. X_jk_1_j2_k1_ - Y_j_1_j2_ =l= 0 ;
+network_link_jk_1_j3_k1__hi.. X_jk_1_j3_k1_ - Y_j_1_j3_ =l= 0 ;
+network_link_kl_1_k1_l1__hi.. X_kl_1_k1_l1_ - Y_k_1_k1_ =l= 0 ;
+network_link_kl_1_k1_l2__hi.. X_kl_1_k1_l2_ - Y_k_1_k1_ =l= 0 ;
+network_link_kl_1_k1_l3__hi.. X_kl_1_k1_l3_ - Y_k_1_k1_ =l= 0 ;
+network_link_kl_1_k1_l4__hi.. X_kl_1_k1_l4_ - Y_k_1_k1_ =l= 0 ;
+network_link_kl_1_k1_l5__hi.. X_kl_1_k1_l5_ - Y_k_1_k1_ =l= 0 ;
+sourcing_link_jk_1_k1__hi.. Y_k_1_k1_ - (X_jk_1_j1_k1_ + X_jk_1_j2_k1_ + X_jk_1_j3_k1_) =l= 0 ;
+inventory_ud_1_j1_L_mAb_S1_.. I_u_1_j1_L_mAb_S1_ - (B_u_1_j1_L_1_mAb_S1_ + B_u_1_j1_L_2_mAb_S1_ + B_u_1_j1_L_3_mAb_S1_ + B_u_1_j1_L_4_mAb_S1_ - (B_d_1_j1_L_1_mAb_S1_ + B_d_1_j1_L_2_mAb_S1_ + B_d_1_j1_L_3_mAb_S1_ + B_d_1_j1_L_4_mAb_S1_)) =e= 0 ;
+inventory_ud_1_j2_L_mAb_S1_.. I_u_1_j2_L_mAb_S1_ - (B_u_1_j2_L_1_mAb_S1_ + B_u_1_j2_L_2_mAb_S1_ + B_u_1_j2_L_3_mAb_S1_ + B_u_1_j2_L_4_mAb_S1_ - (B_d_1_j2_L_1_mAb_S1_ + B_d_1_j2_L_2_mAb_S1_ + B_d_1_j2_L_3_mAb_S1_ + B_d_1_j2_L_4_mAb_S1_)) =e= 0 ;
+inventory_ud_1_j3_L_mAb_S1_.. I_u_1_j3_L_mAb_S1_ - (B_u_1_j3_L_1_mAb_S1_ + B_u_1_j3_L_2_mAb_S1_ + B_u_1_j3_L_3_mAb_S1_ + B_u_1_j3_L_4_mAb_S1_ - (B_d_1_j3_L_1_mAb_S1_ + B_d_1_j3_L_2_mAb_S1_ + B_d_1_j3_L_3_mAb_S1_ + B_d_1_j3_L_4_mAb_S1_)) =e= 0 ;
+inventory_dg_1_j1_L_mAb_S1_.. I_d_1_j1_L_mAb_S1_ - (B_d_1_j1_L_1_mAb_S1_ + B_d_1_j1_L_2_mAb_S1_ + B_d_1_j1_L_3_mAb_S1_ + B_d_1_j1_L_4_mAb_S1_ - (B_g_1_j1_L_1_mAb_S1_ + B_g_1_j1_L_2_mAb_S1_ + B_g_1_j1_L_3_mAb_S1_ + B_g_1_j1_L_4_mAb_S1_)) =e= 0 ;
+inventory_dg_1_j2_L_mAb_S1_.. I_d_1_j2_L_mAb_S1_ - (B_d_1_j2_L_1_mAb_S1_ + B_d_1_j2_L_2_mAb_S1_ + B_d_1_j2_L_3_mAb_S1_ + B_d_1_j2_L_4_mAb_S1_ - (B_g_1_j2_L_1_mAb_S1_ + B_g_1_j2_L_2_mAb_S1_ + B_g_1_j2_L_3_mAb_S1_ + B_g_1_j2_L_4_mAb_S1_)) =e= 0 ;
+inventory_dg_1_j3_L_mAb_S1_.. I_d_1_j3_L_mAb_S1_ - (B_d_1_j3_L_1_mAb_S1_ + B_d_1_j3_L_2_mAb_S1_ + B_d_1_j3_L_3_mAb_S1_ + B_d_1_j3_L_4_mAb_S1_ - (B_g_1_j3_L_1_mAb_S1_ + B_g_1_j3_L_2_mAb_S1_ + B_g_1_j3_L_3_mAb_S1_ + B_g_1_j3_L_4_mAb_S1_)) =e= 0 ;
+inventory_j_1_j1_L_mAb_S1_.. I_g_1_j1_L_mAb_S1_ - (B_g_1_j1_L_1_mAb_S1_ + B_g_1_j1_L_2_mAb_S1_ + B_g_1_j1_L_3_mAb_S1_ + B_g_1_j1_L_4_mAb_S1_ - Q_jk_1_j1_k1_L_mAb_S1_) =e= 0 ;
+inventory_j_1_j2_L_mAb_S1_.. I_g_1_j2_L_mAb_S1_ - (B_g_1_j2_L_1_mAb_S1_ + B_g_1_j2_L_2_mAb_S1_ + B_g_1_j2_L_3_mAb_S1_ + B_g_1_j2_L_4_mAb_S1_ - Q_jk_1_j2_k1_L_mAb_S1_) =e= 0 ;
+inventory_j_1_j3_L_mAb_S1_.. I_g_1_j3_L_mAb_S1_ - (B_g_1_j3_L_1_mAb_S1_ + B_g_1_j3_L_2_mAb_S1_ + B_g_1_j3_L_3_mAb_S1_ + B_g_1_j3_L_4_mAb_S1_ - Q_jk_1_j3_k1_L_mAb_S1_) =e= 0 ;
+inventory_k_1_k1_L_mAb_S1_.. I_k_1_k1_L_mAb_S1_ - (Q_jk_1_j1_k1_L_mAb_S1_ + Q_jk_1_j2_k1_L_mAb_S1_ + Q_jk_1_j3_k1_L_mAb_S1_ - (Q_kl_1_k1_l1_L_mAb_S1_ + Q_kl_1_k1_l2_L_mAb_S1_ + Q_kl_1_k1_l3_L_mAb_S1_ + Q_kl_1_k1_l4_L_mAb_S1_ + Q_kl_1_k1_l5_L_mAb_S1_)) =e= 0 ;
+inventory_l_1_l1_L_mAb_S1_.. I_l_1_l1_L_mAb_S1_ - (Q_kl_1_k1_l1_L_mAb_S1_ - S_l_1_l1_L_mAb_S1_) =e= 0 ;
+inventory_l_1_l2_L_mAb_S1_.. I_l_1_l2_L_mAb_S1_ - (Q_kl_1_k1_l2_L_mAb_S1_ - S_l_1_l2_L_mAb_S1_) =e= 0 ;
+inventory_l_1_l3_L_mAb_S1_.. I_l_1_l3_L_mAb_S1_ - (Q_kl_1_k1_l3_L_mAb_S1_ - S_l_1_l3_L_mAb_S1_) =e= 0 ;
+inventory_l_1_l4_L_mAb_S1_.. I_l_1_l4_L_mAb_S1_ - (Q_kl_1_k1_l4_L_mAb_S1_ - S_l_1_l4_L_mAb_S1_) =e= 0 ;
+inventory_l_1_l5_L_mAb_S1_.. I_l_1_l5_L_mAb_S1_ - (Q_kl_1_k1_l5_L_mAb_S1_ - S_l_1_l5_L_mAb_S1_) =e= 0 ;
+transport_flow_jk_1_j1_k1_mAb_S1_.. transport_jk_1_j1_k1_mAb_S1_ + (-4.65)*Q_jk_1_j1_k1_L_mAb_S1_ =e= 0 ;
+transport_flow_jk_1_j2_k1_mAb_S1_.. transport_jk_1_j2_k1_mAb_S1_ + (-4.65)*Q_jk_1_j2_k1_L_mAb_S1_ =e= 0 ;
+transport_flow_jk_1_j3_k1_mAb_S1_.. transport_jk_1_j3_k1_mAb_S1_ + (-4.65)*Q_jk_1_j3_k1_L_mAb_S1_ =e= 0 ;
+transport_flow_kl_1_k1_l1_mAb_S1_.. transport_kl_1_k1_l1_mAb_S1_ + (-4.65)*Q_kl_1_k1_l1_L_mAb_S1_ =e= 0 ;
+transport_flow_kl_1_k1_l2_mAb_S1_.. transport_kl_1_k1_l2_mAb_S1_ + (-4.65)*Q_kl_1_k1_l2_L_mAb_S1_ =e= 0 ;
+transport_flow_kl_1_k1_l3_mAb_S1_.. transport_kl_1_k1_l3_mAb_S1_ + (-4.65)*Q_kl_1_k1_l3_L_mAb_S1_ =e= 0 ;
+transport_flow_kl_1_k1_l4_mAb_S1_.. transport_kl_1_k1_l4_mAb_S1_ + (-4.65)*Q_kl_1_k1_l4_L_mAb_S1_ =e= 0 ;
+transport_flow_kl_1_k1_l5_mAb_S1_.. transport_kl_1_k1_l5_mAb_S1_ + (-4.65)*Q_kl_1_k1_l5_L_mAb_S1_ =e= 0 ;
+sales_product_1_l1_mAb_S1_.. Sales_1_l1_mAb_S1_ + (-4.65)*S_l_1_l1_L_mAb_S1_ =e= 0 ;
+sales_product_1_l2_mAb_S1_.. Sales_1_l2_mAb_S1_ + (-4.65)*S_l_1_l2_L_mAb_S1_ =e= 0 ;
+sales_product_1_l3_mAb_S1_.. Sales_1_l3_mAb_S1_ + (-4.65)*S_l_1_l3_L_mAb_S1_ =e= 0 ;
+sales_product_1_l4_mAb_S1_.. Sales_1_l4_mAb_S1_ + (-4.65)*S_l_1_l4_L_mAb_S1_ =e= 0 ;
+sales_product_1_l5_mAb_S1_.. Sales_1_l5_mAb_S1_ + (-4.65)*S_l_1_l5_L_mAb_S1_ =e= 0 ;
+usp_time_allocation_max_1_j1_L_1_mAb_S1__hi.. T_u_1_j1_L_1_mAb_S1_ + (-329)*W_u_1_j1_L_1_mAb_S1_ =l= 0 ;
+usp_time_allocation_max_1_j1_L_2_mAb_S1__hi.. T_u_1_j1_L_2_mAb_S1_ + (-329)*W_u_1_j1_L_2_mAb_S1_ =l= 0 ;
+usp_time_allocation_max_1_j1_L_3_mAb_S1__hi.. T_u_1_j1_L_3_mAb_S1_ + (-329)*W_u_1_j1_L_3_mAb_S1_ =l= 0 ;
+usp_time_allocation_max_1_j1_L_4_mAb_S1__hi.. T_u_1_j1_L_4_mAb_S1_ + (-329)*W_u_1_j1_L_4_mAb_S1_ =l= 0 ;
+usp_time_allocation_max_1_j2_L_1_mAb_S1__hi.. T_u_1_j2_L_1_mAb_S1_ + (-329)*W_u_1_j2_L_1_mAb_S1_ =l= 0 ;
+usp_time_allocation_max_1_j2_L_2_mAb_S1__hi.. T_u_1_j2_L_2_mAb_S1_ + (-329)*W_u_1_j2_L_2_mAb_S1_ =l= 0 ;
+usp_time_allocation_max_1_j2_L_3_mAb_S1__hi.. T_u_1_j2_L_3_mAb_S1_ + (-329)*W_u_1_j2_L_3_mAb_S1_ =l= 0 ;
+usp_time_allocation_max_1_j2_L_4_mAb_S1__hi.. T_u_1_j2_L_4_mAb_S1_ + (-329)*W_u_1_j2_L_4_mAb_S1_ =l= 0 ;
+usp_time_allocation_max_1_j3_L_1_mAb_S1__hi.. T_u_1_j3_L_1_mAb_S1_ + (-329)*W_u_1_j3_L_1_mAb_S1_ =l= 0 ;
+usp_time_allocation_max_1_j3_L_2_mAb_S1__hi.. T_u_1_j3_L_2_mAb_S1_ + (-329)*W_u_1_j3_L_2_mAb_S1_ =l= 0 ;
+usp_time_allocation_max_1_j3_L_3_mAb_S1__hi.. T_u_1_j3_L_3_mAb_S1_ + (-329)*W_u_1_j3_L_3_mAb_S1_ =l= 0 ;
+usp_time_allocation_max_1_j3_L_4_mAb_S1__hi.. T_u_1_j3_L_4_mAb_S1_ + (-329)*W_u_1_j3_L_4_mAb_S1_ =l= 0 ;
+usp_time_allocation_min_1_j1_L_1_mAb_S1__hi.. 0 - T_u_1_j1_L_1_mAb_S1_ =l= 0 ;
+usp_time_allocation_min_1_j1_L_2_mAb_S1__hi.. 0 - T_u_1_j1_L_2_mAb_S1_ =l= 0 ;
+usp_time_allocation_min_1_j1_L_3_mAb_S1__hi.. 0 - T_u_1_j1_L_3_mAb_S1_ =l= 0 ;
+usp_time_allocation_min_1_j1_L_4_mAb_S1__hi.. 0 - T_u_1_j1_L_4_mAb_S1_ =l= 0 ;
+usp_time_allocation_min_1_j2_L_1_mAb_S1__hi.. 0 - T_u_1_j2_L_1_mAb_S1_ =l= 0 ;
+usp_time_allocation_min_1_j2_L_2_mAb_S1__hi.. 0 - T_u_1_j2_L_2_mAb_S1_ =l= 0 ;
+usp_time_allocation_min_1_j2_L_3_mAb_S1__hi.. 0 - T_u_1_j2_L_3_mAb_S1_ =l= 0 ;
+usp_time_allocation_min_1_j2_L_4_mAb_S1__hi.. 0 - T_u_1_j2_L_4_mAb_S1_ =l= 0 ;
+usp_time_allocation_min_1_j3_L_1_mAb_S1__hi.. 0 - T_u_1_j3_L_1_mAb_S1_ =l= 0 ;
+usp_time_allocation_min_1_j3_L_2_mAb_S1__hi.. 0 - T_u_1_j3_L_2_mAb_S1_ =l= 0 ;
+usp_time_allocation_min_1_j3_L_3_mAb_S1__hi.. 0 - T_u_1_j3_L_3_mAb_S1_ =l= 0 ;
+usp_time_allocation_min_1_j3_L_4_mAb_S1__hi.. 0 - T_u_1_j3_L_4_mAb_S1_ =l= 0 ;
+max_utilisation_rule_1_j1_L_1_S1_mAb__hi.. T_u_1_j1_L_1_mAb_S1_ + (-329) =l= 0 ;
+max_utilisation_rule_1_j1_L_2_S1_mAb__hi.. T_u_1_j1_L_2_mAb_S1_ + (-329) =l= 0 ;
+max_utilisation_rule_1_j1_L_3_S1_mAb__hi.. T_u_1_j1_L_3_mAb_S1_ + (-329) =l= 0 ;
+max_utilisation_rule_1_j1_L_4_S1_mAb__hi.. T_u_1_j1_L_4_mAb_S1_ + (-329) =l= 0 ;
+max_utilisation_rule_1_j2_L_1_S1_mAb__hi.. T_u_1_j2_L_1_mAb_S1_ + (-329) =l= 0 ;
+max_utilisation_rule_1_j2_L_2_S1_mAb__hi.. T_u_1_j2_L_2_mAb_S1_ + (-329) =l= 0 ;
+max_utilisation_rule_1_j2_L_3_S1_mAb__hi.. T_u_1_j2_L_3_mAb_S1_ + (-329) =l= 0 ;
+max_utilisation_rule_1_j2_L_4_S1_mAb__hi.. T_u_1_j2_L_4_mAb_S1_ + (-329) =l= 0 ;
+max_utilisation_rule_1_j3_L_1_S1_mAb__hi.. T_u_1_j3_L_1_mAb_S1_ + (-329) =l= 0 ;
+max_utilisation_rule_1_j3_L_2_S1_mAb__hi.. T_u_1_j3_L_2_mAb_S1_ + (-329) =l= 0 ;
+max_utilisation_rule_1_j3_L_3_S1_mAb__hi.. T_u_1_j3_L_3_mAb_S1_ + (-329) =l= 0 ;
+max_utilisation_rule_1_j3_L_4_S1_mAb__hi.. T_u_1_j3_L_4_mAb_S1_ + (-329) =l= 0 ;
+dsp_time_allocation_max_1_j1_L_1_mAb_S1__hi.. T_d_1_j1_L_1_mAb_S1_ + (-329)*W_d_1_j1_L_1_mAb_S1_ =l= 0 ;
+dsp_time_allocation_max_1_j1_L_2_mAb_S1__hi.. T_d_1_j1_L_2_mAb_S1_ + (-329)*W_d_1_j1_L_2_mAb_S1_ =l= 0 ;
+dsp_time_allocation_max_1_j1_L_3_mAb_S1__hi.. T_d_1_j1_L_3_mAb_S1_ + (-329)*W_d_1_j1_L_3_mAb_S1_ =l= 0 ;
+dsp_time_allocation_max_1_j1_L_4_mAb_S1__hi.. T_d_1_j1_L_4_mAb_S1_ + (-329)*W_d_1_j1_L_4_mAb_S1_ =l= 0 ;
+dsp_time_allocation_max_1_j2_L_1_mAb_S1__hi.. T_d_1_j2_L_1_mAb_S1_ + (-329)*W_d_1_j2_L_1_mAb_S1_ =l= 0 ;
+dsp_time_allocation_max_1_j2_L_2_mAb_S1__hi.. T_d_1_j2_L_2_mAb_S1_ + (-329)*W_d_1_j2_L_2_mAb_S1_ =l= 0 ;
+dsp_time_allocation_max_1_j2_L_3_mAb_S1__hi.. T_d_1_j2_L_3_mAb_S1_ + (-329)*W_d_1_j2_L_3_mAb_S1_ =l= 0 ;
+dsp_time_allocation_max_1_j2_L_4_mAb_S1__hi.. T_d_1_j2_L_4_mAb_S1_ + (-329)*W_d_1_j2_L_4_mAb_S1_ =l= 0 ;
+dsp_time_allocation_max_1_j3_L_1_mAb_S1__hi.. T_d_1_j3_L_1_mAb_S1_ + (-329)*W_d_1_j3_L_1_mAb_S1_ =l= 0 ;
+dsp_time_allocation_max_1_j3_L_2_mAb_S1__hi.. T_d_1_j3_L_2_mAb_S1_ + (-329)*W_d_1_j3_L_2_mAb_S1_ =l= 0 ;
+dsp_time_allocation_max_1_j3_L_3_mAb_S1__hi.. T_d_1_j3_L_3_mAb_S1_ + (-329)*W_d_1_j3_L_3_mAb_S1_ =l= 0 ;
+dsp_time_allocation_max_1_j3_L_4_mAb_S1__hi.. T_d_1_j3_L_4_mAb_S1_ + (-329)*W_d_1_j3_L_4_mAb_S1_ =l= 0 ;
+dsp_time_allocation_min_1_j1_L_1_mAb_S1__hi.. 0 - T_d_1_j1_L_1_mAb_S1_ =l= 0 ;
+dsp_time_allocation_min_1_j1_L_2_mAb_S1__hi.. 0 - T_d_1_j1_L_2_mAb_S1_ =l= 0 ;
+dsp_time_allocation_min_1_j1_L_3_mAb_S1__hi.. 0 - T_d_1_j1_L_3_mAb_S1_ =l= 0 ;
+dsp_time_allocation_min_1_j1_L_4_mAb_S1__hi.. 0 - T_d_1_j1_L_4_mAb_S1_ =l= 0 ;
+dsp_time_allocation_min_1_j2_L_1_mAb_S1__hi.. 0 - T_d_1_j2_L_1_mAb_S1_ =l= 0 ;
+dsp_time_allocation_min_1_j2_L_2_mAb_S1__hi.. 0 - T_d_1_j2_L_2_mAb_S1_ =l= 0 ;
+dsp_time_allocation_min_1_j2_L_3_mAb_S1__hi.. 0 - T_d_1_j2_L_3_mAb_S1_ =l= 0 ;
+dsp_time_allocation_min_1_j2_L_4_mAb_S1__hi.. 0 - T_d_1_j2_L_4_mAb_S1_ =l= 0 ;
+dsp_time_allocation_min_1_j3_L_1_mAb_S1__hi.. 0 - T_d_1_j3_L_1_mAb_S1_ =l= 0 ;
+dsp_time_allocation_min_1_j3_L_2_mAb_S1__hi.. 0 - T_d_1_j3_L_2_mAb_S1_ =l= 0 ;
+dsp_time_allocation_min_1_j3_L_3_mAb_S1__hi.. 0 - T_d_1_j3_L_3_mAb_S1_ =l= 0 ;
+dsp_time_allocation_min_1_j3_L_4_mAb_S1__hi.. 0 - T_d_1_j3_L_4_mAb_S1_ =l= 0 ;
+ff_time_allocation_max_1_j1_L_1_mAb_S1__hi.. T_g_1_j1_L_1_mAb_S1_ + (-329)*W_g_1_j1_L_1_mAb_S1_ =l= 0 ;
+ff_time_allocation_max_1_j1_L_2_mAb_S1__hi.. T_g_1_j1_L_2_mAb_S1_ + (-329)*W_g_1_j1_L_2_mAb_S1_ =l= 0 ;
+ff_time_allocation_max_1_j1_L_3_mAb_S1__hi.. T_g_1_j1_L_3_mAb_S1_ + (-329)*W_g_1_j1_L_3_mAb_S1_ =l= 0 ;
+ff_time_allocation_max_1_j1_L_4_mAb_S1__hi.. T_g_1_j1_L_4_mAb_S1_ + (-329)*W_g_1_j1_L_4_mAb_S1_ =l= 0 ;
+ff_time_allocation_max_1_j2_L_1_mAb_S1__hi.. T_g_1_j2_L_1_mAb_S1_ + (-329)*W_g_1_j2_L_1_mAb_S1_ =l= 0 ;
+ff_time_allocation_max_1_j2_L_2_mAb_S1__hi.. T_g_1_j2_L_2_mAb_S1_ + (-329)*W_g_1_j2_L_2_mAb_S1_ =l= 0 ;
+ff_time_allocation_max_1_j2_L_3_mAb_S1__hi.. T_g_1_j2_L_3_mAb_S1_ + (-329)*W_g_1_j2_L_3_mAb_S1_ =l= 0 ;
+ff_time_allocation_max_1_j2_L_4_mAb_S1__hi.. T_g_1_j2_L_4_mAb_S1_ + (-329)*W_g_1_j2_L_4_mAb_S1_ =l= 0 ;
+ff_time_allocation_max_1_j3_L_1_mAb_S1__hi.. T_g_1_j3_L_1_mAb_S1_ + (-329)*W_g_1_j3_L_1_mAb_S1_ =l= 0 ;
+ff_time_allocation_max_1_j3_L_2_mAb_S1__hi.. T_g_1_j3_L_2_mAb_S1_ + (-329)*W_g_1_j3_L_2_mAb_S1_ =l= 0 ;
+ff_time_allocation_max_1_j3_L_3_mAb_S1__hi.. T_g_1_j3_L_3_mAb_S1_ + (-329)*W_g_1_j3_L_3_mAb_S1_ =l= 0 ;
+ff_time_allocation_max_1_j3_L_4_mAb_S1__hi.. T_g_1_j3_L_4_mAb_S1_ + (-329)*W_g_1_j3_L_4_mAb_S1_ =l= 0 ;
+ff_time_allocation_min_1_j1_L_1_mAb_S1__hi.. 0 - T_g_1_j1_L_1_mAb_S1_ =l= 0 ;
+ff_time_allocation_min_1_j1_L_2_mAb_S1__hi.. 0 - T_g_1_j1_L_2_mAb_S1_ =l= 0 ;
+ff_time_allocation_min_1_j1_L_3_mAb_S1__hi.. 0 - T_g_1_j1_L_3_mAb_S1_ =l= 0 ;
+ff_time_allocation_min_1_j1_L_4_mAb_S1__hi.. 0 - T_g_1_j1_L_4_mAb_S1_ =l= 0 ;
+ff_time_allocation_min_1_j2_L_1_mAb_S1__hi.. 0 - T_g_1_j2_L_1_mAb_S1_ =l= 0 ;
+ff_time_allocation_min_1_j2_L_2_mAb_S1__hi.. 0 - T_g_1_j2_L_2_mAb_S1_ =l= 0 ;
+ff_time_allocation_min_1_j2_L_3_mAb_S1__hi.. 0 - T_g_1_j2_L_3_mAb_S1_ =l= 0 ;
+ff_time_allocation_min_1_j2_L_4_mAb_S1__hi.. 0 - T_g_1_j2_L_4_mAb_S1_ =l= 0 ;
+ff_time_allocation_min_1_j3_L_1_mAb_S1__hi.. 0 - T_g_1_j3_L_1_mAb_S1_ =l= 0 ;
+ff_time_allocation_min_1_j3_L_2_mAb_S1__hi.. 0 - T_g_1_j3_L_2_mAb_S1_ =l= 0 ;
+ff_time_allocation_min_1_j3_L_3_mAb_S1__hi.. 0 - T_g_1_j3_L_3_mAb_S1_ =l= 0 ;
+ff_time_allocation_min_1_j3_L_4_mAb_S1__hi.. 0 - T_g_1_j3_L_4_mAb_S1_ =l= 0 ;
+ff_batches_1_j1_L_1_mAb_S1_.. B_g_1_j1_L_1_mAb_S1_ - (T_g_1_j1_L_1_mAb_S1_ + (-0.13541666666666666)*W_g_1_j1_L_1_mAb_S1_ + W_g_1_j1_L_1_mAb_S1_) =e= 0 ;
+ff_batches_1_j1_L_2_mAb_S1_.. B_g_1_j1_L_2_mAb_S1_ - (T_g_1_j1_L_2_mAb_S1_ + (-0.13541666666666666)*W_g_1_j1_L_2_mAb_S1_ + W_g_1_j1_L_2_mAb_S1_) =e= 0 ;
+ff_batches_1_j1_L_3_mAb_S1_.. B_g_1_j1_L_3_mAb_S1_ - (T_g_1_j1_L_3_mAb_S1_ + (-0.13541666666666666)*W_g_1_j1_L_3_mAb_S1_ + W_g_1_j1_L_3_mAb_S1_) =e= 0 ;
+ff_batches_1_j1_L_4_mAb_S1_.. B_g_1_j1_L_4_mAb_S1_ - (T_g_1_j1_L_4_mAb_S1_ + (-0.13541666666666666)*W_g_1_j1_L_4_mAb_S1_ + W_g_1_j1_L_4_mAb_S1_) =e= 0 ;
+ff_batches_1_j2_L_1_mAb_S1_.. B_g_1_j2_L_1_mAb_S1_ - (T_g_1_j2_L_1_mAb_S1_ + (-0.13541666666666666)*W_g_1_j2_L_1_mAb_S1_ + W_g_1_j2_L_1_mAb_S1_) =e= 0 ;
+ff_batches_1_j2_L_2_mAb_S1_.. B_g_1_j2_L_2_mAb_S1_ - (T_g_1_j2_L_2_mAb_S1_ + (-0.13541666666666666)*W_g_1_j2_L_2_mAb_S1_ + W_g_1_j2_L_2_mAb_S1_) =e= 0 ;
+ff_batches_1_j2_L_3_mAb_S1_.. B_g_1_j2_L_3_mAb_S1_ - (T_g_1_j2_L_3_mAb_S1_ + (-0.13541666666666666)*W_g_1_j2_L_3_mAb_S1_ + W_g_1_j2_L_3_mAb_S1_) =e= 0 ;
+ff_batches_1_j2_L_4_mAb_S1_.. B_g_1_j2_L_4_mAb_S1_ - (T_g_1_j2_L_4_mAb_S1_ + (-0.13541666666666666)*W_g_1_j2_L_4_mAb_S1_ + W_g_1_j2_L_4_mAb_S1_) =e= 0 ;
+ff_batches_1_j3_L_1_mAb_S1_.. B_g_1_j3_L_1_mAb_S1_ - (T_g_1_j3_L_1_mAb_S1_ + (-0.13541666666666666)*W_g_1_j3_L_1_mAb_S1_ + W_g_1_j3_L_1_mAb_S1_) =e= 0 ;
+ff_batches_1_j3_L_2_mAb_S1_.. B_g_1_j3_L_2_mAb_S1_ - (T_g_1_j3_L_2_mAb_S1_ + (-0.13541666666666666)*W_g_1_j3_L_2_mAb_S1_ + W_g_1_j3_L_2_mAb_S1_) =e= 0 ;
+ff_batches_1_j3_L_3_mAb_S1_.. B_g_1_j3_L_3_mAb_S1_ - (T_g_1_j3_L_3_mAb_S1_ + (-0.13541666666666666)*W_g_1_j3_L_3_mAb_S1_ + W_g_1_j3_L_3_mAb_S1_) =e= 0 ;
+ff_batches_1_j3_L_4_mAb_S1_.. B_g_1_j3_L_4_mAb_S1_ - (T_g_1_j3_L_4_mAb_S1_ + (-0.13541666666666666)*W_g_1_j3_L_4_mAb_S1_ + W_g_1_j3_L_4_mAb_S1_) =e= 0 ;
+usp_batches_1_j1_L_1_mAb_S1_.. B_u_1_j1_L_1_mAb_S1_ - (W_u_1_j1_L_1_mAb_S1_ + 0.4*(T_u_1_j1_L_1_mAb_S1_ + (-27.46875)*W_u_1_j1_L_1_mAb_S1_)) =e= 0 ;
+usp_batches_1_j1_L_2_mAb_S1_.. B_u_1_j1_L_2_mAb_S1_ - (W_u_1_j1_L_2_mAb_S1_ + 0.4*(T_u_1_j1_L_2_mAb_S1_ + (-27.46875)*W_u_1_j1_L_2_mAb_S1_)) =e= 0 ;
+usp_batches_1_j1_L_3_mAb_S1_.. B_u_1_j1_L_3_mAb_S1_ - (W_u_1_j1_L_3_mAb_S1_ + 0.4*(T_u_1_j1_L_3_mAb_S1_ + (-27.46875)*W_u_1_j1_L_3_mAb_S1_)) =e= 0 ;
+usp_batches_1_j1_L_4_mAb_S1_.. B_u_1_j1_L_4_mAb_S1_ - (W_u_1_j1_L_4_mAb_S1_ + 0.4*(T_u_1_j1_L_4_mAb_S1_ + (-27.46875)*W_u_1_j1_L_4_mAb_S1_)) =e= 0 ;
+usp_batches_1_j2_L_1_mAb_S1_.. B_u_1_j2_L_1_mAb_S1_ - (W_u_1_j2_L_1_mAb_S1_ + 0.4*(T_u_1_j2_L_1_mAb_S1_ + (-27.46875)*W_u_1_j2_L_1_mAb_S1_)) =e= 0 ;
+usp_batches_1_j2_L_2_mAb_S1_.. B_u_1_j2_L_2_mAb_S1_ - (W_u_1_j2_L_2_mAb_S1_ + 0.4*(T_u_1_j2_L_2_mAb_S1_ + (-27.46875)*W_u_1_j2_L_2_mAb_S1_)) =e= 0 ;
+usp_batches_1_j2_L_3_mAb_S1_.. B_u_1_j2_L_3_mAb_S1_ - (W_u_1_j2_L_3_mAb_S1_ + 0.4*(T_u_1_j2_L_3_mAb_S1_ + (-27.46875)*W_u_1_j2_L_3_mAb_S1_)) =e= 0 ;
+usp_batches_1_j2_L_4_mAb_S1_.. B_u_1_j2_L_4_mAb_S1_ - (W_u_1_j2_L_4_mAb_S1_ + 0.4*(T_u_1_j2_L_4_mAb_S1_ + (-27.46875)*W_u_1_j2_L_4_mAb_S1_)) =e= 0 ;
+usp_batches_1_j3_L_1_mAb_S1_.. B_u_1_j3_L_1_mAb_S1_ - (W_u_1_j3_L_1_mAb_S1_ + 0.4*(T_u_1_j3_L_1_mAb_S1_ + (-27.46875)*W_u_1_j3_L_1_mAb_S1_)) =e= 0 ;
+usp_batches_1_j3_L_2_mAb_S1_.. B_u_1_j3_L_2_mAb_S1_ - (W_u_1_j3_L_2_mAb_S1_ + 0.4*(T_u_1_j3_L_2_mAb_S1_ + (-27.46875)*W_u_1_j3_L_2_mAb_S1_)) =e= 0 ;
+usp_batches_1_j3_L_3_mAb_S1_.. B_u_1_j3_L_3_mAb_S1_ - (W_u_1_j3_L_3_mAb_S1_ + 0.4*(T_u_1_j3_L_3_mAb_S1_ + (-27.46875)*W_u_1_j3_L_3_mAb_S1_)) =e= 0 ;
+usp_batches_1_j3_L_4_mAb_S1_.. B_u_1_j3_L_4_mAb_S1_ - (W_u_1_j3_L_4_mAb_S1_ + 0.4*(T_u_1_j3_L_4_mAb_S1_ + (-27.46875)*W_u_1_j3_L_4_mAb_S1_)) =e= 0 ;
+dsp_batches_1_j1_L_1_mAb_S1_.. B_d_1_j1_L_1_mAb_S1_ - (T_d_1_j1_L_1_mAb_S1_ + (-1.472083333333335)*W_d_1_j1_L_1_mAb_S1_ + W_d_1_j1_L_1_mAb_S1_) =e= 0 ;
+dsp_batches_1_j1_L_2_mAb_S1_.. B_d_1_j1_L_2_mAb_S1_ - (T_d_1_j1_L_2_mAb_S1_ + (-1.472083333333335)*W_d_1_j1_L_2_mAb_S1_ + W_d_1_j1_L_2_mAb_S1_) =e= 0 ;
+dsp_batches_1_j1_L_3_mAb_S1_.. B_d_1_j1_L_3_mAb_S1_ - (T_d_1_j1_L_3_mAb_S1_ + (-1.472083333333335)*W_d_1_j1_L_3_mAb_S1_ + W_d_1_j1_L_3_mAb_S1_) =e= 0 ;
+dsp_batches_1_j1_L_4_mAb_S1_.. B_d_1_j1_L_4_mAb_S1_ - (T_d_1_j1_L_4_mAb_S1_ + (-1.472083333333335)*W_d_1_j1_L_4_mAb_S1_ + W_d_1_j1_L_4_mAb_S1_) =e= 0 ;
+dsp_batches_1_j2_L_1_mAb_S1_.. B_d_1_j2_L_1_mAb_S1_ - (T_d_1_j2_L_1_mAb_S1_ + (-1.472083333333335)*W_d_1_j2_L_1_mAb_S1_ + W_d_1_j2_L_1_mAb_S1_) =e= 0 ;
+dsp_batches_1_j2_L_2_mAb_S1_.. B_d_1_j2_L_2_mAb_S1_ - (T_d_1_j2_L_2_mAb_S1_ + (-1.472083333333335)*W_d_1_j2_L_2_mAb_S1_ + W_d_1_j2_L_2_mAb_S1_) =e= 0 ;
+dsp_batches_1_j2_L_3_mAb_S1_.. B_d_1_j2_L_3_mAb_S1_ - (T_d_1_j2_L_3_mAb_S1_ + (-1.472083333333335)*W_d_1_j2_L_3_mAb_S1_ + W_d_1_j2_L_3_mAb_S1_) =e= 0 ;
+dsp_batches_1_j2_L_4_mAb_S1_.. B_d_1_j2_L_4_mAb_S1_ - (T_d_1_j2_L_4_mAb_S1_ + (-1.472083333333335)*W_d_1_j2_L_4_mAb_S1_ + W_d_1_j2_L_4_mAb_S1_) =e= 0 ;
+dsp_batches_1_j3_L_1_mAb_S1_.. B_d_1_j3_L_1_mAb_S1_ - (T_d_1_j3_L_1_mAb_S1_ + (-1.472083333333335)*W_d_1_j3_L_1_mAb_S1_ + W_d_1_j3_L_1_mAb_S1_) =e= 0 ;
+dsp_batches_1_j3_L_2_mAb_S1_.. B_d_1_j3_L_2_mAb_S1_ - (T_d_1_j3_L_2_mAb_S1_ + (-1.472083333333335)*W_d_1_j3_L_2_mAb_S1_ + W_d_1_j3_L_2_mAb_S1_) =e= 0 ;
+dsp_batches_1_j3_L_3_mAb_S1_.. B_d_1_j3_L_3_mAb_S1_ - (T_d_1_j3_L_3_mAb_S1_ + (-1.472083333333335)*W_d_1_j3_L_3_mAb_S1_ + W_d_1_j3_L_3_mAb_S1_) =e= 0 ;
+dsp_batches_1_j3_L_4_mAb_S1_.. B_d_1_j3_L_4_mAb_S1_ - (T_d_1_j3_L_4_mAb_S1_ + (-1.472083333333335)*W_d_1_j3_L_4_mAb_S1_ + W_d_1_j3_L_4_mAb_S1_) =e= 0 ;
+usp_mass_produced_1_j1_L_1_mAb_S1_.. P_u_1_j1_L_1_mAb_S1_ + (-4.65)*B_u_1_j1_L_1_mAb_S1_ =e= 0 ;
+usp_mass_produced_1_j1_L_2_mAb_S1_.. P_u_1_j1_L_2_mAb_S1_ + (-4.65)*B_u_1_j1_L_2_mAb_S1_ =e= 0 ;
+usp_mass_produced_1_j1_L_3_mAb_S1_.. P_u_1_j1_L_3_mAb_S1_ + (-4.65)*B_u_1_j1_L_3_mAb_S1_ =e= 0 ;
+usp_mass_produced_1_j1_L_4_mAb_S1_.. P_u_1_j1_L_4_mAb_S1_ + (-4.65)*B_u_1_j1_L_4_mAb_S1_ =e= 0 ;
+usp_mass_produced_1_j2_L_1_mAb_S1_.. P_u_1_j2_L_1_mAb_S1_ + (-4.65)*B_u_1_j2_L_1_mAb_S1_ =e= 0 ;
+usp_mass_produced_1_j2_L_2_mAb_S1_.. P_u_1_j2_L_2_mAb_S1_ + (-4.65)*B_u_1_j2_L_2_mAb_S1_ =e= 0 ;
+usp_mass_produced_1_j2_L_3_mAb_S1_.. P_u_1_j2_L_3_mAb_S1_ + (-4.65)*B_u_1_j2_L_3_mAb_S1_ =e= 0 ;
+usp_mass_produced_1_j2_L_4_mAb_S1_.. P_u_1_j2_L_4_mAb_S1_ + (-4.65)*B_u_1_j2_L_4_mAb_S1_ =e= 0 ;
+usp_mass_produced_1_j3_L_1_mAb_S1_.. P_u_1_j3_L_1_mAb_S1_ + (-4.65)*B_u_1_j3_L_1_mAb_S1_ =e= 0 ;
+usp_mass_produced_1_j3_L_2_mAb_S1_.. P_u_1_j3_L_2_mAb_S1_ + (-4.65)*B_u_1_j3_L_2_mAb_S1_ =e= 0 ;
+usp_mass_produced_1_j3_L_3_mAb_S1_.. P_u_1_j3_L_3_mAb_S1_ + (-4.65)*B_u_1_j3_L_3_mAb_S1_ =e= 0 ;
+usp_mass_produced_1_j3_L_4_mAb_S1_.. P_u_1_j3_L_4_mAb_S1_ + (-4.65)*B_u_1_j3_L_4_mAb_S1_ =e= 0 ;
+dsp_mass_produced_1_j1_L_1_mAb_S1_.. P_d_1_j1_L_1_mAb_S1_ + (-4.65)*B_d_1_j1_L_1_mAb_S1_ =e= 0 ;
+dsp_mass_produced_1_j1_L_2_mAb_S1_.. P_d_1_j1_L_2_mAb_S1_ + (-4.65)*B_d_1_j1_L_2_mAb_S1_ =e= 0 ;
+dsp_mass_produced_1_j1_L_3_mAb_S1_.. P_d_1_j1_L_3_mAb_S1_ + (-4.65)*B_d_1_j1_L_3_mAb_S1_ =e= 0 ;
+dsp_mass_produced_1_j1_L_4_mAb_S1_.. P_d_1_j1_L_4_mAb_S1_ + (-4.65)*B_d_1_j1_L_4_mAb_S1_ =e= 0 ;
+dsp_mass_produced_1_j2_L_1_mAb_S1_.. P_d_1_j2_L_1_mAb_S1_ + (-4.65)*B_d_1_j2_L_1_mAb_S1_ =e= 0 ;
+dsp_mass_produced_1_j2_L_2_mAb_S1_.. P_d_1_j2_L_2_mAb_S1_ + (-4.65)*B_d_1_j2_L_2_mAb_S1_ =e= 0 ;
+dsp_mass_produced_1_j2_L_3_mAb_S1_.. P_d_1_j2_L_3_mAb_S1_ + (-4.65)*B_d_1_j2_L_3_mAb_S1_ =e= 0 ;
+dsp_mass_produced_1_j2_L_4_mAb_S1_.. P_d_1_j2_L_4_mAb_S1_ + (-4.65)*B_d_1_j2_L_4_mAb_S1_ =e= 0 ;
+dsp_mass_produced_1_j3_L_1_mAb_S1_.. P_d_1_j3_L_1_mAb_S1_ + (-4.65)*B_d_1_j3_L_1_mAb_S1_ =e= 0 ;
+dsp_mass_produced_1_j3_L_2_mAb_S1_.. P_d_1_j3_L_2_mAb_S1_ + (-4.65)*B_d_1_j3_L_2_mAb_S1_ =e= 0 ;
+dsp_mass_produced_1_j3_L_3_mAb_S1_.. P_d_1_j3_L_3_mAb_S1_ + (-4.65)*B_d_1_j3_L_3_mAb_S1_ =e= 0 ;
+dsp_mass_produced_1_j3_L_4_mAb_S1_.. P_d_1_j3_L_4_mAb_S1_ + (-4.65)*B_d_1_j3_L_4_mAb_S1_ =e= 0 ;
+ff_mass_produced_1_j1_L_1_mAb_S1_.. P_g_1_j1_L_1_mAb_S1_ + (-4.65)*B_g_1_j1_L_1_mAb_S1_ =e= 0 ;
+ff_mass_produced_1_j1_L_2_mAb_S1_.. P_g_1_j1_L_2_mAb_S1_ + (-4.65)*B_g_1_j1_L_2_mAb_S1_ =e= 0 ;
+ff_mass_produced_1_j1_L_3_mAb_S1_.. P_g_1_j1_L_3_mAb_S1_ + (-4.65)*B_g_1_j1_L_3_mAb_S1_ =e= 0 ;
+ff_mass_produced_1_j1_L_4_mAb_S1_.. P_g_1_j1_L_4_mAb_S1_ + (-4.65)*B_g_1_j1_L_4_mAb_S1_ =e= 0 ;
+ff_mass_produced_1_j2_L_1_mAb_S1_.. P_g_1_j2_L_1_mAb_S1_ + (-4.65)*B_g_1_j2_L_1_mAb_S1_ =e= 0 ;
+ff_mass_produced_1_j2_L_2_mAb_S1_.. P_g_1_j2_L_2_mAb_S1_ + (-4.65)*B_g_1_j2_L_2_mAb_S1_ =e= 0 ;
+ff_mass_produced_1_j2_L_3_mAb_S1_.. P_g_1_j2_L_3_mAb_S1_ + (-4.65)*B_g_1_j2_L_3_mAb_S1_ =e= 0 ;
+ff_mass_produced_1_j2_L_4_mAb_S1_.. P_g_1_j2_L_4_mAb_S1_ + (-4.65)*B_g_1_j2_L_4_mAb_S1_ =e= 0 ;
+ff_mass_produced_1_j3_L_1_mAb_S1_.. P_g_1_j3_L_1_mAb_S1_ + (-4.65)*B_g_1_j3_L_1_mAb_S1_ =e= 0 ;
+ff_mass_produced_1_j3_L_2_mAb_S1_.. P_g_1_j3_L_2_mAb_S1_ + (-4.65)*B_g_1_j3_L_2_mAb_S1_ =e= 0 ;
+ff_mass_produced_1_j3_L_3_mAb_S1_.. P_g_1_j3_L_3_mAb_S1_ + (-4.65)*B_g_1_j3_L_3_mAb_S1_ =e= 0 ;
+ff_mass_produced_1_j3_L_4_mAb_S1_.. P_g_1_j3_L_4_mAb_S1_ + (-4.65)*B_g_1_j3_L_4_mAb_S1_ =e= 0 ;
+min_transport_jk_1_j1_k1_S1__hi.. 0 - Q_jk_1_j1_k1_L_mAb_S1_ =l= 0 ;
+min_transport_jk_1_j2_k1_S1__hi.. 0 - Q_jk_1_j2_k1_L_mAb_S1_ =l= 0 ;
+min_transport_jk_1_j3_k1_S1__hi.. 0 - Q_jk_1_j3_k1_L_mAb_S1_ =l= 0 ;
+max_transport_jk_1_j1_k1_S1__hi.. Q_jk_1_j1_k1_L_mAb_S1_ + (-1000000)*X_jk_1_j1_k1_ =l= 0 ;
+max_transport_jk_1_j2_k1_S1__hi.. Q_jk_1_j2_k1_L_mAb_S1_ + (-1000000)*X_jk_1_j2_k1_ =l= 0 ;
+max_transport_jk_1_j3_k1_S1__hi.. Q_jk_1_j3_k1_L_mAb_S1_ + (-1000000)*X_jk_1_j3_k1_ =l= 0 ;
+min_transport_kl_1_k1_l1_S1__hi.. 0 - Q_kl_1_k1_l1_L_mAb_S1_ =l= 0 ;
+min_transport_kl_1_k1_l2_S1__hi.. 0 - Q_kl_1_k1_l2_L_mAb_S1_ =l= 0 ;
+min_transport_kl_1_k1_l3_S1__hi.. 0 - Q_kl_1_k1_l3_L_mAb_S1_ =l= 0 ;
+min_transport_kl_1_k1_l4_S1__hi.. 0 - Q_kl_1_k1_l4_L_mAb_S1_ =l= 0 ;
+min_transport_kl_1_k1_l5_S1__hi.. 0 - Q_kl_1_k1_l5_L_mAb_S1_ =l= 0 ;
+max_transport_kl_1_k1_l1_S1__hi.. Q_kl_1_k1_l1_L_mAb_S1_ + (-1000000)*X_kl_1_k1_l1_ =l= 0 ;
+max_transport_kl_1_k1_l2_S1__hi.. Q_kl_1_k1_l2_L_mAb_S1_ + (-1000000)*X_kl_1_k1_l2_ =l= 0 ;
+max_transport_kl_1_k1_l3_S1__hi.. Q_kl_1_k1_l3_L_mAb_S1_ + (-1000000)*X_kl_1_k1_l3_ =l= 0 ;
+max_transport_kl_1_k1_l4_S1__hi.. Q_kl_1_k1_l4_L_mAb_S1_ + (-1000000)*X_kl_1_k1_l4_ =l= 0 ;
+max_transport_kl_1_k1_l5_S1__hi.. Q_kl_1_k1_l5_L_mAb_S1_ + (-1000000)*X_kl_1_k1_l5_ =l= 0 ;
+inventory_max_usp_1_j1_L_mAb_S1__hi.. I_u_1_j1_L_mAb_S1_ =l= 0 ;
+inventory_max_usp_1_j2_L_mAb_S1__hi.. I_u_1_j2_L_mAb_S1_ =l= 0 ;
+inventory_max_usp_1_j3_L_mAb_S1__hi.. I_u_1_j3_L_mAb_S1_ =l= 0 ;
+inventory_max_dsp_1_j1_L_mAb_S1__hi.. I_d_1_j1_L_mAb_S1_ =l= 0 ;
+inventory_max_dsp_1_j2_L_mAb_S1__hi.. I_d_1_j2_L_mAb_S1_ =l= 0 ;
+inventory_max_dsp_1_j3_L_mAb_S1__hi.. I_d_1_j3_L_mAb_S1_ =l= 0 ;
+inventory_max_ff_1_j1_L_mAb_S1__hi.. I_g_1_j1_L_mAb_S1_ =l= 0 ;
+inventory_max_ff_1_j2_L_mAb_S1__hi.. I_g_1_j2_L_mAb_S1_ =l= 0 ;
+inventory_max_ff_1_j3_L_mAb_S1__hi.. I_g_1_j3_L_mAb_S1_ =l= 0 ;
+inventory_max_stor_1_k1_L_mAb_S1__hi.. I_k_1_k1_L_mAb_S1_ =l= 0 ;
+inventory_max_demand_1_l1_L_mAb_S1__hi.. I_l_1_l1_L_mAb_S1_ =l= 0 ;
+inventory_max_demand_1_l2_L_mAb_S1__hi.. I_l_1_l2_L_mAb_S1_ =l= 0 ;
+inventory_max_demand_1_l3_L_mAb_S1__hi.. I_l_1_l3_L_mAb_S1_ =l= 0 ;
+inventory_max_demand_1_l4_L_mAb_S1__hi.. I_l_1_l4_L_mAb_S1_ =l= 0 ;
+inventory_max_demand_1_l5_L_mAb_S1__hi.. I_l_1_l5_L_mAb_S1_ =l= 0 ;
+expect_cost.. expected_cost - (s_cost_S1_mAb__1_ + capital_risk_S1_mAb_) =e= 0 ;
+missed_deliveries_1_l1_mAb_S1__lo.. 800 =l= Sales_1_l1_mAb_S1_ + Slack_1_l1_mAb_S1_ ;
+missed_deliveries_1_l2_mAb_S1__lo.. 800 =l= Sales_1_l2_mAb_S1_ + Slack_1_l2_mAb_S1_ ;
+missed_deliveries_1_l3_mAb_S1__lo.. 800 =l= Sales_1_l3_mAb_S1_ + Slack_1_l3_mAb_S1_ ;
+missed_deliveries_1_l4_mAb_S1__lo.. 800 =l= Sales_1_l4_mAb_S1_ + Slack_1_l4_mAb_S1_ ;
+missed_deliveries_1_l5_mAb_S1__lo.. 800 =l= Sales_1_l5_mAb_S1_ + Slack_1_l5_mAb_S1_ ;
+actual_1_l1_mAb_.. demand_1_l1_mAb_ =e= 800 ;
+actual_1_l2_mAb_.. demand_1_l2_mAb_ =e= 800 ;
+actual_1_l3_mAb_.. demand_1_l3_mAb_ =e= 800 ;
+actual_1_l4_mAb_.. demand_1_l4_mAb_ =e= 800 ;
+actual_1_l5_mAb_.. demand_1_l5_mAb_ =e= 800 ;
+expected_saleszzz_mAb_.. expected_sales_mAb_ - (Sales_1_l1_mAb_S1_ + Sales_1_l2_mAb_S1_ + Sales_1_l3_mAb_S1_ + Sales_1_l4_mAb_S1_ + Sales_1_l5_mAb_S1_) =e= 0 ;
+line_batch_capacity_1__hi.. B_u_1_j1_L_1_mAb_S1_ + (-121)*W_u_1_j1_L_1_mAb_S1_ =l= 0 ;
+line_batch_capacity_2__hi.. B_u_1_j1_L_2_mAb_S1_ + (-121)*W_u_1_j1_L_2_mAb_S1_ =l= 0 ;
+line_batch_capacity_3__hi.. B_u_1_j1_L_3_mAb_S1_ + (-121)*W_u_1_j1_L_3_mAb_S1_ =l= 0 ;
+line_batch_capacity_4__hi.. B_u_1_j1_L_4_mAb_S1_ + (-121)*W_u_1_j1_L_4_mAb_S1_ =l= 0 ;
+line_batch_capacity_5__hi.. B_u_1_j2_L_1_mAb_S1_ + (-121)*W_u_1_j2_L_1_mAb_S1_ =l= 0 ;
+line_batch_capacity_6__hi.. B_u_1_j2_L_2_mAb_S1_ + (-121)*W_u_1_j2_L_2_mAb_S1_ =l= 0 ;
+line_batch_capacity_7__hi.. B_u_1_j2_L_3_mAb_S1_ + (-121)*W_u_1_j2_L_3_mAb_S1_ =l= 0 ;
+line_batch_capacity_8__hi.. B_u_1_j2_L_4_mAb_S1_ + (-121)*W_u_1_j2_L_4_mAb_S1_ =l= 0 ;
+line_batch_capacity_9__hi.. B_u_1_j3_L_1_mAb_S1_ + (-121)*W_u_1_j3_L_1_mAb_S1_ =l= 0 ;
+line_batch_capacity_10__hi.. B_u_1_j3_L_2_mAb_S1_ + (-121)*W_u_1_j3_L_2_mAb_S1_ =l= 0 ;
+line_batch_capacity_11__hi.. B_u_1_j3_L_3_mAb_S1_ + (-121)*W_u_1_j3_L_3_mAb_S1_ =l= 0 ;
+line_batch_capacity_12__hi.. B_u_1_j3_L_4_mAb_S1_ + (-121)*W_u_1_j3_L_4_mAb_S1_ =l= 0 ;
+line_batch_capacity_13__hi.. B_d_1_j1_L_1_mAb_S1_ + (-328)*W_d_1_j1_L_1_mAb_S1_ =l= 0 ;
+line_batch_capacity_14__hi.. B_d_1_j1_L_2_mAb_S1_ + (-328)*W_d_1_j1_L_2_mAb_S1_ =l= 0 ;
+line_batch_capacity_15__hi.. B_d_1_j1_L_3_mAb_S1_ + (-328)*W_d_1_j1_L_3_mAb_S1_ =l= 0 ;
+line_batch_capacity_16__hi.. B_d_1_j1_L_4_mAb_S1_ + (-328)*W_d_1_j1_L_4_mAb_S1_ =l= 0 ;
+line_batch_capacity_17__hi.. B_d_1_j2_L_1_mAb_S1_ + (-328)*W_d_1_j2_L_1_mAb_S1_ =l= 0 ;
+line_batch_capacity_18__hi.. B_d_1_j2_L_2_mAb_S1_ + (-328)*W_d_1_j2_L_2_mAb_S1_ =l= 0 ;
+line_batch_capacity_19__hi.. B_d_1_j2_L_3_mAb_S1_ + (-328)*W_d_1_j2_L_3_mAb_S1_ =l= 0 ;
+line_batch_capacity_20__hi.. B_d_1_j2_L_4_mAb_S1_ + (-328)*W_d_1_j2_L_4_mAb_S1_ =l= 0 ;
+line_batch_capacity_21__hi.. B_d_1_j3_L_1_mAb_S1_ + (-328)*W_d_1_j3_L_1_mAb_S1_ =l= 0 ;
+line_batch_capacity_22__hi.. B_d_1_j3_L_2_mAb_S1_ + (-328)*W_d_1_j3_L_2_mAb_S1_ =l= 0 ;
+line_batch_capacity_23__hi.. B_d_1_j3_L_3_mAb_S1_ + (-328)*W_d_1_j3_L_3_mAb_S1_ =l= 0 ;
+line_batch_capacity_24__hi.. B_d_1_j3_L_4_mAb_S1_ + (-328)*W_d_1_j3_L_4_mAb_S1_ =l= 0 ;
+line_batch_capacity_25__hi.. B_g_1_j1_L_1_mAb_S1_ + (-329)*W_g_1_j1_L_1_mAb_S1_ =l= 0 ;
+line_batch_capacity_26__hi.. B_g_1_j1_L_2_mAb_S1_ + (-329)*W_g_1_j1_L_2_mAb_S1_ =l= 0 ;
+line_batch_capacity_27__hi.. B_g_1_j1_L_3_mAb_S1_ + (-329)*W_g_1_j1_L_3_mAb_S1_ =l= 0 ;
+line_batch_capacity_28__hi.. B_g_1_j1_L_4_mAb_S1_ + (-329)*W_g_1_j1_L_4_mAb_S1_ =l= 0 ;
+line_batch_capacity_29__hi.. B_g_1_j2_L_1_mAb_S1_ + (-329)*W_g_1_j2_L_1_mAb_S1_ =l= 0 ;
+line_batch_capacity_30__hi.. B_g_1_j2_L_2_mAb_S1_ + (-329)*W_g_1_j2_L_2_mAb_S1_ =l= 0 ;
+line_batch_capacity_31__hi.. B_g_1_j2_L_3_mAb_S1_ + (-329)*W_g_1_j2_L_3_mAb_S1_ =l= 0 ;
+line_batch_capacity_32__hi.. B_g_1_j2_L_4_mAb_S1_ + (-329)*W_g_1_j2_L_4_mAb_S1_ =l= 0 ;
+line_batch_capacity_33__hi.. B_g_1_j3_L_1_mAb_S1_ + (-329)*W_g_1_j3_L_1_mAb_S1_ =l= 0 ;
+line_batch_capacity_34__hi.. B_g_1_j3_L_2_mAb_S1_ + (-329)*W_g_1_j3_L_2_mAb_S1_ =l= 0 ;
+line_batch_capacity_35__hi.. B_g_1_j3_L_3_mAb_S1_ + (-329)*W_g_1_j3_L_3_mAb_S1_ =l= 0 ;
+line_batch_capacity_36__hi.. B_g_1_j3_L_4_mAb_S1_ + (-329)*W_g_1_j3_L_4_mAb_S1_ =l= 0 ;
+is_block_constraints_1__hi.. (B_g_1_j1_L_1_mAb_S1_ + B_g_1_j1_L_2_mAb_S1_ + B_g_1_j1_L_3_mAb_S1_ + B_g_1_j1_L_4_mAb_S1_) + (-484)*Y_j_1_j1_ =l= 0 ;
+is_block_constraints_2_.. is_block_bio_y_j1_ad_gas_supply_ + 0 - Y_j_1_j1_ =e= 0 ;
+is_block_constraints_3_.. is_block_bio_q_j1_ad_gas_supply_ + is_block_bio_q_j1_ad_external_steam_ - 12.83*(B_g_1_j1_L_1_mAb_S1_ + B_g_1_j1_L_2_mAb_S1_ + B_g_1_j1_L_3_mAb_S1_ + B_g_1_j1_L_4_mAb_S1_) =e= 0 ;
+is_block_constraints_4__hi.. is_block_bio_q_j1_ad_gas_supply_ + (-6209.72)*is_block_bio_y_j1_ad_gas_supply_ =l= 0 ;
+is_block_constraints_5__hi.. is_block_bio_q_j1_ad_external_steam_ + (-0) =l= 0 ;
+is_block_constraints_6_.. is_block_x_j1_EVOH_landfill_all_diesel_articulated_hgv_ + 0 + 0 + 0 - 14.94849*(B_g_1_j1_L_1_mAb_S1_ + B_g_1_j1_L_2_mAb_S1_ + B_g_1_j1_L_3_mAb_S1_ + B_g_1_j1_L_4_mAb_S1_)/1000 =e= 0 ;
+is_block_constraints_7_.. is_block_x_j1_LDPE_landfill_all_diesel_articulated_hgv_ + 0 + 0 + 0 + 0 + 0 - 3.44058*(B_g_1_j1_L_1_mAb_S1_ + B_g_1_j1_L_2_mAb_S1_ + B_g_1_j1_L_3_mAb_S1_ + B_g_1_j1_L_4_mAb_S1_)/1000 =e= 0 ;
+is_block_constraints_8_.. is_block_x_j1_LLDPE_landfill_all_diesel_articulated_hgv_ + 0 + 0 + 0 + 0 + 0 - 184.75853*(B_g_1_j1_L_1_mAb_S1_ + B_g_1_j1_L_2_mAb_S1_ + B_g_1_j1_L_3_mAb_S1_ + B_g_1_j1_L_4_mAb_S1_)/1000 =e= 0 ;
+is_block_constraints_9_.. is_block_x_j1_Other_landfill_all_diesel_articulated_hgv_ + 0 + 0 + 0 - 6.1685699999999999*(B_g_1_j1_L_1_mAb_S1_ + B_g_1_j1_L_2_mAb_S1_ + B_g_1_j1_L_3_mAb_S1_ + B_g_1_j1_L_4_mAb_S1_)/1000 =e= 0 ;
+is_block_constraints_10_.. is_block_x_j1_PP_landfill_all_diesel_articulated_hgv_ + 0 + 0 + 0 + 0 + 0 - 351.64506*(B_g_1_j1_L_1_mAb_S1_ + B_g_1_j1_L_2_mAb_S1_ + B_g_1_j1_L_3_mAb_S1_ + B_g_1_j1_L_4_mAb_S1_)/1000 =e= 0 ;
+is_block_constraints_11_.. is_block_x_j1_TPE_landfill_all_diesel_articulated_hgv_ + 0 + 0 + 0 + 0 + 0 - 312.2070000000001*(B_g_1_j1_L_1_mAb_S1_ + B_g_1_j1_L_2_mAb_S1_ + B_g_1_j1_L_3_mAb_S1_ + B_g_1_j1_L_4_mAb_S1_)/1000 =e= 0 ;
+is_block_constraints_12__hi.. is_block_x_j1_EVOH_landfill_all_diesel_articulated_hgv_ + is_block_x_j1_LDPE_landfill_all_diesel_articulated_hgv_ + is_block_x_j1_LLDPE_landfill_all_diesel_articulated_hgv_ + is_block_x_j1_Other_landfill_all_diesel_articulated_hgv_ + is_block_x_j1_PP_landfill_all_diesel_articulated_hgv_ + is_block_x_j1_TPE_landfill_all_diesel_articulated_hgv_ + (-20)*is_block_n_j1_landfill_all_diesel_articulated_hgv_ =l= 0 ;
+is_block_constraints_13__hi.. is_block_n_j1_landfill_all_diesel_articulated_hgv_ + (-22)*Y_j_1_j1_ =l= 0 ;
+is_block_constraints_14__hi.. 0 + 0 + 0 + 0 + 0 + 0 + (-0) =l= 0 ;
+is_block_constraints_15__hi.. 0 + (-22)*Y_j_1_j1_ =l= 0 ;
+is_block_constraints_16__hi.. 0 + 0 + 0 + 0 + 0 + 0 + (-0) =l= 0 ;
+is_block_constraints_17__hi.. 0 + (-22)*Y_j_1_j1_ =l= 0 ;
+is_block_constraints_18__hi.. 0 + 0 + 0 + 0 + 0 + 0 + (-0) =l= 0 ;
+is_block_constraints_19__hi.. 0 + (-22)*Y_j_1_j1_ =l= 0 ;
+is_block_constraints_20__hi.. 0 + 0 + 0 + (-0) =l= 0 ;
+is_block_constraints_21__hi.. 0 + (-22)*Y_j_1_j1_ =l= 0 ;
+is_block_constraints_22__hi.. 0 + 0 + 0 + (-0) =l= 0 ;
+is_block_constraints_23__hi.. 0 + (-22)*Y_j_1_j1_ =l= 0 ;
+is_block_constraints_24__hi.. 0 + (-0) =l= 0 ;
+is_block_constraints_25__hi.. 0 + (-22)*Y_j_1_j1_ =l= 0 ;
+is_block_constraints_26__hi.. 0 + (-0) =l= 0 ;
+is_block_constraints_27__hi.. 0 + (-22)*Y_j_1_j1_ =l= 0 ;
+is_block_constraints_28_.. is_block_E_j1_grid_ + 0 - 73285.909090909088*(B_g_1_j1_L_1_mAb_S1_ + B_g_1_j1_L_2_mAb_S1_ + B_g_1_j1_L_3_mAb_S1_ + B_g_1_j1_L_4_mAb_S1_) =e= 0 ;
+is_block_constraints_29_.. is_block_qDIR_j1_ + 0 - 6.75089*(B_g_1_j1_L_1_mAb_S1_ + B_g_1_j1_L_2_mAb_S1_ + B_g_1_j1_L_3_mAb_S1_ + B_g_1_j1_L_4_mAb_S1_) =e= 0 ;
+is_block_constraints_30_.. is_block_u_j1_ + 0 =e= 0 ;
+is_block_constraints_31_.. is_block_f_j1_ + is_block_u_j1_ - 6.75089*(B_g_1_j1_L_1_mAb_S1_ + B_g_1_j1_L_2_mAb_S1_ + B_g_1_j1_L_3_mAb_S1_ + B_g_1_j1_L_4_mAb_S1_) =e= 0 ;
+is_block_constraints_32_.. is_block_d_j1_ + is_block_u_j1_ - 6.75089*(B_g_1_j1_L_1_mAb_S1_ + B_g_1_j1_L_2_mAb_S1_ + B_g_1_j1_L_3_mAb_S1_ + B_g_1_j1_L_4_mAb_S1_) =e= 0 ;
+is_block_constraints_33__hi.. 6.75089*(B_g_1_j1_L_1_mAb_S1_ + B_g_1_j1_L_2_mAb_S1_ + B_g_1_j1_L_3_mAb_S1_ + B_g_1_j1_L_4_mAb_S1_) + (-2555)*Y_j_1_j1_ =l= 0 ;
+is_block_constraints_34__hi.. (B_g_1_j2_L_1_mAb_S1_ + B_g_1_j2_L_2_mAb_S1_ + B_g_1_j2_L_3_mAb_S1_ + B_g_1_j2_L_4_mAb_S1_) + (-484)*Y_j_1_j2_ =l= 0 ;
+is_block_constraints_35_.. is_block_bio_y_j2_ad_gas_supply_ + 0 - Y_j_1_j2_ =e= 0 ;
+is_block_constraints_36_.. is_block_bio_q_j2_ad_gas_supply_ + is_block_bio_q_j2_ad_external_steam_ - 12.83*(B_g_1_j2_L_1_mAb_S1_ + B_g_1_j2_L_2_mAb_S1_ + B_g_1_j2_L_3_mAb_S1_ + B_g_1_j2_L_4_mAb_S1_) =e= 0 ;
+is_block_constraints_37__hi.. is_block_bio_q_j2_ad_gas_supply_ + (-6209.72)*is_block_bio_y_j2_ad_gas_supply_ =l= 0 ;
+is_block_constraints_38__hi.. is_block_bio_q_j2_ad_external_steam_ + (-0) =l= 0 ;
+is_block_constraints_39_.. is_block_x_j2_EVOH_landfill_all_diesel_articulated_hgv_ + 0 + 0 + 0 - 14.94849*(B_g_1_j2_L_1_mAb_S1_ + B_g_1_j2_L_2_mAb_S1_ + B_g_1_j2_L_3_mAb_S1_ + B_g_1_j2_L_4_mAb_S1_)/1000 =e= 0 ;
+is_block_constraints_40_.. is_block_x_j2_LDPE_landfill_all_diesel_articulated_hgv_ + 0 + 0 + 0 + 0 + 0 - 3.44058*(B_g_1_j2_L_1_mAb_S1_ + B_g_1_j2_L_2_mAb_S1_ + B_g_1_j2_L_3_mAb_S1_ + B_g_1_j2_L_4_mAb_S1_)/1000 =e= 0 ;
+is_block_constraints_41_.. is_block_x_j2_LLDPE_landfill_all_diesel_articulated_hgv_ + 0 + 0 + 0 + 0 + 0 - 184.75853*(B_g_1_j2_L_1_mAb_S1_ + B_g_1_j2_L_2_mAb_S1_ + B_g_1_j2_L_3_mAb_S1_ + B_g_1_j2_L_4_mAb_S1_)/1000 =e= 0 ;
+is_block_constraints_42_.. is_block_x_j2_Other_landfill_all_diesel_articulated_hgv_ + 0 + 0 + 0 - 6.1685699999999999*(B_g_1_j2_L_1_mAb_S1_ + B_g_1_j2_L_2_mAb_S1_ + B_g_1_j2_L_3_mAb_S1_ + B_g_1_j2_L_4_mAb_S1_)/1000 =e= 0 ;
+is_block_constraints_43_.. is_block_x_j2_PP_landfill_all_diesel_articulated_hgv_ + 0 + 0 + 0 + 0 + 0 - 351.64506*(B_g_1_j2_L_1_mAb_S1_ + B_g_1_j2_L_2_mAb_S1_ + B_g_1_j2_L_3_mAb_S1_ + B_g_1_j2_L_4_mAb_S1_)/1000 =e= 0 ;
+is_block_constraints_44_.. is_block_x_j2_TPE_landfill_all_diesel_articulated_hgv_ + 0 + 0 + 0 + 0 + 0 - 312.2070000000001*(B_g_1_j2_L_1_mAb_S1_ + B_g_1_j2_L_2_mAb_S1_ + B_g_1_j2_L_3_mAb_S1_ + B_g_1_j2_L_4_mAb_S1_)/1000 =e= 0 ;
+is_block_constraints_45__hi.. is_block_x_j2_EVOH_landfill_all_diesel_articulated_hgv_ + is_block_x_j2_LDPE_landfill_all_diesel_articulated_hgv_ + is_block_x_j2_LLDPE_landfill_all_diesel_articulated_hgv_ + is_block_x_j2_Other_landfill_all_diesel_articulated_hgv_ + is_block_x_j2_PP_landfill_all_diesel_articulated_hgv_ + is_block_x_j2_TPE_landfill_all_diesel_articulated_hgv_ + (-20)*is_block_n_j2_landfill_all_diesel_articulated_hgv_ =l= 0 ;
+is_block_constraints_46__hi.. is_block_n_j2_landfill_all_diesel_articulated_hgv_ + (-22)*Y_j_1_j2_ =l= 0 ;
+is_block_constraints_47__hi.. 0 + 0 + 0 + 0 + 0 + 0 + (-0) =l= 0 ;
+is_block_constraints_48__hi.. 0 + (-22)*Y_j_1_j2_ =l= 0 ;
+is_block_constraints_49__hi.. 0 + 0 + 0 + 0 + 0 + 0 + (-0) =l= 0 ;
+is_block_constraints_50__hi.. 0 + (-22)*Y_j_1_j2_ =l= 0 ;
+is_block_constraints_51__hi.. 0 + 0 + 0 + 0 + 0 + 0 + (-0) =l= 0 ;
+is_block_constraints_52__hi.. 0 + (-22)*Y_j_1_j2_ =l= 0 ;
+is_block_constraints_53__hi.. 0 + 0 + 0 + (-0) =l= 0 ;
+is_block_constraints_54__hi.. 0 + (-22)*Y_j_1_j2_ =l= 0 ;
+is_block_constraints_55__hi.. 0 + 0 + 0 + (-0) =l= 0 ;
+is_block_constraints_56__hi.. 0 + (-22)*Y_j_1_j2_ =l= 0 ;
+is_block_constraints_57__hi.. 0 + (-0) =l= 0 ;
+is_block_constraints_58__hi.. 0 + (-22)*Y_j_1_j2_ =l= 0 ;
+is_block_constraints_59__hi.. 0 + (-0) =l= 0 ;
+is_block_constraints_60__hi.. 0 + (-22)*Y_j_1_j2_ =l= 0 ;
+is_block_constraints_61_.. is_block_E_j2_grid_ + 0 - 73285.909090909088*(B_g_1_j2_L_1_mAb_S1_ + B_g_1_j2_L_2_mAb_S1_ + B_g_1_j2_L_3_mAb_S1_ + B_g_1_j2_L_4_mAb_S1_) =e= 0 ;
+is_block_constraints_62_.. is_block_qDIR_j2_ + 0 - 6.75089*(B_g_1_j2_L_1_mAb_S1_ + B_g_1_j2_L_2_mAb_S1_ + B_g_1_j2_L_3_mAb_S1_ + B_g_1_j2_L_4_mAb_S1_) =e= 0 ;
+is_block_constraints_63_.. is_block_u_j2_ + 0 =e= 0 ;
+is_block_constraints_64_.. is_block_f_j2_ + is_block_u_j2_ - 6.75089*(B_g_1_j2_L_1_mAb_S1_ + B_g_1_j2_L_2_mAb_S1_ + B_g_1_j2_L_3_mAb_S1_ + B_g_1_j2_L_4_mAb_S1_) =e= 0 ;
+is_block_constraints_65_.. is_block_d_j2_ + is_block_u_j2_ - 6.75089*(B_g_1_j2_L_1_mAb_S1_ + B_g_1_j2_L_2_mAb_S1_ + B_g_1_j2_L_3_mAb_S1_ + B_g_1_j2_L_4_mAb_S1_) =e= 0 ;
+is_block_constraints_66__hi.. 6.75089*(B_g_1_j2_L_1_mAb_S1_ + B_g_1_j2_L_2_mAb_S1_ + B_g_1_j2_L_3_mAb_S1_ + B_g_1_j2_L_4_mAb_S1_) + (-2555)*Y_j_1_j2_ =l= 0 ;
+is_block_constraints_67__hi.. (B_g_1_j3_L_1_mAb_S1_ + B_g_1_j3_L_2_mAb_S1_ + B_g_1_j3_L_3_mAb_S1_ + B_g_1_j3_L_4_mAb_S1_) + (-484)*Y_j_1_j3_ =l= 0 ;
+is_block_constraints_68_.. is_block_bio_y_j3_ad_gas_supply_ + 0 - Y_j_1_j3_ =e= 0 ;
+is_block_constraints_69_.. is_block_bio_q_j3_ad_gas_supply_ + is_block_bio_q_j3_ad_external_steam_ - 12.83*(B_g_1_j3_L_1_mAb_S1_ + B_g_1_j3_L_2_mAb_S1_ + B_g_1_j3_L_3_mAb_S1_ + B_g_1_j3_L_4_mAb_S1_) =e= 0 ;
+is_block_constraints_70__hi.. is_block_bio_q_j3_ad_gas_supply_ + (-6209.72)*is_block_bio_y_j3_ad_gas_supply_ =l= 0 ;
+is_block_constraints_71__hi.. is_block_bio_q_j3_ad_external_steam_ + (-0) =l= 0 ;
+is_block_constraints_72_.. is_block_x_j3_EVOH_landfill_all_diesel_articulated_hgv_ + 0 + 0 + 0 - 14.94849*(B_g_1_j3_L_1_mAb_S1_ + B_g_1_j3_L_2_mAb_S1_ + B_g_1_j3_L_3_mAb_S1_ + B_g_1_j3_L_4_mAb_S1_)/1000 =e= 0 ;
+is_block_constraints_73_.. is_block_x_j3_LDPE_landfill_all_diesel_articulated_hgv_ + 0 + 0 + 0 + 0 + 0 - 3.44058*(B_g_1_j3_L_1_mAb_S1_ + B_g_1_j3_L_2_mAb_S1_ + B_g_1_j3_L_3_mAb_S1_ + B_g_1_j3_L_4_mAb_S1_)/1000 =e= 0 ;
+is_block_constraints_74_.. is_block_x_j3_LLDPE_landfill_all_diesel_articulated_hgv_ + 0 + 0 + 0 + 0 + 0 - 184.75853*(B_g_1_j3_L_1_mAb_S1_ + B_g_1_j3_L_2_mAb_S1_ + B_g_1_j3_L_3_mAb_S1_ + B_g_1_j3_L_4_mAb_S1_)/1000 =e= 0 ;
+is_block_constraints_75_.. is_block_x_j3_Other_landfill_all_diesel_articulated_hgv_ + 0 + 0 + 0 - 6.1685699999999999*(B_g_1_j3_L_1_mAb_S1_ + B_g_1_j3_L_2_mAb_S1_ + B_g_1_j3_L_3_mAb_S1_ + B_g_1_j3_L_4_mAb_S1_)/1000 =e= 0 ;
+is_block_constraints_76_.. is_block_x_j3_PP_landfill_all_diesel_articulated_hgv_ + 0 + 0 + 0 + 0 + 0 - 351.64506*(B_g_1_j3_L_1_mAb_S1_ + B_g_1_j3_L_2_mAb_S1_ + B_g_1_j3_L_3_mAb_S1_ + B_g_1_j3_L_4_mAb_S1_)/1000 =e= 0 ;
+is_block_constraints_77_.. is_block_x_j3_TPE_landfill_all_diesel_articulated_hgv_ + 0 + 0 + 0 + 0 + 0 - 312.2070000000001*(B_g_1_j3_L_1_mAb_S1_ + B_g_1_j3_L_2_mAb_S1_ + B_g_1_j3_L_3_mAb_S1_ + B_g_1_j3_L_4_mAb_S1_)/1000 =e= 0 ;
+is_block_constraints_78__hi.. is_block_x_j3_EVOH_landfill_all_diesel_articulated_hgv_ + is_block_x_j3_LDPE_landfill_all_diesel_articulated_hgv_ + is_block_x_j3_LLDPE_landfill_all_diesel_articulated_hgv_ + is_block_x_j3_Other_landfill_all_diesel_articulated_hgv_ + is_block_x_j3_PP_landfill_all_diesel_articulated_hgv_ + is_block_x_j3_TPE_landfill_all_diesel_articulated_hgv_ + (-20)*is_block_n_j3_landfill_all_diesel_articulated_hgv_ =l= 0 ;
+is_block_constraints_79__hi.. is_block_n_j3_landfill_all_diesel_articulated_hgv_ + (-22)*Y_j_1_j3_ =l= 0 ;
+is_block_constraints_80__hi.. 0 + 0 + 0 + 0 + 0 + 0 + (-0) =l= 0 ;
+is_block_constraints_81__hi.. 0 + (-22)*Y_j_1_j3_ =l= 0 ;
+is_block_constraints_82__hi.. 0 + 0 + 0 + 0 + 0 + 0 + (-0) =l= 0 ;
+is_block_constraints_83__hi.. 0 + (-22)*Y_j_1_j3_ =l= 0 ;
+is_block_constraints_84__hi.. 0 + 0 + 0 + 0 + 0 + 0 + (-0) =l= 0 ;
+is_block_constraints_85__hi.. 0 + (-22)*Y_j_1_j3_ =l= 0 ;
+is_block_constraints_86__hi.. 0 + 0 + 0 + (-0) =l= 0 ;
+is_block_constraints_87__hi.. 0 + (-22)*Y_j_1_j3_ =l= 0 ;
+is_block_constraints_88__hi.. 0 + 0 + 0 + (-0) =l= 0 ;
+is_block_constraints_89__hi.. 0 + (-22)*Y_j_1_j3_ =l= 0 ;
+is_block_constraints_90__hi.. 0 + (-0) =l= 0 ;
+is_block_constraints_91__hi.. 0 + (-22)*Y_j_1_j3_ =l= 0 ;
+is_block_constraints_92__hi.. 0 + (-0) =l= 0 ;
+is_block_constraints_93__hi.. 0 + (-22)*Y_j_1_j3_ =l= 0 ;
+is_block_constraints_94_.. is_block_E_j3_grid_ + 0 - 73285.909090909088*(B_g_1_j3_L_1_mAb_S1_ + B_g_1_j3_L_2_mAb_S1_ + B_g_1_j3_L_3_mAb_S1_ + B_g_1_j3_L_4_mAb_S1_) =e= 0 ;
+is_block_constraints_95_.. is_block_qDIR_j3_ + 0 - 6.75089*(B_g_1_j3_L_1_mAb_S1_ + B_g_1_j3_L_2_mAb_S1_ + B_g_1_j3_L_3_mAb_S1_ + B_g_1_j3_L_4_mAb_S1_) =e= 0 ;
+is_block_constraints_96_.. is_block_u_j3_ + 0 =e= 0 ;
+is_block_constraints_97_.. is_block_f_j3_ + is_block_u_j3_ - 6.75089*(B_g_1_j3_L_1_mAb_S1_ + B_g_1_j3_L_2_mAb_S1_ + B_g_1_j3_L_3_mAb_S1_ + B_g_1_j3_L_4_mAb_S1_) =e= 0 ;
+is_block_constraints_98_.. is_block_d_j3_ + is_block_u_j3_ - 6.75089*(B_g_1_j3_L_1_mAb_S1_ + B_g_1_j3_L_2_mAb_S1_ + B_g_1_j3_L_3_mAb_S1_ + B_g_1_j3_L_4_mAb_S1_) =e= 0 ;
+is_block_constraints_99__hi.. 6.75089*(B_g_1_j3_L_1_mAb_S1_ + B_g_1_j3_L_2_mAb_S1_ + B_g_1_j3_L_3_mAb_S1_ + B_g_1_j3_L_4_mAb_S1_) + (-2555)*Y_j_1_j3_ =l= 0 ;
+joint_objective.. GAMS_OBJECTIVE =e= (((1.022785*expected_cost) - (7495.5732755929757*((B_g_1_j1_L_1_mAb_S1_ + B_g_1_j1_L_2_mAb_S1_ + B_g_1_j1_L_3_mAb_S1_ + B_g_1_j1_L_4_mAb_S1_) + (B_g_1_j2_L_1_mAb_S1_ + B_g_1_j2_L_2_mAb_S1_ + B_g_1_j2_L_3_mAb_S1_ + B_g_1_j2_L_4_mAb_S1_) + (B_g_1_j3_L_1_mAb_S1_ + B_g_1_j3_L_2_mAb_S1_ + B_g_1_j3_L_3_mAb_S1_ + B_g_1_j3_L_4_mAb_S1_)))) + ((303.49*is_block_x_j1_EVOH_landfill_all_diesel_articulated_hgv_ + 0 + 0 + 0 + 303.49*is_block_x_j1_LDPE_landfill_all_diesel_articulated_hgv_ + 0 + 0 + 0 + (-0) + (-0) + 303.49*is_block_x_j1_LLDPE_landfill_all_diesel_articulated_hgv_ + 0 + 0 + 0 + (-0) + (-0) + 303.49*is_block_x_j1_Other_landfill_all_diesel_articulated_hgv_ + 0 + 0 + 0 + 303.49*is_block_x_j1_PP_landfill_all_diesel_articulated_hgv_ + 0 + 0 + 0 + (-0) + (-0) + 303.49*is_block_x_j1_TPE_landfill_all_diesel_articulated_hgv_ + 0 + 0 + 0 + (-0) + (-0) + 303.49*is_block_x_j2_EVOH_landfill_all_diesel_articulated_hgv_ + 0 + 0 + 0 + 303.49*is_block_x_j2_LDPE_landfill_all_diesel_articulated_hgv_ + 0 + 0 + 0 + (-0) + (-0) + 303.49*is_block_x_j2_LLDPE_landfill_all_diesel_articulated_hgv_ + 0 + 0 + 0 + (-0) + (-0) + 303.49*is_block_x_j2_Other_landfill_all_diesel_articulated_hgv_ + 0 + 0 + 0 + 303.49*is_block_x_j2_PP_landfill_all_diesel_articulated_hgv_ + 0 + 0 + 0 + (-0) + (-0) + 303.49*is_block_x_j2_TPE_landfill_all_diesel_articulated_hgv_ + 0 + 0 + 0 + (-0) + (-0) + 303.49*is_block_x_j3_EVOH_landfill_all_diesel_articulated_hgv_ + 0 + 0 + 0 + 303.49*is_block_x_j3_LDPE_landfill_all_diesel_articulated_hgv_ + 0 + 0 + 0 + (-0) + (-0) + 303.49*is_block_x_j3_LLDPE_landfill_all_diesel_articulated_hgv_ + 0 + 0 + 0 + (-0) + (-0) + 303.49*is_block_x_j3_Other_landfill_all_diesel_articulated_hgv_ + 0 + 0 + 0 + 303.49*is_block_x_j3_PP_landfill_all_diesel_articulated_hgv_ + 0 + 0 + 0 + (-0) + (-0) + 303.49*is_block_x_j3_TPE_landfill_all_diesel_articulated_hgv_ + 0 + 0 + 0 + (-0) + (-0)) + (113.95999999999999*is_block_n_j1_landfill_all_diesel_articulated_hgv_ + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 352.24*is_block_n_j2_landfill_all_diesel_articulated_hgv_ + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 46.619999999999997*is_block_n_j3_landfill_all_diesel_articulated_hgv_ + 0 + 0 + 0 + 0 + 0 + 0 + 0) + (0.18271*is_block_E_j1_grid_ + 0 + 0.18271*is_block_E_j2_grid_ + 0 + 0.18271*is_block_E_j3_grid_ + 0) + (2403*Y_j_1_j1_ + 20.252670000000002*(B_g_1_j1_L_1_mAb_S1_ + B_g_1_j1_L_2_mAb_S1_ + B_g_1_j1_L_3_mAb_S1_ + B_g_1_j1_L_4_mAb_S1_) + 2.7345999999999999*is_block_f_j1_ + 2.0899999999999999*is_block_d_j1_ + 2403*Y_j_1_j2_ + 20.252670000000002*(B_g_1_j2_L_1_mAb_S1_ + B_g_1_j2_L_2_mAb_S1_ + B_g_1_j2_L_3_mAb_S1_ + B_g_1_j2_L_4_mAb_S1_) + 1.4373*is_block_f_j2_ + 1.33*is_block_d_j2_ + 2403*Y_j_1_j3_ + 20.252670000000002*(B_g_1_j3_L_1_mAb_S1_ + B_g_1_j3_L_2_mAb_S1_ + B_g_1_j3_L_3_mAb_S1_ + B_g_1_j3_L_4_mAb_S1_) + 1.5628*is_block_f_j3_ + 2.0899999999999999*is_block_d_j3_) + (46*Y_j_1_j1_ + 46*Y_j_1_j2_ + 46*Y_j_1_j3_))) + (1022785000000*(Slack_1_l1_mAb_S1_ + Slack_1_l2_mAb_S1_ + Slack_1_l3_mAb_S1_ + Slack_1_l4_mAb_S1_ + Slack_1_l5_mAb_S1_)) ;
+
+B_u_1_j1_L_1_mAb_S1_.up = 121;
+B_u_1_j2_L_1_mAb_S1_.up = 121;
+B_u_1_j3_L_1_mAb_S1_.up = 121;
+B_u_1_j1_L_2_mAb_S1_.up = 121;
+B_u_1_j2_L_2_mAb_S1_.up = 121;
+B_u_1_j3_L_2_mAb_S1_.up = 121;
+B_u_1_j1_L_3_mAb_S1_.up = 121;
+B_u_1_j2_L_3_mAb_S1_.up = 121;
+B_u_1_j3_L_3_mAb_S1_.up = 121;
+B_u_1_j1_L_4_mAb_S1_.up = 121;
+B_u_1_j2_L_4_mAb_S1_.up = 121;
+B_u_1_j3_L_4_mAb_S1_.up = 121;
+B_d_1_j1_L_1_mAb_S1_.up = 328;
+B_d_1_j2_L_1_mAb_S1_.up = 328;
+B_d_1_j3_L_1_mAb_S1_.up = 328;
+B_d_1_j1_L_2_mAb_S1_.up = 328;
+B_d_1_j2_L_2_mAb_S1_.up = 328;
+B_d_1_j3_L_2_mAb_S1_.up = 328;
+B_d_1_j1_L_3_mAb_S1_.up = 328;
+B_d_1_j2_L_3_mAb_S1_.up = 328;
+B_d_1_j3_L_3_mAb_S1_.up = 328;
+B_d_1_j1_L_4_mAb_S1_.up = 328;
+B_d_1_j2_L_4_mAb_S1_.up = 328;
+B_d_1_j3_L_4_mAb_S1_.up = 328;
+B_g_1_j1_L_1_mAb_S1_.up = 329;
+B_g_1_j1_L_2_mAb_S1_.up = 329;
+B_g_1_j1_L_3_mAb_S1_.up = 329;
+B_g_1_j1_L_4_mAb_S1_.up = 329;
+B_g_1_j2_L_1_mAb_S1_.up = 329;
+B_g_1_j2_L_2_mAb_S1_.up = 329;
+B_g_1_j2_L_3_mAb_S1_.up = 329;
+B_g_1_j2_L_4_mAb_S1_.up = 329;
+B_g_1_j3_L_1_mAb_S1_.up = 329;
+B_g_1_j3_L_2_mAb_S1_.up = 329;
+B_g_1_j3_L_3_mAb_S1_.up = 329;
+B_g_1_j3_L_4_mAb_S1_.up = 329;
+is_block_n_j1_landfill_all_diesel_articulated_hgv_.up = 22;
+is_block_n_j2_landfill_all_diesel_articulated_hgv_.up = 22;
+is_block_n_j3_landfill_all_diesel_articulated_hgv_.up = 22;
+C_CAPj_1_j1_S1_mAb_.l = 1;
+C_CAPj_1_j2_S1_mAb_.l = 1;
+C_CAPj_1_j3_S1_mAb_.l = 1;
+C_OPj_1_j1_S1_mAb_.l = 1;
+C_OPj_1_j2_S1_mAb_.l = 1;
+C_OPj_1_j3_S1_mAb_.l = 1;
+C_OPk_1_k1_S1_.l = 1;
+C_freight_jk_1_j1_k1_S1_.l = 1;
+C_freight_jk_1_j2_k1_S1_.l = 1;
+C_freight_jk_1_j3_k1_S1_.l = 1;
+C_freight_kl_1_k1_l1_S1_.l = 1;
+C_freight_kl_1_k1_l2_S1_.l = 1;
+C_freight_kl_1_k1_l3_S1_.l = 1;
+C_freight_kl_1_k1_l4_S1_.l = 1;
+C_freight_kl_1_k1_l5_S1_.l = 1;
+is_block_bio_q_j1_ad_gas_supply_.up = 6209.72;
+is_block_bio_q_j1_ad_external_steam_.up = 6209.72;
+is_block_x_j1_EVOH_landfill_all_diesel_articulated_hgv_.up = 7.23506916;
+is_block_x_j1_LDPE_landfill_all_diesel_articulated_hgv_.up = 1.6652407200000001;
+is_block_x_j1_LLDPE_landfill_all_diesel_articulated_hgv_.up = 89.42312851999999;
+is_block_x_j1_Other_landfill_all_diesel_articulated_hgv_.up = 2.98558788;
+is_block_x_j1_PP_landfill_all_diesel_articulated_hgv_.up = 170.19620903999999;
+is_block_x_j1_TPE_landfill_all_diesel_articulated_hgv_.up = 151.10818800000004;
+is_block_E_j1_grid_.up = 35470380;
+is_block_bio_q_j2_ad_gas_supply_.up = 6209.72;
+is_block_bio_q_j2_ad_external_steam_.up = 6209.72;
+is_block_x_j2_EVOH_landfill_all_diesel_articulated_hgv_.up = 7.23506916;
+is_block_x_j2_LDPE_landfill_all_diesel_articulated_hgv_.up = 1.6652407200000001;
+is_block_x_j2_LLDPE_landfill_all_diesel_articulated_hgv_.up = 89.42312851999999;
+is_block_x_j2_Other_landfill_all_diesel_articulated_hgv_.up = 2.98558788;
+is_block_x_j2_PP_landfill_all_diesel_articulated_hgv_.up = 170.19620903999999;
+is_block_x_j2_TPE_landfill_all_diesel_articulated_hgv_.up = 151.10818800000004;
+is_block_E_j2_grid_.up = 35470380;
+is_block_bio_q_j3_ad_gas_supply_.up = 6209.72;
+is_block_bio_q_j3_ad_external_steam_.up = 6209.72;
+is_block_x_j3_EVOH_landfill_all_diesel_articulated_hgv_.up = 7.23506916;
+is_block_x_j3_LDPE_landfill_all_diesel_articulated_hgv_.up = 1.6652407200000001;
+is_block_x_j3_LLDPE_landfill_all_diesel_articulated_hgv_.up = 89.42312851999999;
+is_block_x_j3_Other_landfill_all_diesel_articulated_hgv_.up = 2.98558788;
+is_block_x_j3_PP_landfill_all_diesel_articulated_hgv_.up = 170.19620903999999;
+is_block_x_j3_TPE_landfill_all_diesel_articulated_hgv_.up = 151.10818800000004;
+is_block_E_j3_grid_.up = 35470380;
+
+MODEL GAMS_MODEL /all/ ;
+option mip=cplex;
+option solprint=off;
+option limrow=0;
+option limcol=0;
+option solvelink=5;
+
+* START USER ADDITIONAL OPTIONS
+
+option optcr=1e-09;
+option optca=0;
+
+* END USER ADDITIONAL OPTIONS
+
+SOLVE GAMS_MODEL USING mip minimizing GAMS_OBJECTIVE;
+
+Scalars MODELSTAT 'model status', SOLVESTAT 'solve status';
+MODELSTAT = GAMS_MODEL.modelstat;
+SOLVESTAT = GAMS_MODEL.solvestat;
+
+Scalar OBJEST 'best objective', OBJVAL 'objective value';
+OBJEST = GAMS_MODEL.objest;
+OBJVAL = GAMS_MODEL.objval;
+
+Scalar NUMVAR 'number of variables';
+NUMVAR = GAMS_MODEL.numvar
+
+Scalar NUMEQU 'number of equations';
+NUMEQU = GAMS_MODEL.numequ
+
+Scalar NUMDVAR 'number of discrete variables';
+NUMDVAR = GAMS_MODEL.numdvar
+
+Scalar NUMNZ 'number of nonzeros';
+NUMNZ = GAMS_MODEL.numnz
+
+Scalar ETSOLVE 'time to execute solve statement';
+ETSOLVE = GAMS_MODEL.etsolve
+
+
+file results /'joint_solution.dat'/;
+results.nd=15;
+results.nw=21;
+put results;
+put 'SYMBOL  :  LEVEL  :  MARGINAL' /;
+put s_cost_S1_mAb__1_ ' ' s_cost_S1_mAb__1_.l ' ' s_cost_S1_mAb__1_.m /;
+put TC_OPj_1_S1_mAb_ ' ' TC_OPj_1_S1_mAb_.l ' ' TC_OPj_1_S1_mAb_.m /;
+put TC_freight_1_S1_ ' ' TC_freight_1_S1_.l ' ' TC_freight_1_S1_.m /;
+put TC_OPk_1_S1_ ' ' TC_OPk_1_S1_.l ' ' TC_OPk_1_S1_.m /;
+put Y_j_1_j1_ ' ' Y_j_1_j1_.l ' ' Y_j_1_j1_.m /;
+put Y_j_1_j2_ ' ' Y_j_1_j2_.l ' ' Y_j_1_j2_.m /;
+put Y_j_1_j3_ ' ' Y_j_1_j3_.l ' ' Y_j_1_j3_.m /;
+put capital_risk_S1_mAb_ ' ' capital_risk_S1_mAb_.l ' ' capital_risk_S1_mAb_.m /;
+put TC_CAPj_1_S1_mAb_ ' ' TC_CAPj_1_S1_mAb_.l ' ' TC_CAPj_1_S1_mAb_.m /;
+put transport_cost_S1_ ' ' transport_cost_S1_.l ' ' transport_cost_S1_.m /;
+put manufacturing_cost_S1_mAb_ ' ' manufacturing_cost_S1_mAb_.l ' ' manufacturing_cost_S1_mAb_.m /;
+put storage_cost_S1_ ' ' storage_cost_S1_.l ' ' storage_cost_S1_.m /;
+put C_CAPj_1_j1_S1_mAb_ ' ' C_CAPj_1_j1_S1_mAb_.l ' ' C_CAPj_1_j1_S1_mAb_.m /;
+put C_CAPj_1_j2_S1_mAb_ ' ' C_CAPj_1_j2_S1_mAb_.l ' ' C_CAPj_1_j2_S1_mAb_.m /;
+put C_CAPj_1_j3_S1_mAb_ ' ' C_CAPj_1_j3_S1_mAb_.l ' ' C_CAPj_1_j3_S1_mAb_.m /;
+put M_u_1_j1_L_1_mAb_ ' ' M_u_1_j1_L_1_mAb_.l ' ' M_u_1_j1_L_1_mAb_.m /;
+put M_u_1_j1_L_2_mAb_ ' ' M_u_1_j1_L_2_mAb_.l ' ' M_u_1_j1_L_2_mAb_.m /;
+put M_u_1_j1_L_3_mAb_ ' ' M_u_1_j1_L_3_mAb_.l ' ' M_u_1_j1_L_3_mAb_.m /;
+put M_u_1_j1_L_4_mAb_ ' ' M_u_1_j1_L_4_mAb_.l ' ' M_u_1_j1_L_4_mAb_.m /;
+put M_d_1_j1_L_1_mAb_ ' ' M_d_1_j1_L_1_mAb_.l ' ' M_d_1_j1_L_1_mAb_.m /;
+put M_d_1_j1_L_2_mAb_ ' ' M_d_1_j1_L_2_mAb_.l ' ' M_d_1_j1_L_2_mAb_.m /;
+put M_d_1_j1_L_3_mAb_ ' ' M_d_1_j1_L_3_mAb_.l ' ' M_d_1_j1_L_3_mAb_.m /;
+put M_d_1_j1_L_4_mAb_ ' ' M_d_1_j1_L_4_mAb_.l ' ' M_d_1_j1_L_4_mAb_.m /;
+put M_u_1_j2_L_1_mAb_ ' ' M_u_1_j2_L_1_mAb_.l ' ' M_u_1_j2_L_1_mAb_.m /;
+put M_u_1_j2_L_2_mAb_ ' ' M_u_1_j2_L_2_mAb_.l ' ' M_u_1_j2_L_2_mAb_.m /;
+put M_u_1_j2_L_3_mAb_ ' ' M_u_1_j2_L_3_mAb_.l ' ' M_u_1_j2_L_3_mAb_.m /;
+put M_u_1_j2_L_4_mAb_ ' ' M_u_1_j2_L_4_mAb_.l ' ' M_u_1_j2_L_4_mAb_.m /;
+put M_d_1_j2_L_1_mAb_ ' ' M_d_1_j2_L_1_mAb_.l ' ' M_d_1_j2_L_1_mAb_.m /;
+put M_d_1_j2_L_2_mAb_ ' ' M_d_1_j2_L_2_mAb_.l ' ' M_d_1_j2_L_2_mAb_.m /;
+put M_d_1_j2_L_3_mAb_ ' ' M_d_1_j2_L_3_mAb_.l ' ' M_d_1_j2_L_3_mAb_.m /;
+put M_d_1_j2_L_4_mAb_ ' ' M_d_1_j2_L_4_mAb_.l ' ' M_d_1_j2_L_4_mAb_.m /;
+put M_u_1_j3_L_1_mAb_ ' ' M_u_1_j3_L_1_mAb_.l ' ' M_u_1_j3_L_1_mAb_.m /;
+put M_u_1_j3_L_2_mAb_ ' ' M_u_1_j3_L_2_mAb_.l ' ' M_u_1_j3_L_2_mAb_.m /;
+put M_u_1_j3_L_3_mAb_ ' ' M_u_1_j3_L_3_mAb_.l ' ' M_u_1_j3_L_3_mAb_.m /;
+put M_u_1_j3_L_4_mAb_ ' ' M_u_1_j3_L_4_mAb_.l ' ' M_u_1_j3_L_4_mAb_.m /;
+put M_d_1_j3_L_1_mAb_ ' ' M_d_1_j3_L_1_mAb_.l ' ' M_d_1_j3_L_1_mAb_.m /;
+put M_d_1_j3_L_2_mAb_ ' ' M_d_1_j3_L_2_mAb_.l ' ' M_d_1_j3_L_2_mAb_.m /;
+put M_d_1_j3_L_3_mAb_ ' ' M_d_1_j3_L_3_mAb_.l ' ' M_d_1_j3_L_3_mAb_.m /;
+put M_d_1_j3_L_4_mAb_ ' ' M_d_1_j3_L_4_mAb_.l ' ' M_d_1_j3_L_4_mAb_.m /;
+put C_OPj_1_j1_S1_mAb_ ' ' C_OPj_1_j1_S1_mAb_.l ' ' C_OPj_1_j1_S1_mAb_.m /;
+put C_OPj_1_j2_S1_mAb_ ' ' C_OPj_1_j2_S1_mAb_.l ' ' C_OPj_1_j2_S1_mAb_.m /;
+put C_OPj_1_j3_S1_mAb_ ' ' C_OPj_1_j3_S1_mAb_.l ' ' C_OPj_1_j3_S1_mAb_.m /;
+put production_cost_S1_mAb_ ' ' production_cost_S1_mAb_.l ' ' production_cost_S1_mAb_.m /;
+put B_u_1_j1_L_1_mAb_S1_ ' ' B_u_1_j1_L_1_mAb_S1_.l ' ' B_u_1_j1_L_1_mAb_S1_.m /;
+put B_u_1_j2_L_1_mAb_S1_ ' ' B_u_1_j2_L_1_mAb_S1_.l ' ' B_u_1_j2_L_1_mAb_S1_.m /;
+put B_u_1_j3_L_1_mAb_S1_ ' ' B_u_1_j3_L_1_mAb_S1_.l ' ' B_u_1_j3_L_1_mAb_S1_.m /;
+put B_u_1_j1_L_2_mAb_S1_ ' ' B_u_1_j1_L_2_mAb_S1_.l ' ' B_u_1_j1_L_2_mAb_S1_.m /;
+put B_u_1_j2_L_2_mAb_S1_ ' ' B_u_1_j2_L_2_mAb_S1_.l ' ' B_u_1_j2_L_2_mAb_S1_.m /;
+put B_u_1_j3_L_2_mAb_S1_ ' ' B_u_1_j3_L_2_mAb_S1_.l ' ' B_u_1_j3_L_2_mAb_S1_.m /;
+put B_u_1_j1_L_3_mAb_S1_ ' ' B_u_1_j1_L_3_mAb_S1_.l ' ' B_u_1_j1_L_3_mAb_S1_.m /;
+put B_u_1_j2_L_3_mAb_S1_ ' ' B_u_1_j2_L_3_mAb_S1_.l ' ' B_u_1_j2_L_3_mAb_S1_.m /;
+put B_u_1_j3_L_3_mAb_S1_ ' ' B_u_1_j3_L_3_mAb_S1_.l ' ' B_u_1_j3_L_3_mAb_S1_.m /;
+put B_u_1_j1_L_4_mAb_S1_ ' ' B_u_1_j1_L_4_mAb_S1_.l ' ' B_u_1_j1_L_4_mAb_S1_.m /;
+put B_u_1_j2_L_4_mAb_S1_ ' ' B_u_1_j2_L_4_mAb_S1_.l ' ' B_u_1_j2_L_4_mAb_S1_.m /;
+put B_u_1_j3_L_4_mAb_S1_ ' ' B_u_1_j3_L_4_mAb_S1_.l ' ' B_u_1_j3_L_4_mAb_S1_.m /;
+put B_d_1_j1_L_1_mAb_S1_ ' ' B_d_1_j1_L_1_mAb_S1_.l ' ' B_d_1_j1_L_1_mAb_S1_.m /;
+put B_d_1_j2_L_1_mAb_S1_ ' ' B_d_1_j2_L_1_mAb_S1_.l ' ' B_d_1_j2_L_1_mAb_S1_.m /;
+put B_d_1_j3_L_1_mAb_S1_ ' ' B_d_1_j3_L_1_mAb_S1_.l ' ' B_d_1_j3_L_1_mAb_S1_.m /;
+put B_d_1_j1_L_2_mAb_S1_ ' ' B_d_1_j1_L_2_mAb_S1_.l ' ' B_d_1_j1_L_2_mAb_S1_.m /;
+put B_d_1_j2_L_2_mAb_S1_ ' ' B_d_1_j2_L_2_mAb_S1_.l ' ' B_d_1_j2_L_2_mAb_S1_.m /;
+put B_d_1_j3_L_2_mAb_S1_ ' ' B_d_1_j3_L_2_mAb_S1_.l ' ' B_d_1_j3_L_2_mAb_S1_.m /;
+put B_d_1_j1_L_3_mAb_S1_ ' ' B_d_1_j1_L_3_mAb_S1_.l ' ' B_d_1_j1_L_3_mAb_S1_.m /;
+put B_d_1_j2_L_3_mAb_S1_ ' ' B_d_1_j2_L_3_mAb_S1_.l ' ' B_d_1_j2_L_3_mAb_S1_.m /;
+put B_d_1_j3_L_3_mAb_S1_ ' ' B_d_1_j3_L_3_mAb_S1_.l ' ' B_d_1_j3_L_3_mAb_S1_.m /;
+put B_d_1_j1_L_4_mAb_S1_ ' ' B_d_1_j1_L_4_mAb_S1_.l ' ' B_d_1_j1_L_4_mAb_S1_.m /;
+put B_d_1_j2_L_4_mAb_S1_ ' ' B_d_1_j2_L_4_mAb_S1_.l ' ' B_d_1_j2_L_4_mAb_S1_.m /;
+put B_d_1_j3_L_4_mAb_S1_ ' ' B_d_1_j3_L_4_mAb_S1_.l ' ' B_d_1_j3_L_4_mAb_S1_.m /;
+put C_OPk_1_k1_S1_ ' ' C_OPk_1_k1_S1_.l ' ' C_OPk_1_k1_S1_.m /;
+put Q_kl_1_k1_l1_L_mAb_S1_ ' ' Q_kl_1_k1_l1_L_mAb_S1_.l ' ' Q_kl_1_k1_l1_L_mAb_S1_.m /;
+put Q_kl_1_k1_l2_L_mAb_S1_ ' ' Q_kl_1_k1_l2_L_mAb_S1_.l ' ' Q_kl_1_k1_l2_L_mAb_S1_.m /;
+put Q_kl_1_k1_l3_L_mAb_S1_ ' ' Q_kl_1_k1_l3_L_mAb_S1_.l ' ' Q_kl_1_k1_l3_L_mAb_S1_.m /;
+put Q_kl_1_k1_l4_L_mAb_S1_ ' ' Q_kl_1_k1_l4_L_mAb_S1_.l ' ' Q_kl_1_k1_l4_L_mAb_S1_.m /;
+put Q_kl_1_k1_l5_L_mAb_S1_ ' ' Q_kl_1_k1_l5_L_mAb_S1_.l ' ' Q_kl_1_k1_l5_L_mAb_S1_.m /;
+put C_freight_jk_1_j1_k1_S1_ ' ' C_freight_jk_1_j1_k1_S1_.l ' ' C_freight_jk_1_j1_k1_S1_.m /;
+put C_freight_jk_1_j2_k1_S1_ ' ' C_freight_jk_1_j2_k1_S1_.l ' ' C_freight_jk_1_j2_k1_S1_.m /;
+put C_freight_jk_1_j3_k1_S1_ ' ' C_freight_jk_1_j3_k1_S1_.l ' ' C_freight_jk_1_j3_k1_S1_.m /;
+put C_freight_kl_1_k1_l1_S1_ ' ' C_freight_kl_1_k1_l1_S1_.l ' ' C_freight_kl_1_k1_l1_S1_.m /;
+put C_freight_kl_1_k1_l2_S1_ ' ' C_freight_kl_1_k1_l2_S1_.l ' ' C_freight_kl_1_k1_l2_S1_.m /;
+put C_freight_kl_1_k1_l3_S1_ ' ' C_freight_kl_1_k1_l3_S1_.l ' ' C_freight_kl_1_k1_l3_S1_.m /;
+put C_freight_kl_1_k1_l4_S1_ ' ' C_freight_kl_1_k1_l4_S1_.l ' ' C_freight_kl_1_k1_l4_S1_.m /;
+put C_freight_kl_1_k1_l5_S1_ ' ' C_freight_kl_1_k1_l5_S1_.l ' ' C_freight_kl_1_k1_l5_S1_.m /;
+put Q_jk_1_j1_k1_L_mAb_S1_ ' ' Q_jk_1_j1_k1_L_mAb_S1_.l ' ' Q_jk_1_j1_k1_L_mAb_S1_.m /;
+put Q_jk_1_j2_k1_L_mAb_S1_ ' ' Q_jk_1_j2_k1_L_mAb_S1_.l ' ' Q_jk_1_j2_k1_L_mAb_S1_.m /;
+put Q_jk_1_j3_k1_L_mAb_S1_ ' ' Q_jk_1_j3_k1_L_mAb_S1_.l ' ' Q_jk_1_j3_k1_L_mAb_S1_.m /;
+put Y_ja_1_j1_L_ ' ' Y_ja_1_j1_L_.l ' ' Y_ja_1_j1_L_.m /;
+put Y_ja_1_j2_L_ ' ' Y_ja_1_j2_L_.l ' ' Y_ja_1_j2_L_.m /;
+put Y_ja_1_j3_L_ ' ' Y_ja_1_j3_L_.l ' ' Y_ja_1_j3_L_.m /;
+put Z_u_1_j1_L_1_ ' ' Z_u_1_j1_L_1_.l ' ' Z_u_1_j1_L_1_.m /;
+put Z_u_1_j1_L_2_ ' ' Z_u_1_j1_L_2_.l ' ' Z_u_1_j1_L_2_.m /;
+put Z_u_1_j1_L_3_ ' ' Z_u_1_j1_L_3_.l ' ' Z_u_1_j1_L_3_.m /;
+put Z_u_1_j1_L_4_ ' ' Z_u_1_j1_L_4_.l ' ' Z_u_1_j1_L_4_.m /;
+put Z_u_1_j2_L_1_ ' ' Z_u_1_j2_L_1_.l ' ' Z_u_1_j2_L_1_.m /;
+put Z_u_1_j2_L_2_ ' ' Z_u_1_j2_L_2_.l ' ' Z_u_1_j2_L_2_.m /;
+put Z_u_1_j2_L_3_ ' ' Z_u_1_j2_L_3_.l ' ' Z_u_1_j2_L_3_.m /;
+put Z_u_1_j2_L_4_ ' ' Z_u_1_j2_L_4_.l ' ' Z_u_1_j2_L_4_.m /;
+put Z_u_1_j3_L_1_ ' ' Z_u_1_j3_L_1_.l ' ' Z_u_1_j3_L_1_.m /;
+put Z_u_1_j3_L_2_ ' ' Z_u_1_j3_L_2_.l ' ' Z_u_1_j3_L_2_.m /;
+put Z_u_1_j3_L_3_ ' ' Z_u_1_j3_L_3_.l ' ' Z_u_1_j3_L_3_.m /;
+put Z_u_1_j3_L_4_ ' ' Z_u_1_j3_L_4_.l ' ' Z_u_1_j3_L_4_.m /;
+put Z_d_1_j1_L_1_ ' ' Z_d_1_j1_L_1_.l ' ' Z_d_1_j1_L_1_.m /;
+put Z_d_1_j1_L_2_ ' ' Z_d_1_j1_L_2_.l ' ' Z_d_1_j1_L_2_.m /;
+put Z_d_1_j1_L_3_ ' ' Z_d_1_j1_L_3_.l ' ' Z_d_1_j1_L_3_.m /;
+put Z_d_1_j1_L_4_ ' ' Z_d_1_j1_L_4_.l ' ' Z_d_1_j1_L_4_.m /;
+put Z_d_1_j2_L_1_ ' ' Z_d_1_j2_L_1_.l ' ' Z_d_1_j2_L_1_.m /;
+put Z_d_1_j2_L_2_ ' ' Z_d_1_j2_L_2_.l ' ' Z_d_1_j2_L_2_.m /;
+put Z_d_1_j2_L_3_ ' ' Z_d_1_j2_L_3_.l ' ' Z_d_1_j2_L_3_.m /;
+put Z_d_1_j2_L_4_ ' ' Z_d_1_j2_L_4_.l ' ' Z_d_1_j2_L_4_.m /;
+put Z_d_1_j3_L_1_ ' ' Z_d_1_j3_L_1_.l ' ' Z_d_1_j3_L_1_.m /;
+put Z_d_1_j3_L_2_ ' ' Z_d_1_j3_L_2_.l ' ' Z_d_1_j3_L_2_.m /;
+put Z_d_1_j3_L_3_ ' ' Z_d_1_j3_L_3_.l ' ' Z_d_1_j3_L_3_.m /;
+put Z_d_1_j3_L_4_ ' ' Z_d_1_j3_L_4_.l ' ' Z_d_1_j3_L_4_.m /;
+put Z_g_1_j1_L_1_ ' ' Z_g_1_j1_L_1_.l ' ' Z_g_1_j1_L_1_.m /;
+put Z_g_1_j1_L_2_ ' ' Z_g_1_j1_L_2_.l ' ' Z_g_1_j1_L_2_.m /;
+put Z_g_1_j1_L_3_ ' ' Z_g_1_j1_L_3_.l ' ' Z_g_1_j1_L_3_.m /;
+put Z_g_1_j1_L_4_ ' ' Z_g_1_j1_L_4_.l ' ' Z_g_1_j1_L_4_.m /;
+put Z_g_1_j2_L_1_ ' ' Z_g_1_j2_L_1_.l ' ' Z_g_1_j2_L_1_.m /;
+put Z_g_1_j2_L_2_ ' ' Z_g_1_j2_L_2_.l ' ' Z_g_1_j2_L_2_.m /;
+put Z_g_1_j2_L_3_ ' ' Z_g_1_j2_L_3_.l ' ' Z_g_1_j2_L_3_.m /;
+put Z_g_1_j2_L_4_ ' ' Z_g_1_j2_L_4_.l ' ' Z_g_1_j2_L_4_.m /;
+put Z_g_1_j3_L_1_ ' ' Z_g_1_j3_L_1_.l ' ' Z_g_1_j3_L_1_.m /;
+put Z_g_1_j3_L_2_ ' ' Z_g_1_j3_L_2_.l ' ' Z_g_1_j3_L_2_.m /;
+put Z_g_1_j3_L_3_ ' ' Z_g_1_j3_L_3_.l ' ' Z_g_1_j3_L_3_.m /;
+put Z_g_1_j3_L_4_ ' ' Z_g_1_j3_L_4_.l ' ' Z_g_1_j3_L_4_.m /;
+put P_u_1_j1_L_2_mAb_S1_ ' ' P_u_1_j1_L_2_mAb_S1_.l ' ' P_u_1_j1_L_2_mAb_S1_.m /;
+put P_u_1_j1_L_1_mAb_S1_ ' ' P_u_1_j1_L_1_mAb_S1_.l ' ' P_u_1_j1_L_1_mAb_S1_.m /;
+put P_u_1_j1_L_3_mAb_S1_ ' ' P_u_1_j1_L_3_mAb_S1_.l ' ' P_u_1_j1_L_3_mAb_S1_.m /;
+put P_u_1_j1_L_4_mAb_S1_ ' ' P_u_1_j1_L_4_mAb_S1_.l ' ' P_u_1_j1_L_4_mAb_S1_.m /;
+put P_u_1_j2_L_2_mAb_S1_ ' ' P_u_1_j2_L_2_mAb_S1_.l ' ' P_u_1_j2_L_2_mAb_S1_.m /;
+put P_u_1_j2_L_1_mAb_S1_ ' ' P_u_1_j2_L_1_mAb_S1_.l ' ' P_u_1_j2_L_1_mAb_S1_.m /;
+put P_u_1_j2_L_3_mAb_S1_ ' ' P_u_1_j2_L_3_mAb_S1_.l ' ' P_u_1_j2_L_3_mAb_S1_.m /;
+put P_u_1_j2_L_4_mAb_S1_ ' ' P_u_1_j2_L_4_mAb_S1_.l ' ' P_u_1_j2_L_4_mAb_S1_.m /;
+put P_u_1_j3_L_2_mAb_S1_ ' ' P_u_1_j3_L_2_mAb_S1_.l ' ' P_u_1_j3_L_2_mAb_S1_.m /;
+put P_u_1_j3_L_1_mAb_S1_ ' ' P_u_1_j3_L_1_mAb_S1_.l ' ' P_u_1_j3_L_1_mAb_S1_.m /;
+put P_u_1_j3_L_3_mAb_S1_ ' ' P_u_1_j3_L_3_mAb_S1_.l ' ' P_u_1_j3_L_3_mAb_S1_.m /;
+put P_u_1_j3_L_4_mAb_S1_ ' ' P_u_1_j3_L_4_mAb_S1_.l ' ' P_u_1_j3_L_4_mAb_S1_.m /;
+put P_d_1_j1_L_2_mAb_S1_ ' ' P_d_1_j1_L_2_mAb_S1_.l ' ' P_d_1_j1_L_2_mAb_S1_.m /;
+put P_d_1_j1_L_1_mAb_S1_ ' ' P_d_1_j1_L_1_mAb_S1_.l ' ' P_d_1_j1_L_1_mAb_S1_.m /;
+put P_d_1_j1_L_3_mAb_S1_ ' ' P_d_1_j1_L_3_mAb_S1_.l ' ' P_d_1_j1_L_3_mAb_S1_.m /;
+put P_d_1_j1_L_4_mAb_S1_ ' ' P_d_1_j1_L_4_mAb_S1_.l ' ' P_d_1_j1_L_4_mAb_S1_.m /;
+put P_d_1_j2_L_2_mAb_S1_ ' ' P_d_1_j2_L_2_mAb_S1_.l ' ' P_d_1_j2_L_2_mAb_S1_.m /;
+put P_d_1_j2_L_1_mAb_S1_ ' ' P_d_1_j2_L_1_mAb_S1_.l ' ' P_d_1_j2_L_1_mAb_S1_.m /;
+put P_d_1_j2_L_3_mAb_S1_ ' ' P_d_1_j2_L_3_mAb_S1_.l ' ' P_d_1_j2_L_3_mAb_S1_.m /;
+put P_d_1_j2_L_4_mAb_S1_ ' ' P_d_1_j2_L_4_mAb_S1_.l ' ' P_d_1_j2_L_4_mAb_S1_.m /;
+put P_d_1_j3_L_2_mAb_S1_ ' ' P_d_1_j3_L_2_mAb_S1_.l ' ' P_d_1_j3_L_2_mAb_S1_.m /;
+put P_d_1_j3_L_1_mAb_S1_ ' ' P_d_1_j3_L_1_mAb_S1_.l ' ' P_d_1_j3_L_1_mAb_S1_.m /;
+put P_d_1_j3_L_3_mAb_S1_ ' ' P_d_1_j3_L_3_mAb_S1_.l ' ' P_d_1_j3_L_3_mAb_S1_.m /;
+put P_d_1_j3_L_4_mAb_S1_ ' ' P_d_1_j3_L_4_mAb_S1_.l ' ' P_d_1_j3_L_4_mAb_S1_.m /;
+put P_g_1_j1_L_2_mAb_S1_ ' ' P_g_1_j1_L_2_mAb_S1_.l ' ' P_g_1_j1_L_2_mAb_S1_.m /;
+put P_g_1_j1_L_1_mAb_S1_ ' ' P_g_1_j1_L_1_mAb_S1_.l ' ' P_g_1_j1_L_1_mAb_S1_.m /;
+put P_g_1_j1_L_3_mAb_S1_ ' ' P_g_1_j1_L_3_mAb_S1_.l ' ' P_g_1_j1_L_3_mAb_S1_.m /;
+put P_g_1_j1_L_4_mAb_S1_ ' ' P_g_1_j1_L_4_mAb_S1_.l ' ' P_g_1_j1_L_4_mAb_S1_.m /;
+put P_g_1_j2_L_2_mAb_S1_ ' ' P_g_1_j2_L_2_mAb_S1_.l ' ' P_g_1_j2_L_2_mAb_S1_.m /;
+put P_g_1_j2_L_1_mAb_S1_ ' ' P_g_1_j2_L_1_mAb_S1_.l ' ' P_g_1_j2_L_1_mAb_S1_.m /;
+put P_g_1_j2_L_3_mAb_S1_ ' ' P_g_1_j2_L_3_mAb_S1_.l ' ' P_g_1_j2_L_3_mAb_S1_.m /;
+put P_g_1_j2_L_4_mAb_S1_ ' ' P_g_1_j2_L_4_mAb_S1_.l ' ' P_g_1_j2_L_4_mAb_S1_.m /;
+put P_g_1_j3_L_2_mAb_S1_ ' ' P_g_1_j3_L_2_mAb_S1_.l ' ' P_g_1_j3_L_2_mAb_S1_.m /;
+put P_g_1_j3_L_1_mAb_S1_ ' ' P_g_1_j3_L_1_mAb_S1_.l ' ' P_g_1_j3_L_1_mAb_S1_.m /;
+put P_g_1_j3_L_3_mAb_S1_ ' ' P_g_1_j3_L_3_mAb_S1_.l ' ' P_g_1_j3_L_3_mAb_S1_.m /;
+put P_g_1_j3_L_4_mAb_S1_ ' ' P_g_1_j3_L_4_mAb_S1_.l ' ' P_g_1_j3_L_4_mAb_S1_.m /;
+put M_g_1_j1_L_1_mAb_ ' ' M_g_1_j1_L_1_mAb_.l ' ' M_g_1_j1_L_1_mAb_.m /;
+put M_g_1_j1_L_2_mAb_ ' ' M_g_1_j1_L_2_mAb_.l ' ' M_g_1_j1_L_2_mAb_.m /;
+put M_g_1_j1_L_3_mAb_ ' ' M_g_1_j1_L_3_mAb_.l ' ' M_g_1_j1_L_3_mAb_.m /;
+put M_g_1_j1_L_4_mAb_ ' ' M_g_1_j1_L_4_mAb_.l ' ' M_g_1_j1_L_4_mAb_.m /;
+put M_g_1_j2_L_1_mAb_ ' ' M_g_1_j2_L_1_mAb_.l ' ' M_g_1_j2_L_1_mAb_.m /;
+put M_g_1_j2_L_2_mAb_ ' ' M_g_1_j2_L_2_mAb_.l ' ' M_g_1_j2_L_2_mAb_.m /;
+put M_g_1_j2_L_3_mAb_ ' ' M_g_1_j2_L_3_mAb_.l ' ' M_g_1_j2_L_3_mAb_.m /;
+put M_g_1_j2_L_4_mAb_ ' ' M_g_1_j2_L_4_mAb_.l ' ' M_g_1_j2_L_4_mAb_.m /;
+put M_g_1_j3_L_1_mAb_ ' ' M_g_1_j3_L_1_mAb_.l ' ' M_g_1_j3_L_1_mAb_.m /;
+put M_g_1_j3_L_2_mAb_ ' ' M_g_1_j3_L_2_mAb_.l ' ' M_g_1_j3_L_2_mAb_.m /;
+put M_g_1_j3_L_3_mAb_ ' ' M_g_1_j3_L_3_mAb_.l ' ' M_g_1_j3_L_3_mAb_.m /;
+put M_g_1_j3_L_4_mAb_ ' ' M_g_1_j3_L_4_mAb_.l ' ' M_g_1_j3_L_4_mAb_.m /;
+put W_u_1_j1_L_1_mAb_S1_ ' ' W_u_1_j1_L_1_mAb_S1_.l ' ' W_u_1_j1_L_1_mAb_S1_.m /;
+put W_u_1_j1_L_2_mAb_S1_ ' ' W_u_1_j1_L_2_mAb_S1_.l ' ' W_u_1_j1_L_2_mAb_S1_.m /;
+put W_u_1_j1_L_3_mAb_S1_ ' ' W_u_1_j1_L_3_mAb_S1_.l ' ' W_u_1_j1_L_3_mAb_S1_.m /;
+put W_u_1_j1_L_4_mAb_S1_ ' ' W_u_1_j1_L_4_mAb_S1_.l ' ' W_u_1_j1_L_4_mAb_S1_.m /;
+put W_u_1_j2_L_1_mAb_S1_ ' ' W_u_1_j2_L_1_mAb_S1_.l ' ' W_u_1_j2_L_1_mAb_S1_.m /;
+put W_u_1_j2_L_2_mAb_S1_ ' ' W_u_1_j2_L_2_mAb_S1_.l ' ' W_u_1_j2_L_2_mAb_S1_.m /;
+put W_u_1_j2_L_3_mAb_S1_ ' ' W_u_1_j2_L_3_mAb_S1_.l ' ' W_u_1_j2_L_3_mAb_S1_.m /;
+put W_u_1_j2_L_4_mAb_S1_ ' ' W_u_1_j2_L_4_mAb_S1_.l ' ' W_u_1_j2_L_4_mAb_S1_.m /;
+put W_u_1_j3_L_1_mAb_S1_ ' ' W_u_1_j3_L_1_mAb_S1_.l ' ' W_u_1_j3_L_1_mAb_S1_.m /;
+put W_u_1_j3_L_2_mAb_S1_ ' ' W_u_1_j3_L_2_mAb_S1_.l ' ' W_u_1_j3_L_2_mAb_S1_.m /;
+put W_u_1_j3_L_3_mAb_S1_ ' ' W_u_1_j3_L_3_mAb_S1_.l ' ' W_u_1_j3_L_3_mAb_S1_.m /;
+put W_u_1_j3_L_4_mAb_S1_ ' ' W_u_1_j3_L_4_mAb_S1_.l ' ' W_u_1_j3_L_4_mAb_S1_.m /;
+put W_d_1_j1_L_1_mAb_S1_ ' ' W_d_1_j1_L_1_mAb_S1_.l ' ' W_d_1_j1_L_1_mAb_S1_.m /;
+put W_d_1_j1_L_2_mAb_S1_ ' ' W_d_1_j1_L_2_mAb_S1_.l ' ' W_d_1_j1_L_2_mAb_S1_.m /;
+put W_d_1_j1_L_3_mAb_S1_ ' ' W_d_1_j1_L_3_mAb_S1_.l ' ' W_d_1_j1_L_3_mAb_S1_.m /;
+put W_d_1_j1_L_4_mAb_S1_ ' ' W_d_1_j1_L_4_mAb_S1_.l ' ' W_d_1_j1_L_4_mAb_S1_.m /;
+put W_d_1_j2_L_1_mAb_S1_ ' ' W_d_1_j2_L_1_mAb_S1_.l ' ' W_d_1_j2_L_1_mAb_S1_.m /;
+put W_d_1_j2_L_2_mAb_S1_ ' ' W_d_1_j2_L_2_mAb_S1_.l ' ' W_d_1_j2_L_2_mAb_S1_.m /;
+put W_d_1_j2_L_3_mAb_S1_ ' ' W_d_1_j2_L_3_mAb_S1_.l ' ' W_d_1_j2_L_3_mAb_S1_.m /;
+put W_d_1_j2_L_4_mAb_S1_ ' ' W_d_1_j2_L_4_mAb_S1_.l ' ' W_d_1_j2_L_4_mAb_S1_.m /;
+put W_d_1_j3_L_1_mAb_S1_ ' ' W_d_1_j3_L_1_mAb_S1_.l ' ' W_d_1_j3_L_1_mAb_S1_.m /;
+put W_d_1_j3_L_2_mAb_S1_ ' ' W_d_1_j3_L_2_mAb_S1_.l ' ' W_d_1_j3_L_2_mAb_S1_.m /;
+put W_d_1_j3_L_3_mAb_S1_ ' ' W_d_1_j3_L_3_mAb_S1_.l ' ' W_d_1_j3_L_3_mAb_S1_.m /;
+put W_d_1_j3_L_4_mAb_S1_ ' ' W_d_1_j3_L_4_mAb_S1_.l ' ' W_d_1_j3_L_4_mAb_S1_.m /;
+put W_g_1_j1_L_1_mAb_S1_ ' ' W_g_1_j1_L_1_mAb_S1_.l ' ' W_g_1_j1_L_1_mAb_S1_.m /;
+put W_g_1_j1_L_2_mAb_S1_ ' ' W_g_1_j1_L_2_mAb_S1_.l ' ' W_g_1_j1_L_2_mAb_S1_.m /;
+put W_g_1_j1_L_3_mAb_S1_ ' ' W_g_1_j1_L_3_mAb_S1_.l ' ' W_g_1_j1_L_3_mAb_S1_.m /;
+put W_g_1_j1_L_4_mAb_S1_ ' ' W_g_1_j1_L_4_mAb_S1_.l ' ' W_g_1_j1_L_4_mAb_S1_.m /;
+put W_g_1_j2_L_1_mAb_S1_ ' ' W_g_1_j2_L_1_mAb_S1_.l ' ' W_g_1_j2_L_1_mAb_S1_.m /;
+put W_g_1_j2_L_2_mAb_S1_ ' ' W_g_1_j2_L_2_mAb_S1_.l ' ' W_g_1_j2_L_2_mAb_S1_.m /;
+put W_g_1_j2_L_3_mAb_S1_ ' ' W_g_1_j2_L_3_mAb_S1_.l ' ' W_g_1_j2_L_3_mAb_S1_.m /;
+put W_g_1_j2_L_4_mAb_S1_ ' ' W_g_1_j2_L_4_mAb_S1_.l ' ' W_g_1_j2_L_4_mAb_S1_.m /;
+put W_g_1_j3_L_1_mAb_S1_ ' ' W_g_1_j3_L_1_mAb_S1_.l ' ' W_g_1_j3_L_1_mAb_S1_.m /;
+put W_g_1_j3_L_2_mAb_S1_ ' ' W_g_1_j3_L_2_mAb_S1_.l ' ' W_g_1_j3_L_2_mAb_S1_.m /;
+put W_g_1_j3_L_3_mAb_S1_ ' ' W_g_1_j3_L_3_mAb_S1_.l ' ' W_g_1_j3_L_3_mAb_S1_.m /;
+put W_g_1_j3_L_4_mAb_S1_ ' ' W_g_1_j3_L_4_mAb_S1_.l ' ' W_g_1_j3_L_4_mAb_S1_.m /;
+put X_jk_1_j1_k1_ ' ' X_jk_1_j1_k1_.l ' ' X_jk_1_j1_k1_.m /;
+put X_jk_1_j2_k1_ ' ' X_jk_1_j2_k1_.l ' ' X_jk_1_j2_k1_.m /;
+put X_jk_1_j3_k1_ ' ' X_jk_1_j3_k1_.l ' ' X_jk_1_j3_k1_.m /;
+put X_kl_1_k1_l1_ ' ' X_kl_1_k1_l1_.l ' ' X_kl_1_k1_l1_.m /;
+put Y_k_1_k1_ ' ' Y_k_1_k1_.l ' ' Y_k_1_k1_.m /;
+put X_kl_1_k1_l2_ ' ' X_kl_1_k1_l2_.l ' ' X_kl_1_k1_l2_.m /;
+put X_kl_1_k1_l3_ ' ' X_kl_1_k1_l3_.l ' ' X_kl_1_k1_l3_.m /;
+put X_kl_1_k1_l4_ ' ' X_kl_1_k1_l4_.l ' ' X_kl_1_k1_l4_.m /;
+put X_kl_1_k1_l5_ ' ' X_kl_1_k1_l5_.l ' ' X_kl_1_k1_l5_.m /;
+put I_u_1_j1_L_mAb_S1_ ' ' I_u_1_j1_L_mAb_S1_.l ' ' I_u_1_j1_L_mAb_S1_.m /;
+put I_u_1_j2_L_mAb_S1_ ' ' I_u_1_j2_L_mAb_S1_.l ' ' I_u_1_j2_L_mAb_S1_.m /;
+put I_u_1_j3_L_mAb_S1_ ' ' I_u_1_j3_L_mAb_S1_.l ' ' I_u_1_j3_L_mAb_S1_.m /;
+put I_d_1_j1_L_mAb_S1_ ' ' I_d_1_j1_L_mAb_S1_.l ' ' I_d_1_j1_L_mAb_S1_.m /;
+put B_g_1_j1_L_1_mAb_S1_ ' ' B_g_1_j1_L_1_mAb_S1_.l ' ' B_g_1_j1_L_1_mAb_S1_.m /;
+put B_g_1_j1_L_2_mAb_S1_ ' ' B_g_1_j1_L_2_mAb_S1_.l ' ' B_g_1_j1_L_2_mAb_S1_.m /;
+put B_g_1_j1_L_3_mAb_S1_ ' ' B_g_1_j1_L_3_mAb_S1_.l ' ' B_g_1_j1_L_3_mAb_S1_.m /;
+put B_g_1_j1_L_4_mAb_S1_ ' ' B_g_1_j1_L_4_mAb_S1_.l ' ' B_g_1_j1_L_4_mAb_S1_.m /;
+put I_d_1_j2_L_mAb_S1_ ' ' I_d_1_j2_L_mAb_S1_.l ' ' I_d_1_j2_L_mAb_S1_.m /;
+put B_g_1_j2_L_1_mAb_S1_ ' ' B_g_1_j2_L_1_mAb_S1_.l ' ' B_g_1_j2_L_1_mAb_S1_.m /;
+put B_g_1_j2_L_2_mAb_S1_ ' ' B_g_1_j2_L_2_mAb_S1_.l ' ' B_g_1_j2_L_2_mAb_S1_.m /;
+put B_g_1_j2_L_3_mAb_S1_ ' ' B_g_1_j2_L_3_mAb_S1_.l ' ' B_g_1_j2_L_3_mAb_S1_.m /;
+put B_g_1_j2_L_4_mAb_S1_ ' ' B_g_1_j2_L_4_mAb_S1_.l ' ' B_g_1_j2_L_4_mAb_S1_.m /;
+put I_d_1_j3_L_mAb_S1_ ' ' I_d_1_j3_L_mAb_S1_.l ' ' I_d_1_j3_L_mAb_S1_.m /;
+put B_g_1_j3_L_1_mAb_S1_ ' ' B_g_1_j3_L_1_mAb_S1_.l ' ' B_g_1_j3_L_1_mAb_S1_.m /;
+put B_g_1_j3_L_2_mAb_S1_ ' ' B_g_1_j3_L_2_mAb_S1_.l ' ' B_g_1_j3_L_2_mAb_S1_.m /;
+put B_g_1_j3_L_3_mAb_S1_ ' ' B_g_1_j3_L_3_mAb_S1_.l ' ' B_g_1_j3_L_3_mAb_S1_.m /;
+put B_g_1_j3_L_4_mAb_S1_ ' ' B_g_1_j3_L_4_mAb_S1_.l ' ' B_g_1_j3_L_4_mAb_S1_.m /;
+put I_g_1_j1_L_mAb_S1_ ' ' I_g_1_j1_L_mAb_S1_.l ' ' I_g_1_j1_L_mAb_S1_.m /;
+put I_g_1_j2_L_mAb_S1_ ' ' I_g_1_j2_L_mAb_S1_.l ' ' I_g_1_j2_L_mAb_S1_.m /;
+put I_g_1_j3_L_mAb_S1_ ' ' I_g_1_j3_L_mAb_S1_.l ' ' I_g_1_j3_L_mAb_S1_.m /;
+put I_k_1_k1_L_mAb_S1_ ' ' I_k_1_k1_L_mAb_S1_.l ' ' I_k_1_k1_L_mAb_S1_.m /;
+put I_l_1_l1_L_mAb_S1_ ' ' I_l_1_l1_L_mAb_S1_.l ' ' I_l_1_l1_L_mAb_S1_.m /;
+put S_l_1_l1_L_mAb_S1_ ' ' S_l_1_l1_L_mAb_S1_.l ' ' S_l_1_l1_L_mAb_S1_.m /;
+put I_l_1_l2_L_mAb_S1_ ' ' I_l_1_l2_L_mAb_S1_.l ' ' I_l_1_l2_L_mAb_S1_.m /;
+put S_l_1_l2_L_mAb_S1_ ' ' S_l_1_l2_L_mAb_S1_.l ' ' S_l_1_l2_L_mAb_S1_.m /;
+put I_l_1_l3_L_mAb_S1_ ' ' I_l_1_l3_L_mAb_S1_.l ' ' I_l_1_l3_L_mAb_S1_.m /;
+put S_l_1_l3_L_mAb_S1_ ' ' S_l_1_l3_L_mAb_S1_.l ' ' S_l_1_l3_L_mAb_S1_.m /;
+put I_l_1_l4_L_mAb_S1_ ' ' I_l_1_l4_L_mAb_S1_.l ' ' I_l_1_l4_L_mAb_S1_.m /;
+put S_l_1_l4_L_mAb_S1_ ' ' S_l_1_l4_L_mAb_S1_.l ' ' S_l_1_l4_L_mAb_S1_.m /;
+put I_l_1_l5_L_mAb_S1_ ' ' I_l_1_l5_L_mAb_S1_.l ' ' I_l_1_l5_L_mAb_S1_.m /;
+put S_l_1_l5_L_mAb_S1_ ' ' S_l_1_l5_L_mAb_S1_.l ' ' S_l_1_l5_L_mAb_S1_.m /;
+put transport_jk_1_j1_k1_mAb_S1_ ' ' transport_jk_1_j1_k1_mAb_S1_.l ' ' transport_jk_1_j1_k1_mAb_S1_.m /;
+put transport_jk_1_j2_k1_mAb_S1_ ' ' transport_jk_1_j2_k1_mAb_S1_.l ' ' transport_jk_1_j2_k1_mAb_S1_.m /;
+put transport_jk_1_j3_k1_mAb_S1_ ' ' transport_jk_1_j3_k1_mAb_S1_.l ' ' transport_jk_1_j3_k1_mAb_S1_.m /;
+put transport_kl_1_k1_l1_mAb_S1_ ' ' transport_kl_1_k1_l1_mAb_S1_.l ' ' transport_kl_1_k1_l1_mAb_S1_.m /;
+put transport_kl_1_k1_l2_mAb_S1_ ' ' transport_kl_1_k1_l2_mAb_S1_.l ' ' transport_kl_1_k1_l2_mAb_S1_.m /;
+put transport_kl_1_k1_l3_mAb_S1_ ' ' transport_kl_1_k1_l3_mAb_S1_.l ' ' transport_kl_1_k1_l3_mAb_S1_.m /;
+put transport_kl_1_k1_l4_mAb_S1_ ' ' transport_kl_1_k1_l4_mAb_S1_.l ' ' transport_kl_1_k1_l4_mAb_S1_.m /;
+put transport_kl_1_k1_l5_mAb_S1_ ' ' transport_kl_1_k1_l5_mAb_S1_.l ' ' transport_kl_1_k1_l5_mAb_S1_.m /;
+put Sales_1_l1_mAb_S1_ ' ' Sales_1_l1_mAb_S1_.l ' ' Sales_1_l1_mAb_S1_.m /;
+put Sales_1_l2_mAb_S1_ ' ' Sales_1_l2_mAb_S1_.l ' ' Sales_1_l2_mAb_S1_.m /;
+put Sales_1_l3_mAb_S1_ ' ' Sales_1_l3_mAb_S1_.l ' ' Sales_1_l3_mAb_S1_.m /;
+put Sales_1_l4_mAb_S1_ ' ' Sales_1_l4_mAb_S1_.l ' ' Sales_1_l4_mAb_S1_.m /;
+put Sales_1_l5_mAb_S1_ ' ' Sales_1_l5_mAb_S1_.l ' ' Sales_1_l5_mAb_S1_.m /;
+put T_u_1_j1_L_1_mAb_S1_ ' ' T_u_1_j1_L_1_mAb_S1_.l ' ' T_u_1_j1_L_1_mAb_S1_.m /;
+put T_u_1_j1_L_2_mAb_S1_ ' ' T_u_1_j1_L_2_mAb_S1_.l ' ' T_u_1_j1_L_2_mAb_S1_.m /;
+put T_u_1_j1_L_3_mAb_S1_ ' ' T_u_1_j1_L_3_mAb_S1_.l ' ' T_u_1_j1_L_3_mAb_S1_.m /;
+put T_u_1_j1_L_4_mAb_S1_ ' ' T_u_1_j1_L_4_mAb_S1_.l ' ' T_u_1_j1_L_4_mAb_S1_.m /;
+put T_u_1_j2_L_1_mAb_S1_ ' ' T_u_1_j2_L_1_mAb_S1_.l ' ' T_u_1_j2_L_1_mAb_S1_.m /;
+put T_u_1_j2_L_2_mAb_S1_ ' ' T_u_1_j2_L_2_mAb_S1_.l ' ' T_u_1_j2_L_2_mAb_S1_.m /;
+put T_u_1_j2_L_3_mAb_S1_ ' ' T_u_1_j2_L_3_mAb_S1_.l ' ' T_u_1_j2_L_3_mAb_S1_.m /;
+put T_u_1_j2_L_4_mAb_S1_ ' ' T_u_1_j2_L_4_mAb_S1_.l ' ' T_u_1_j2_L_4_mAb_S1_.m /;
+put T_u_1_j3_L_1_mAb_S1_ ' ' T_u_1_j3_L_1_mAb_S1_.l ' ' T_u_1_j3_L_1_mAb_S1_.m /;
+put T_u_1_j3_L_2_mAb_S1_ ' ' T_u_1_j3_L_2_mAb_S1_.l ' ' T_u_1_j3_L_2_mAb_S1_.m /;
+put T_u_1_j3_L_3_mAb_S1_ ' ' T_u_1_j3_L_3_mAb_S1_.l ' ' T_u_1_j3_L_3_mAb_S1_.m /;
+put T_u_1_j3_L_4_mAb_S1_ ' ' T_u_1_j3_L_4_mAb_S1_.l ' ' T_u_1_j3_L_4_mAb_S1_.m /;
+put T_d_1_j1_L_1_mAb_S1_ ' ' T_d_1_j1_L_1_mAb_S1_.l ' ' T_d_1_j1_L_1_mAb_S1_.m /;
+put T_d_1_j1_L_2_mAb_S1_ ' ' T_d_1_j1_L_2_mAb_S1_.l ' ' T_d_1_j1_L_2_mAb_S1_.m /;
+put T_d_1_j1_L_3_mAb_S1_ ' ' T_d_1_j1_L_3_mAb_S1_.l ' ' T_d_1_j1_L_3_mAb_S1_.m /;
+put T_d_1_j1_L_4_mAb_S1_ ' ' T_d_1_j1_L_4_mAb_S1_.l ' ' T_d_1_j1_L_4_mAb_S1_.m /;
+put T_d_1_j2_L_1_mAb_S1_ ' ' T_d_1_j2_L_1_mAb_S1_.l ' ' T_d_1_j2_L_1_mAb_S1_.m /;
+put T_d_1_j2_L_2_mAb_S1_ ' ' T_d_1_j2_L_2_mAb_S1_.l ' ' T_d_1_j2_L_2_mAb_S1_.m /;
+put T_d_1_j2_L_3_mAb_S1_ ' ' T_d_1_j2_L_3_mAb_S1_.l ' ' T_d_1_j2_L_3_mAb_S1_.m /;
+put T_d_1_j2_L_4_mAb_S1_ ' ' T_d_1_j2_L_4_mAb_S1_.l ' ' T_d_1_j2_L_4_mAb_S1_.m /;
+put T_d_1_j3_L_1_mAb_S1_ ' ' T_d_1_j3_L_1_mAb_S1_.l ' ' T_d_1_j3_L_1_mAb_S1_.m /;
+put T_d_1_j3_L_2_mAb_S1_ ' ' T_d_1_j3_L_2_mAb_S1_.l ' ' T_d_1_j3_L_2_mAb_S1_.m /;
+put T_d_1_j3_L_3_mAb_S1_ ' ' T_d_1_j3_L_3_mAb_S1_.l ' ' T_d_1_j3_L_3_mAb_S1_.m /;
+put T_d_1_j3_L_4_mAb_S1_ ' ' T_d_1_j3_L_4_mAb_S1_.l ' ' T_d_1_j3_L_4_mAb_S1_.m /;
+put T_g_1_j1_L_1_mAb_S1_ ' ' T_g_1_j1_L_1_mAb_S1_.l ' ' T_g_1_j1_L_1_mAb_S1_.m /;
+put T_g_1_j1_L_2_mAb_S1_ ' ' T_g_1_j1_L_2_mAb_S1_.l ' ' T_g_1_j1_L_2_mAb_S1_.m /;
+put T_g_1_j1_L_3_mAb_S1_ ' ' T_g_1_j1_L_3_mAb_S1_.l ' ' T_g_1_j1_L_3_mAb_S1_.m /;
+put T_g_1_j1_L_4_mAb_S1_ ' ' T_g_1_j1_L_4_mAb_S1_.l ' ' T_g_1_j1_L_4_mAb_S1_.m /;
+put T_g_1_j2_L_1_mAb_S1_ ' ' T_g_1_j2_L_1_mAb_S1_.l ' ' T_g_1_j2_L_1_mAb_S1_.m /;
+put T_g_1_j2_L_2_mAb_S1_ ' ' T_g_1_j2_L_2_mAb_S1_.l ' ' T_g_1_j2_L_2_mAb_S1_.m /;
+put T_g_1_j2_L_3_mAb_S1_ ' ' T_g_1_j2_L_3_mAb_S1_.l ' ' T_g_1_j2_L_3_mAb_S1_.m /;
+put T_g_1_j2_L_4_mAb_S1_ ' ' T_g_1_j2_L_4_mAb_S1_.l ' ' T_g_1_j2_L_4_mAb_S1_.m /;
+put T_g_1_j3_L_1_mAb_S1_ ' ' T_g_1_j3_L_1_mAb_S1_.l ' ' T_g_1_j3_L_1_mAb_S1_.m /;
+put T_g_1_j3_L_2_mAb_S1_ ' ' T_g_1_j3_L_2_mAb_S1_.l ' ' T_g_1_j3_L_2_mAb_S1_.m /;
+put T_g_1_j3_L_3_mAb_S1_ ' ' T_g_1_j3_L_3_mAb_S1_.l ' ' T_g_1_j3_L_3_mAb_S1_.m /;
+put T_g_1_j3_L_4_mAb_S1_ ' ' T_g_1_j3_L_4_mAb_S1_.l ' ' T_g_1_j3_L_4_mAb_S1_.m /;
+put expected_cost ' ' expected_cost.l ' ' expected_cost.m /;
+put Slack_1_l1_mAb_S1_ ' ' Slack_1_l1_mAb_S1_.l ' ' Slack_1_l1_mAb_S1_.m /;
+put Slack_1_l2_mAb_S1_ ' ' Slack_1_l2_mAb_S1_.l ' ' Slack_1_l2_mAb_S1_.m /;
+put Slack_1_l3_mAb_S1_ ' ' Slack_1_l3_mAb_S1_.l ' ' Slack_1_l3_mAb_S1_.m /;
+put Slack_1_l4_mAb_S1_ ' ' Slack_1_l4_mAb_S1_.l ' ' Slack_1_l4_mAb_S1_.m /;
+put Slack_1_l5_mAb_S1_ ' ' Slack_1_l5_mAb_S1_.l ' ' Slack_1_l5_mAb_S1_.m /;
+put demand_1_l1_mAb_ ' ' demand_1_l1_mAb_.l ' ' demand_1_l1_mAb_.m /;
+put demand_1_l2_mAb_ ' ' demand_1_l2_mAb_.l ' ' demand_1_l2_mAb_.m /;
+put demand_1_l3_mAb_ ' ' demand_1_l3_mAb_.l ' ' demand_1_l3_mAb_.m /;
+put demand_1_l4_mAb_ ' ' demand_1_l4_mAb_.l ' ' demand_1_l4_mAb_.m /;
+put demand_1_l5_mAb_ ' ' demand_1_l5_mAb_.l ' ' demand_1_l5_mAb_.m /;
+put expected_sales_mAb_ ' ' expected_sales_mAb_.l ' ' expected_sales_mAb_.m /;
+put is_block_bio_y_j1_ad_gas_supply_ ' ' is_block_bio_y_j1_ad_gas_supply_.l ' ' is_block_bio_y_j1_ad_gas_supply_.m /;
+put is_block_bio_q_j1_ad_gas_supply_ ' ' is_block_bio_q_j1_ad_gas_supply_.l ' ' is_block_bio_q_j1_ad_gas_supply_.m /;
+put is_block_bio_q_j1_ad_external_steam_ ' ' is_block_bio_q_j1_ad_external_steam_.l ' ' is_block_bio_q_j1_ad_external_steam_.m /;
+put is_block_x_j1_EVOH_landfill_all_diesel_articulated_hgv_ ' ' is_block_x_j1_EVOH_landfill_all_diesel_articulated_hgv_.l ' ' is_block_x_j1_EVOH_landfill_all_diesel_articulated_hgv_.m /;
+put is_block_x_j1_LDPE_landfill_all_diesel_articulated_hgv_ ' ' is_block_x_j1_LDPE_landfill_all_diesel_articulated_hgv_.l ' ' is_block_x_j1_LDPE_landfill_all_diesel_articulated_hgv_.m /;
+put is_block_x_j1_LLDPE_landfill_all_diesel_articulated_hgv_ ' ' is_block_x_j1_LLDPE_landfill_all_diesel_articulated_hgv_.l ' ' is_block_x_j1_LLDPE_landfill_all_diesel_articulated_hgv_.m /;
+put is_block_x_j1_Other_landfill_all_diesel_articulated_hgv_ ' ' is_block_x_j1_Other_landfill_all_diesel_articulated_hgv_.l ' ' is_block_x_j1_Other_landfill_all_diesel_articulated_hgv_.m /;
+put is_block_x_j1_PP_landfill_all_diesel_articulated_hgv_ ' ' is_block_x_j1_PP_landfill_all_diesel_articulated_hgv_.l ' ' is_block_x_j1_PP_landfill_all_diesel_articulated_hgv_.m /;
+put is_block_x_j1_TPE_landfill_all_diesel_articulated_hgv_ ' ' is_block_x_j1_TPE_landfill_all_diesel_articulated_hgv_.l ' ' is_block_x_j1_TPE_landfill_all_diesel_articulated_hgv_.m /;
+put is_block_n_j1_landfill_all_diesel_articulated_hgv_ ' ' is_block_n_j1_landfill_all_diesel_articulated_hgv_.l ' ' is_block_n_j1_landfill_all_diesel_articulated_hgv_.m /;
+put is_block_E_j1_grid_ ' ' is_block_E_j1_grid_.l ' ' is_block_E_j1_grid_.m /;
+put is_block_qDIR_j1_ ' ' is_block_qDIR_j1_.l ' ' is_block_qDIR_j1_.m /;
+put is_block_u_j1_ ' ' is_block_u_j1_.l ' ' is_block_u_j1_.m /;
+put is_block_f_j1_ ' ' is_block_f_j1_.l ' ' is_block_f_j1_.m /;
+put is_block_d_j1_ ' ' is_block_d_j1_.l ' ' is_block_d_j1_.m /;
+put is_block_bio_y_j2_ad_gas_supply_ ' ' is_block_bio_y_j2_ad_gas_supply_.l ' ' is_block_bio_y_j2_ad_gas_supply_.m /;
+put is_block_bio_q_j2_ad_gas_supply_ ' ' is_block_bio_q_j2_ad_gas_supply_.l ' ' is_block_bio_q_j2_ad_gas_supply_.m /;
+put is_block_bio_q_j2_ad_external_steam_ ' ' is_block_bio_q_j2_ad_external_steam_.l ' ' is_block_bio_q_j2_ad_external_steam_.m /;
+put is_block_x_j2_EVOH_landfill_all_diesel_articulated_hgv_ ' ' is_block_x_j2_EVOH_landfill_all_diesel_articulated_hgv_.l ' ' is_block_x_j2_EVOH_landfill_all_diesel_articulated_hgv_.m /;
+put is_block_x_j2_LDPE_landfill_all_diesel_articulated_hgv_ ' ' is_block_x_j2_LDPE_landfill_all_diesel_articulated_hgv_.l ' ' is_block_x_j2_LDPE_landfill_all_diesel_articulated_hgv_.m /;
+put is_block_x_j2_LLDPE_landfill_all_diesel_articulated_hgv_ ' ' is_block_x_j2_LLDPE_landfill_all_diesel_articulated_hgv_.l ' ' is_block_x_j2_LLDPE_landfill_all_diesel_articulated_hgv_.m /;
+put is_block_x_j2_Other_landfill_all_diesel_articulated_hgv_ ' ' is_block_x_j2_Other_landfill_all_diesel_articulated_hgv_.l ' ' is_block_x_j2_Other_landfill_all_diesel_articulated_hgv_.m /;
+put is_block_x_j2_PP_landfill_all_diesel_articulated_hgv_ ' ' is_block_x_j2_PP_landfill_all_diesel_articulated_hgv_.l ' ' is_block_x_j2_PP_landfill_all_diesel_articulated_hgv_.m /;
+put is_block_x_j2_TPE_landfill_all_diesel_articulated_hgv_ ' ' is_block_x_j2_TPE_landfill_all_diesel_articulated_hgv_.l ' ' is_block_x_j2_TPE_landfill_all_diesel_articulated_hgv_.m /;
+put is_block_n_j2_landfill_all_diesel_articulated_hgv_ ' ' is_block_n_j2_landfill_all_diesel_articulated_hgv_.l ' ' is_block_n_j2_landfill_all_diesel_articulated_hgv_.m /;
+put is_block_E_j2_grid_ ' ' is_block_E_j2_grid_.l ' ' is_block_E_j2_grid_.m /;
+put is_block_qDIR_j2_ ' ' is_block_qDIR_j2_.l ' ' is_block_qDIR_j2_.m /;
+put is_block_u_j2_ ' ' is_block_u_j2_.l ' ' is_block_u_j2_.m /;
+put is_block_f_j2_ ' ' is_block_f_j2_.l ' ' is_block_f_j2_.m /;
+put is_block_d_j2_ ' ' is_block_d_j2_.l ' ' is_block_d_j2_.m /;
+put is_block_bio_y_j3_ad_gas_supply_ ' ' is_block_bio_y_j3_ad_gas_supply_.l ' ' is_block_bio_y_j3_ad_gas_supply_.m /;
+put is_block_bio_q_j3_ad_gas_supply_ ' ' is_block_bio_q_j3_ad_gas_supply_.l ' ' is_block_bio_q_j3_ad_gas_supply_.m /;
+put is_block_bio_q_j3_ad_external_steam_ ' ' is_block_bio_q_j3_ad_external_steam_.l ' ' is_block_bio_q_j3_ad_external_steam_.m /;
+put is_block_x_j3_EVOH_landfill_all_diesel_articulated_hgv_ ' ' is_block_x_j3_EVOH_landfill_all_diesel_articulated_hgv_.l ' ' is_block_x_j3_EVOH_landfill_all_diesel_articulated_hgv_.m /;
+put is_block_x_j3_LDPE_landfill_all_diesel_articulated_hgv_ ' ' is_block_x_j3_LDPE_landfill_all_diesel_articulated_hgv_.l ' ' is_block_x_j3_LDPE_landfill_all_diesel_articulated_hgv_.m /;
+put is_block_x_j3_LLDPE_landfill_all_diesel_articulated_hgv_ ' ' is_block_x_j3_LLDPE_landfill_all_diesel_articulated_hgv_.l ' ' is_block_x_j3_LLDPE_landfill_all_diesel_articulated_hgv_.m /;
+put is_block_x_j3_Other_landfill_all_diesel_articulated_hgv_ ' ' is_block_x_j3_Other_landfill_all_diesel_articulated_hgv_.l ' ' is_block_x_j3_Other_landfill_all_diesel_articulated_hgv_.m /;
+put is_block_x_j3_PP_landfill_all_diesel_articulated_hgv_ ' ' is_block_x_j3_PP_landfill_all_diesel_articulated_hgv_.l ' ' is_block_x_j3_PP_landfill_all_diesel_articulated_hgv_.m /;
+put is_block_x_j3_TPE_landfill_all_diesel_articulated_hgv_ ' ' is_block_x_j3_TPE_landfill_all_diesel_articulated_hgv_.l ' ' is_block_x_j3_TPE_landfill_all_diesel_articulated_hgv_.m /;
+put is_block_n_j3_landfill_all_diesel_articulated_hgv_ ' ' is_block_n_j3_landfill_all_diesel_articulated_hgv_.l ' ' is_block_n_j3_landfill_all_diesel_articulated_hgv_.m /;
+put is_block_E_j3_grid_ ' ' is_block_E_j3_grid_.l ' ' is_block_E_j3_grid_.m /;
+put is_block_qDIR_j3_ ' ' is_block_qDIR_j3_.l ' ' is_block_qDIR_j3_.m /;
+put is_block_u_j3_ ' ' is_block_u_j3_.l ' ' is_block_u_j3_.m /;
+put is_block_f_j3_ ' ' is_block_f_j3_.l ' ' is_block_f_j3_.m /;
+put is_block_d_j3_ ' ' is_block_d_j3_.l ' ' is_block_d_j3_.m /;
+put COST_S1_mAb_ ' ' COST_S1_mAb_.l ' ' COST_S1_mAb_.m /;
+put capital_riskkk_S1_mAb_ ' ' capital_riskkk_S1_mAb_.l ' ' capital_riskkk_S1_mAb_.m /;
+put transport_cost_cons_S1_ ' ' transport_cost_cons_S1_.l ' ' transport_cost_cons_S1_.m /;
+put manufacturing_cost_cons_S1_mAb_ ' ' manufacturing_cost_cons_S1_mAb_.l ' ' manufacturing_cost_cons_S1_mAb_.m /;
+put storage_cost_cons_S1_ ' ' storage_cost_cons_S1_.l ' ' storage_cost_cons_S1_.m /;
+put total_capital_cost_constraint_1_S1_mAb_ ' ' total_capital_cost_constraint_1_S1_mAb_.l ' ' total_capital_cost_constraint_1_S1_mAb_.m /;
+put capital_cost_1_j1_S1_mAb_ ' ' capital_cost_1_j1_S1_mAb_.l ' ' capital_cost_1_j1_S1_mAb_.m /;
+put capital_cost_1_j2_S1_mAb_ ' ' capital_cost_1_j2_S1_mAb_.l ' ' capital_cost_1_j2_S1_mAb_.m /;
+put capital_cost_1_j3_S1_mAb_ ' ' capital_cost_1_j3_S1_mAb_.l ' ' capital_cost_1_j3_S1_mAb_.m /;
+put total_operating_cost_1_S1_mAb_ ' ' total_operating_cost_1_S1_mAb_.l ' ' total_operating_cost_1_S1_mAb_.m /;
+put total_varlab_cost_S1_mAb_ ' ' total_varlab_cost_S1_mAb_.l ' ' total_varlab_cost_S1_mAb_.m /;
+put operating_cost_1_j1_S1_mAb_ ' ' operating_cost_1_j1_S1_mAb_.l ' ' operating_cost_1_j1_S1_mAb_.m /;
+put operating_cost_1_j2_S1_mAb_ ' ' operating_cost_1_j2_S1_mAb_.l ' ' operating_cost_1_j2_S1_mAb_.m /;
+put operating_cost_1_j3_S1_mAb_ ' ' operating_cost_1_j3_S1_mAb_.l ' ' operating_cost_1_j3_S1_mAb_.m /;
+put total_operating_storage_cost_1_S1_ ' ' total_operating_storage_cost_1_S1_.l ' ' total_operating_storage_cost_1_S1_.m /;
+put operating_storage_cost_1_k1_S1_ ' ' operating_storage_cost_1_k1_S1_.l ' ' operating_storage_cost_1_k1_S1_.m /;
+put total_freight_cost_1_S1_ ' ' total_freight_cost_1_S1_.l ' ' total_freight_cost_1_S1_.m /;
+put freight_jk_cost_1_j1_k1_S1_ ' ' freight_jk_cost_1_j1_k1_S1_.l ' ' freight_jk_cost_1_j1_k1_S1_.m /;
+put freight_jk_cost_1_j2_k1_S1_ ' ' freight_jk_cost_1_j2_k1_S1_.l ' ' freight_jk_cost_1_j2_k1_S1_.m /;
+put freight_jk_cost_1_j3_k1_S1_ ' ' freight_jk_cost_1_j3_k1_S1_.l ' ' freight_jk_cost_1_j3_k1_S1_.m /;
+put freight_kl_cost_1_k1_l1_S1_ ' ' freight_kl_cost_1_k1_l1_S1_.l ' ' freight_kl_cost_1_k1_l1_S1_.m /;
+put freight_kl_cost_1_k1_l2_S1_ ' ' freight_kl_cost_1_k1_l2_S1_.l ' ' freight_kl_cost_1_k1_l2_S1_.m /;
+put freight_kl_cost_1_k1_l3_S1_ ' ' freight_kl_cost_1_k1_l3_S1_.l ' ' freight_kl_cost_1_k1_l3_S1_.m /;
+put freight_kl_cost_1_k1_l4_S1_ ' ' freight_kl_cost_1_k1_l4_S1_.l ' ' freight_kl_cost_1_k1_l4_S1_.m /;
+put freight_kl_cost_1_k1_l5_S1_ ' ' freight_kl_cost_1_k1_l5_S1_.l ' ' freight_kl_cost_1_k1_l5_S1_.m /;
+put existence_1_j1_ ' ' existence_1_j1_.l ' ' existence_1_j1_.m /;
+put existence_1_j2_ ' ' existence_1_j2_.l ' ' existence_1_j2_.m /;
+put existence_1_j3_ ' ' existence_1_j3_.l ' ' existence_1_j3_.m /;
+put usp_scale_selection_1_j1_L_1_S1__hi ' ' usp_scale_selection_1_j1_L_1_S1__hi.l ' ' usp_scale_selection_1_j1_L_1_S1__hi.m /;
+put usp_scale_selection_1_j1_L_2_S1__hi ' ' usp_scale_selection_1_j1_L_2_S1__hi.l ' ' usp_scale_selection_1_j1_L_2_S1__hi.m /;
+put usp_scale_selection_1_j1_L_3_S1__hi ' ' usp_scale_selection_1_j1_L_3_S1__hi.l ' ' usp_scale_selection_1_j1_L_3_S1__hi.m /;
+put usp_scale_selection_1_j1_L_4_S1__hi ' ' usp_scale_selection_1_j1_L_4_S1__hi.l ' ' usp_scale_selection_1_j1_L_4_S1__hi.m /;
+put usp_scale_selection_1_j2_L_1_S1__hi ' ' usp_scale_selection_1_j2_L_1_S1__hi.l ' ' usp_scale_selection_1_j2_L_1_S1__hi.m /;
+put usp_scale_selection_1_j2_L_2_S1__hi ' ' usp_scale_selection_1_j2_L_2_S1__hi.l ' ' usp_scale_selection_1_j2_L_2_S1__hi.m /;
+put usp_scale_selection_1_j2_L_3_S1__hi ' ' usp_scale_selection_1_j2_L_3_S1__hi.l ' ' usp_scale_selection_1_j2_L_3_S1__hi.m /;
+put usp_scale_selection_1_j2_L_4_S1__hi ' ' usp_scale_selection_1_j2_L_4_S1__hi.l ' ' usp_scale_selection_1_j2_L_4_S1__hi.m /;
+put usp_scale_selection_1_j3_L_1_S1__hi ' ' usp_scale_selection_1_j3_L_1_S1__hi.l ' ' usp_scale_selection_1_j3_L_1_S1__hi.m /;
+put usp_scale_selection_1_j3_L_2_S1__hi ' ' usp_scale_selection_1_j3_L_2_S1__hi.l ' ' usp_scale_selection_1_j3_L_2_S1__hi.m /;
+put usp_scale_selection_1_j3_L_3_S1__hi ' ' usp_scale_selection_1_j3_L_3_S1__hi.l ' ' usp_scale_selection_1_j3_L_3_S1__hi.m /;
+put usp_scale_selection_1_j3_L_4_S1__hi ' ' usp_scale_selection_1_j3_L_4_S1__hi.l ' ' usp_scale_selection_1_j3_L_4_S1__hi.m /;
+put dsp_scale_selection_1_j1_L_1_S1__hi ' ' dsp_scale_selection_1_j1_L_1_S1__hi.l ' ' dsp_scale_selection_1_j1_L_1_S1__hi.m /;
+put dsp_scale_selection_1_j1_L_2_S1__hi ' ' dsp_scale_selection_1_j1_L_2_S1__hi.l ' ' dsp_scale_selection_1_j1_L_2_S1__hi.m /;
+put dsp_scale_selection_1_j1_L_3_S1__hi ' ' dsp_scale_selection_1_j1_L_3_S1__hi.l ' ' dsp_scale_selection_1_j1_L_3_S1__hi.m /;
+put dsp_scale_selection_1_j1_L_4_S1__hi ' ' dsp_scale_selection_1_j1_L_4_S1__hi.l ' ' dsp_scale_selection_1_j1_L_4_S1__hi.m /;
+put dsp_scale_selection_1_j2_L_1_S1__hi ' ' dsp_scale_selection_1_j2_L_1_S1__hi.l ' ' dsp_scale_selection_1_j2_L_1_S1__hi.m /;
+put dsp_scale_selection_1_j2_L_2_S1__hi ' ' dsp_scale_selection_1_j2_L_2_S1__hi.l ' ' dsp_scale_selection_1_j2_L_2_S1__hi.m /;
+put dsp_scale_selection_1_j2_L_3_S1__hi ' ' dsp_scale_selection_1_j2_L_3_S1__hi.l ' ' dsp_scale_selection_1_j2_L_3_S1__hi.m /;
+put dsp_scale_selection_1_j2_L_4_S1__hi ' ' dsp_scale_selection_1_j2_L_4_S1__hi.l ' ' dsp_scale_selection_1_j2_L_4_S1__hi.m /;
+put dsp_scale_selection_1_j3_L_1_S1__hi ' ' dsp_scale_selection_1_j3_L_1_S1__hi.l ' ' dsp_scale_selection_1_j3_L_1_S1__hi.m /;
+put dsp_scale_selection_1_j3_L_2_S1__hi ' ' dsp_scale_selection_1_j3_L_2_S1__hi.l ' ' dsp_scale_selection_1_j3_L_2_S1__hi.m /;
+put dsp_scale_selection_1_j3_L_3_S1__hi ' ' dsp_scale_selection_1_j3_L_3_S1__hi.l ' ' dsp_scale_selection_1_j3_L_3_S1__hi.m /;
+put dsp_scale_selection_1_j3_L_4_S1__hi ' ' dsp_scale_selection_1_j3_L_4_S1__hi.l ' ' dsp_scale_selection_1_j3_L_4_S1__hi.m /;
+put ff_scale_selection_1_j1_L_1_S1__hi ' ' ff_scale_selection_1_j1_L_1_S1__hi.l ' ' ff_scale_selection_1_j1_L_1_S1__hi.m /;
+put ff_scale_selection_1_j1_L_2_S1__hi ' ' ff_scale_selection_1_j1_L_2_S1__hi.l ' ' ff_scale_selection_1_j1_L_2_S1__hi.m /;
+put ff_scale_selection_1_j1_L_3_S1__hi ' ' ff_scale_selection_1_j1_L_3_S1__hi.l ' ' ff_scale_selection_1_j1_L_3_S1__hi.m /;
+put ff_scale_selection_1_j1_L_4_S1__hi ' ' ff_scale_selection_1_j1_L_4_S1__hi.l ' ' ff_scale_selection_1_j1_L_4_S1__hi.m /;
+put ff_scale_selection_1_j2_L_1_S1__hi ' ' ff_scale_selection_1_j2_L_1_S1__hi.l ' ' ff_scale_selection_1_j2_L_1_S1__hi.m /;
+put ff_scale_selection_1_j2_L_2_S1__hi ' ' ff_scale_selection_1_j2_L_2_S1__hi.l ' ' ff_scale_selection_1_j2_L_2_S1__hi.m /;
+put ff_scale_selection_1_j2_L_3_S1__hi ' ' ff_scale_selection_1_j2_L_3_S1__hi.l ' ' ff_scale_selection_1_j2_L_3_S1__hi.m /;
+put ff_scale_selection_1_j2_L_4_S1__hi ' ' ff_scale_selection_1_j2_L_4_S1__hi.l ' ' ff_scale_selection_1_j2_L_4_S1__hi.m /;
+put ff_scale_selection_1_j3_L_1_S1__hi ' ' ff_scale_selection_1_j3_L_1_S1__hi.l ' ' ff_scale_selection_1_j3_L_1_S1__hi.m /;
+put ff_scale_selection_1_j3_L_2_S1__hi ' ' ff_scale_selection_1_j3_L_2_S1__hi.l ' ' ff_scale_selection_1_j3_L_2_S1__hi.m /;
+put ff_scale_selection_1_j3_L_3_S1__hi ' ' ff_scale_selection_1_j3_L_3_S1__hi.l ' ' ff_scale_selection_1_j3_L_3_S1__hi.m /;
+put ff_scale_selection_1_j3_L_4_S1__hi ' ' ff_scale_selection_1_j3_L_4_S1__hi.l ' ' ff_scale_selection_1_j3_L_4_S1__hi.m /;
+put degeneracy_usp_1_j1_L_2__hi ' ' degeneracy_usp_1_j1_L_2__hi.l ' ' degeneracy_usp_1_j1_L_2__hi.m /;
+put degeneracy_usp_1_j1_L_3__hi ' ' degeneracy_usp_1_j1_L_3__hi.l ' ' degeneracy_usp_1_j1_L_3__hi.m /;
+put degeneracy_usp_1_j1_L_4__hi ' ' degeneracy_usp_1_j1_L_4__hi.l ' ' degeneracy_usp_1_j1_L_4__hi.m /;
+put degeneracy_usp_1_j2_L_2__hi ' ' degeneracy_usp_1_j2_L_2__hi.l ' ' degeneracy_usp_1_j2_L_2__hi.m /;
+put degeneracy_usp_1_j2_L_3__hi ' ' degeneracy_usp_1_j2_L_3__hi.l ' ' degeneracy_usp_1_j2_L_3__hi.m /;
+put degeneracy_usp_1_j2_L_4__hi ' ' degeneracy_usp_1_j2_L_4__hi.l ' ' degeneracy_usp_1_j2_L_4__hi.m /;
+put degeneracy_usp_1_j3_L_2__hi ' ' degeneracy_usp_1_j3_L_2__hi.l ' ' degeneracy_usp_1_j3_L_2__hi.m /;
+put degeneracy_usp_1_j3_L_3__hi ' ' degeneracy_usp_1_j3_L_3__hi.l ' ' degeneracy_usp_1_j3_L_3__hi.m /;
+put degeneracy_usp_1_j3_L_4__hi ' ' degeneracy_usp_1_j3_L_4__hi.l ' ' degeneracy_usp_1_j3_L_4__hi.m /;
+put degeneracy_dsp_1_j1_L_2__hi ' ' degeneracy_dsp_1_j1_L_2__hi.l ' ' degeneracy_dsp_1_j1_L_2__hi.m /;
+put degeneracy_dsp_1_j1_L_3__hi ' ' degeneracy_dsp_1_j1_L_3__hi.l ' ' degeneracy_dsp_1_j1_L_3__hi.m /;
+put degeneracy_dsp_1_j1_L_4__hi ' ' degeneracy_dsp_1_j1_L_4__hi.l ' ' degeneracy_dsp_1_j1_L_4__hi.m /;
+put degeneracy_dsp_1_j2_L_2__hi ' ' degeneracy_dsp_1_j2_L_2__hi.l ' ' degeneracy_dsp_1_j2_L_2__hi.m /;
+put degeneracy_dsp_1_j2_L_3__hi ' ' degeneracy_dsp_1_j2_L_3__hi.l ' ' degeneracy_dsp_1_j2_L_3__hi.m /;
+put degeneracy_dsp_1_j2_L_4__hi ' ' degeneracy_dsp_1_j2_L_4__hi.l ' ' degeneracy_dsp_1_j2_L_4__hi.m /;
+put degeneracy_dsp_1_j3_L_2__hi ' ' degeneracy_dsp_1_j3_L_2__hi.l ' ' degeneracy_dsp_1_j3_L_2__hi.m /;
+put degeneracy_dsp_1_j3_L_3__hi ' ' degeneracy_dsp_1_j3_L_3__hi.l ' ' degeneracy_dsp_1_j3_L_3__hi.m /;
+put degeneracy_dsp_1_j3_L_4__hi ' ' degeneracy_dsp_1_j3_L_4__hi.l ' ' degeneracy_dsp_1_j3_L_4__hi.m /;
+put degeneracy_ff_1_j1_L_2__hi ' ' degeneracy_ff_1_j1_L_2__hi.l ' ' degeneracy_ff_1_j1_L_2__hi.m /;
+put degeneracy_ff_1_j1_L_3__hi ' ' degeneracy_ff_1_j1_L_3__hi.l ' ' degeneracy_ff_1_j1_L_3__hi.m /;
+put degeneracy_ff_1_j1_L_4__hi ' ' degeneracy_ff_1_j1_L_4__hi.l ' ' degeneracy_ff_1_j1_L_4__hi.m /;
+put degeneracy_ff_1_j2_L_2__hi ' ' degeneracy_ff_1_j2_L_2__hi.l ' ' degeneracy_ff_1_j2_L_2__hi.m /;
+put degeneracy_ff_1_j2_L_3__hi ' ' degeneracy_ff_1_j2_L_3__hi.l ' ' degeneracy_ff_1_j2_L_3__hi.m /;
+put degeneracy_ff_1_j2_L_4__hi ' ' degeneracy_ff_1_j2_L_4__hi.l ' ' degeneracy_ff_1_j2_L_4__hi.m /;
+put degeneracy_ff_1_j3_L_2__hi ' ' degeneracy_ff_1_j3_L_2__hi.l ' ' degeneracy_ff_1_j3_L_2__hi.m /;
+put degeneracy_ff_1_j3_L_3__hi ' ' degeneracy_ff_1_j3_L_3__hi.l ' ' degeneracy_ff_1_j3_L_3__hi.m /;
+put degeneracy_ff_1_j3_L_4__hi ' ' degeneracy_ff_1_j3_L_4__hi.l ' ' degeneracy_ff_1_j3_L_4__hi.m /;
+put production_order_usp_1_j1_L_2_mAb_S1__hi ' ' production_order_usp_1_j1_L_2_mAb_S1__hi.l ' ' production_order_usp_1_j1_L_2_mAb_S1__hi.m /;
+put production_order_usp_1_j1_L_3_mAb_S1__hi ' ' production_order_usp_1_j1_L_3_mAb_S1__hi.l ' ' production_order_usp_1_j1_L_3_mAb_S1__hi.m /;
+put production_order_usp_1_j1_L_4_mAb_S1__hi ' ' production_order_usp_1_j1_L_4_mAb_S1__hi.l ' ' production_order_usp_1_j1_L_4_mAb_S1__hi.m /;
+put production_order_usp_1_j2_L_2_mAb_S1__hi ' ' production_order_usp_1_j2_L_2_mAb_S1__hi.l ' ' production_order_usp_1_j2_L_2_mAb_S1__hi.m /;
+put production_order_usp_1_j2_L_3_mAb_S1__hi ' ' production_order_usp_1_j2_L_3_mAb_S1__hi.l ' ' production_order_usp_1_j2_L_3_mAb_S1__hi.m /;
+put production_order_usp_1_j2_L_4_mAb_S1__hi ' ' production_order_usp_1_j2_L_4_mAb_S1__hi.l ' ' production_order_usp_1_j2_L_4_mAb_S1__hi.m /;
+put production_order_usp_1_j3_L_2_mAb_S1__hi ' ' production_order_usp_1_j3_L_2_mAb_S1__hi.l ' ' production_order_usp_1_j3_L_2_mAb_S1__hi.m /;
+put production_order_usp_1_j3_L_3_mAb_S1__hi ' ' production_order_usp_1_j3_L_3_mAb_S1__hi.l ' ' production_order_usp_1_j3_L_3_mAb_S1__hi.m /;
+put production_order_usp_1_j3_L_4_mAb_S1__hi ' ' production_order_usp_1_j3_L_4_mAb_S1__hi.l ' ' production_order_usp_1_j3_L_4_mAb_S1__hi.m /;
+put production_order_dsp_1_j1_L_2_mAb_S1__hi ' ' production_order_dsp_1_j1_L_2_mAb_S1__hi.l ' ' production_order_dsp_1_j1_L_2_mAb_S1__hi.m /;
+put production_order_dsp_1_j1_L_3_mAb_S1__hi ' ' production_order_dsp_1_j1_L_3_mAb_S1__hi.l ' ' production_order_dsp_1_j1_L_3_mAb_S1__hi.m /;
+put production_order_dsp_1_j1_L_4_mAb_S1__hi ' ' production_order_dsp_1_j1_L_4_mAb_S1__hi.l ' ' production_order_dsp_1_j1_L_4_mAb_S1__hi.m /;
+put production_order_dsp_1_j2_L_2_mAb_S1__hi ' ' production_order_dsp_1_j2_L_2_mAb_S1__hi.l ' ' production_order_dsp_1_j2_L_2_mAb_S1__hi.m /;
+put production_order_dsp_1_j2_L_3_mAb_S1__hi ' ' production_order_dsp_1_j2_L_3_mAb_S1__hi.l ' ' production_order_dsp_1_j2_L_3_mAb_S1__hi.m /;
+put production_order_dsp_1_j2_L_4_mAb_S1__hi ' ' production_order_dsp_1_j2_L_4_mAb_S1__hi.l ' ' production_order_dsp_1_j2_L_4_mAb_S1__hi.m /;
+put production_order_dsp_1_j3_L_2_mAb_S1__hi ' ' production_order_dsp_1_j3_L_2_mAb_S1__hi.l ' ' production_order_dsp_1_j3_L_2_mAb_S1__hi.m /;
+put production_order_dsp_1_j3_L_3_mAb_S1__hi ' ' production_order_dsp_1_j3_L_3_mAb_S1__hi.l ' ' production_order_dsp_1_j3_L_3_mAb_S1__hi.m /;
+put production_order_dsp_1_j3_L_4_mAb_S1__hi ' ' production_order_dsp_1_j3_L_4_mAb_S1__hi.l ' ' production_order_dsp_1_j3_L_4_mAb_S1__hi.m /;
+put production_order_ff_1_j1_L_2_mAb_S1__hi ' ' production_order_ff_1_j1_L_2_mAb_S1__hi.l ' ' production_order_ff_1_j1_L_2_mAb_S1__hi.m /;
+put production_order_ff_1_j1_L_3_mAb_S1__hi ' ' production_order_ff_1_j1_L_3_mAb_S1__hi.l ' ' production_order_ff_1_j1_L_3_mAb_S1__hi.m /;
+put production_order_ff_1_j1_L_4_mAb_S1__hi ' ' production_order_ff_1_j1_L_4_mAb_S1__hi.l ' ' production_order_ff_1_j1_L_4_mAb_S1__hi.m /;
+put production_order_ff_1_j2_L_2_mAb_S1__hi ' ' production_order_ff_1_j2_L_2_mAb_S1__hi.l ' ' production_order_ff_1_j2_L_2_mAb_S1__hi.m /;
+put production_order_ff_1_j2_L_3_mAb_S1__hi ' ' production_order_ff_1_j2_L_3_mAb_S1__hi.l ' ' production_order_ff_1_j2_L_3_mAb_S1__hi.m /;
+put production_order_ff_1_j2_L_4_mAb_S1__hi ' ' production_order_ff_1_j2_L_4_mAb_S1__hi.l ' ' production_order_ff_1_j2_L_4_mAb_S1__hi.m /;
+put production_order_ff_1_j3_L_2_mAb_S1__hi ' ' production_order_ff_1_j3_L_2_mAb_S1__hi.l ' ' production_order_ff_1_j3_L_2_mAb_S1__hi.m /;
+put production_order_ff_1_j3_L_3_mAb_S1__hi ' ' production_order_ff_1_j3_L_3_mAb_S1__hi.l ' ' production_order_ff_1_j3_L_3_mAb_S1__hi.m /;
+put production_order_ff_1_j3_L_4_mAb_S1__hi ' ' production_order_ff_1_j3_L_4_mAb_S1__hi.l ' ' production_order_ff_1_j3_L_4_mAb_S1__hi.m /;
+put usp_product_allocation_1_j1_L_1_mAb__hi ' ' usp_product_allocation_1_j1_L_1_mAb__hi.l ' ' usp_product_allocation_1_j1_L_1_mAb__hi.m /;
+put usp_product_allocation_1_j1_L_2_mAb__hi ' ' usp_product_allocation_1_j1_L_2_mAb__hi.l ' ' usp_product_allocation_1_j1_L_2_mAb__hi.m /;
+put usp_product_allocation_1_j1_L_3_mAb__hi ' ' usp_product_allocation_1_j1_L_3_mAb__hi.l ' ' usp_product_allocation_1_j1_L_3_mAb__hi.m /;
+put usp_product_allocation_1_j1_L_4_mAb__hi ' ' usp_product_allocation_1_j1_L_4_mAb__hi.l ' ' usp_product_allocation_1_j1_L_4_mAb__hi.m /;
+put usp_product_allocation_1_j2_L_1_mAb__hi ' ' usp_product_allocation_1_j2_L_1_mAb__hi.l ' ' usp_product_allocation_1_j2_L_1_mAb__hi.m /;
+put usp_product_allocation_1_j2_L_2_mAb__hi ' ' usp_product_allocation_1_j2_L_2_mAb__hi.l ' ' usp_product_allocation_1_j2_L_2_mAb__hi.m /;
+put usp_product_allocation_1_j2_L_3_mAb__hi ' ' usp_product_allocation_1_j2_L_3_mAb__hi.l ' ' usp_product_allocation_1_j2_L_3_mAb__hi.m /;
+put usp_product_allocation_1_j2_L_4_mAb__hi ' ' usp_product_allocation_1_j2_L_4_mAb__hi.l ' ' usp_product_allocation_1_j2_L_4_mAb__hi.m /;
+put usp_product_allocation_1_j3_L_1_mAb__hi ' ' usp_product_allocation_1_j3_L_1_mAb__hi.l ' ' usp_product_allocation_1_j3_L_1_mAb__hi.m /;
+put usp_product_allocation_1_j3_L_2_mAb__hi ' ' usp_product_allocation_1_j3_L_2_mAb__hi.l ' ' usp_product_allocation_1_j3_L_2_mAb__hi.m /;
+put usp_product_allocation_1_j3_L_3_mAb__hi ' ' usp_product_allocation_1_j3_L_3_mAb__hi.l ' ' usp_product_allocation_1_j3_L_3_mAb__hi.m /;
+put usp_product_allocation_1_j3_L_4_mAb__hi ' ' usp_product_allocation_1_j3_L_4_mAb__hi.l ' ' usp_product_allocation_1_j3_L_4_mAb__hi.m /;
+put dsp_product_allocation_1_j1_L_1_mAb__hi ' ' dsp_product_allocation_1_j1_L_1_mAb__hi.l ' ' dsp_product_allocation_1_j1_L_1_mAb__hi.m /;
+put dsp_product_allocation_1_j1_L_2_mAb__hi ' ' dsp_product_allocation_1_j1_L_2_mAb__hi.l ' ' dsp_product_allocation_1_j1_L_2_mAb__hi.m /;
+put dsp_product_allocation_1_j1_L_3_mAb__hi ' ' dsp_product_allocation_1_j1_L_3_mAb__hi.l ' ' dsp_product_allocation_1_j1_L_3_mAb__hi.m /;
+put dsp_product_allocation_1_j1_L_4_mAb__hi ' ' dsp_product_allocation_1_j1_L_4_mAb__hi.l ' ' dsp_product_allocation_1_j1_L_4_mAb__hi.m /;
+put dsp_product_allocation_1_j2_L_1_mAb__hi ' ' dsp_product_allocation_1_j2_L_1_mAb__hi.l ' ' dsp_product_allocation_1_j2_L_1_mAb__hi.m /;
+put dsp_product_allocation_1_j2_L_2_mAb__hi ' ' dsp_product_allocation_1_j2_L_2_mAb__hi.l ' ' dsp_product_allocation_1_j2_L_2_mAb__hi.m /;
+put dsp_product_allocation_1_j2_L_3_mAb__hi ' ' dsp_product_allocation_1_j2_L_3_mAb__hi.l ' ' dsp_product_allocation_1_j2_L_3_mAb__hi.m /;
+put dsp_product_allocation_1_j2_L_4_mAb__hi ' ' dsp_product_allocation_1_j2_L_4_mAb__hi.l ' ' dsp_product_allocation_1_j2_L_4_mAb__hi.m /;
+put dsp_product_allocation_1_j3_L_1_mAb__hi ' ' dsp_product_allocation_1_j3_L_1_mAb__hi.l ' ' dsp_product_allocation_1_j3_L_1_mAb__hi.m /;
+put dsp_product_allocation_1_j3_L_2_mAb__hi ' ' dsp_product_allocation_1_j3_L_2_mAb__hi.l ' ' dsp_product_allocation_1_j3_L_2_mAb__hi.m /;
+put dsp_product_allocation_1_j3_L_3_mAb__hi ' ' dsp_product_allocation_1_j3_L_3_mAb__hi.l ' ' dsp_product_allocation_1_j3_L_3_mAb__hi.m /;
+put dsp_product_allocation_1_j3_L_4_mAb__hi ' ' dsp_product_allocation_1_j3_L_4_mAb__hi.l ' ' dsp_product_allocation_1_j3_L_4_mAb__hi.m /;
+put ff_product_allocation_1_j1_L_1_mAb__hi ' ' ff_product_allocation_1_j1_L_1_mAb__hi.l ' ' ff_product_allocation_1_j1_L_1_mAb__hi.m /;
+put ff_product_allocation_1_j1_L_2_mAb__hi ' ' ff_product_allocation_1_j1_L_2_mAb__hi.l ' ' ff_product_allocation_1_j1_L_2_mAb__hi.m /;
+put ff_product_allocation_1_j1_L_3_mAb__hi ' ' ff_product_allocation_1_j1_L_3_mAb__hi.l ' ' ff_product_allocation_1_j1_L_3_mAb__hi.m /;
+put ff_product_allocation_1_j1_L_4_mAb__hi ' ' ff_product_allocation_1_j1_L_4_mAb__hi.l ' ' ff_product_allocation_1_j1_L_4_mAb__hi.m /;
+put ff_product_allocation_1_j2_L_1_mAb__hi ' ' ff_product_allocation_1_j2_L_1_mAb__hi.l ' ' ff_product_allocation_1_j2_L_1_mAb__hi.m /;
+put ff_product_allocation_1_j2_L_2_mAb__hi ' ' ff_product_allocation_1_j2_L_2_mAb__hi.l ' ' ff_product_allocation_1_j2_L_2_mAb__hi.m /;
+put ff_product_allocation_1_j2_L_3_mAb__hi ' ' ff_product_allocation_1_j2_L_3_mAb__hi.l ' ' ff_product_allocation_1_j2_L_3_mAb__hi.m /;
+put ff_product_allocation_1_j2_L_4_mAb__hi ' ' ff_product_allocation_1_j2_L_4_mAb__hi.l ' ' ff_product_allocation_1_j2_L_4_mAb__hi.m /;
+put ff_product_allocation_1_j3_L_1_mAb__hi ' ' ff_product_allocation_1_j3_L_1_mAb__hi.l ' ' ff_product_allocation_1_j3_L_1_mAb__hi.m /;
+put ff_product_allocation_1_j3_L_2_mAb__hi ' ' ff_product_allocation_1_j3_L_2_mAb__hi.l ' ' ff_product_allocation_1_j3_L_2_mAb__hi.m /;
+put ff_product_allocation_1_j3_L_3_mAb__hi ' ' ff_product_allocation_1_j3_L_3_mAb__hi.l ' ' ff_product_allocation_1_j3_L_3_mAb__hi.m /;
+put ff_product_allocation_1_j3_L_4_mAb__hi ' ' ff_product_allocation_1_j3_L_4_mAb__hi.l ' ' ff_product_allocation_1_j3_L_4_mAb__hi.m /;
+put usp_product_compatible_1_j1_L_1_mAb_S1__hi ' ' usp_product_compatible_1_j1_L_1_mAb_S1__hi.l ' ' usp_product_compatible_1_j1_L_1_mAb_S1__hi.m /;
+put usp_product_compatible_1_j1_L_2_mAb_S1__hi ' ' usp_product_compatible_1_j1_L_2_mAb_S1__hi.l ' ' usp_product_compatible_1_j1_L_2_mAb_S1__hi.m /;
+put usp_product_compatible_1_j1_L_3_mAb_S1__hi ' ' usp_product_compatible_1_j1_L_3_mAb_S1__hi.l ' ' usp_product_compatible_1_j1_L_3_mAb_S1__hi.m /;
+put usp_product_compatible_1_j1_L_4_mAb_S1__hi ' ' usp_product_compatible_1_j1_L_4_mAb_S1__hi.l ' ' usp_product_compatible_1_j1_L_4_mAb_S1__hi.m /;
+put usp_product_compatible_1_j2_L_1_mAb_S1__hi ' ' usp_product_compatible_1_j2_L_1_mAb_S1__hi.l ' ' usp_product_compatible_1_j2_L_1_mAb_S1__hi.m /;
+put usp_product_compatible_1_j2_L_2_mAb_S1__hi ' ' usp_product_compatible_1_j2_L_2_mAb_S1__hi.l ' ' usp_product_compatible_1_j2_L_2_mAb_S1__hi.m /;
+put usp_product_compatible_1_j2_L_3_mAb_S1__hi ' ' usp_product_compatible_1_j2_L_3_mAb_S1__hi.l ' ' usp_product_compatible_1_j2_L_3_mAb_S1__hi.m /;
+put usp_product_compatible_1_j2_L_4_mAb_S1__hi ' ' usp_product_compatible_1_j2_L_4_mAb_S1__hi.l ' ' usp_product_compatible_1_j2_L_4_mAb_S1__hi.m /;
+put usp_product_compatible_1_j3_L_1_mAb_S1__hi ' ' usp_product_compatible_1_j3_L_1_mAb_S1__hi.l ' ' usp_product_compatible_1_j3_L_1_mAb_S1__hi.m /;
+put usp_product_compatible_1_j3_L_2_mAb_S1__hi ' ' usp_product_compatible_1_j3_L_2_mAb_S1__hi.l ' ' usp_product_compatible_1_j3_L_2_mAb_S1__hi.m /;
+put usp_product_compatible_1_j3_L_3_mAb_S1__hi ' ' usp_product_compatible_1_j3_L_3_mAb_S1__hi.l ' ' usp_product_compatible_1_j3_L_3_mAb_S1__hi.m /;
+put usp_product_compatible_1_j3_L_4_mAb_S1__hi ' ' usp_product_compatible_1_j3_L_4_mAb_S1__hi.l ' ' usp_product_compatible_1_j3_L_4_mAb_S1__hi.m /;
+put dsp_product_compatible_1_j1_L_1_mAb_S1__hi ' ' dsp_product_compatible_1_j1_L_1_mAb_S1__hi.l ' ' dsp_product_compatible_1_j1_L_1_mAb_S1__hi.m /;
+put dsp_product_compatible_1_j1_L_2_mAb_S1__hi ' ' dsp_product_compatible_1_j1_L_2_mAb_S1__hi.l ' ' dsp_product_compatible_1_j1_L_2_mAb_S1__hi.m /;
+put dsp_product_compatible_1_j1_L_3_mAb_S1__hi ' ' dsp_product_compatible_1_j1_L_3_mAb_S1__hi.l ' ' dsp_product_compatible_1_j1_L_3_mAb_S1__hi.m /;
+put dsp_product_compatible_1_j1_L_4_mAb_S1__hi ' ' dsp_product_compatible_1_j1_L_4_mAb_S1__hi.l ' ' dsp_product_compatible_1_j1_L_4_mAb_S1__hi.m /;
+put dsp_product_compatible_1_j2_L_1_mAb_S1__hi ' ' dsp_product_compatible_1_j2_L_1_mAb_S1__hi.l ' ' dsp_product_compatible_1_j2_L_1_mAb_S1__hi.m /;
+put dsp_product_compatible_1_j2_L_2_mAb_S1__hi ' ' dsp_product_compatible_1_j2_L_2_mAb_S1__hi.l ' ' dsp_product_compatible_1_j2_L_2_mAb_S1__hi.m /;
+put dsp_product_compatible_1_j2_L_3_mAb_S1__hi ' ' dsp_product_compatible_1_j2_L_3_mAb_S1__hi.l ' ' dsp_product_compatible_1_j2_L_3_mAb_S1__hi.m /;
+put dsp_product_compatible_1_j2_L_4_mAb_S1__hi ' ' dsp_product_compatible_1_j2_L_4_mAb_S1__hi.l ' ' dsp_product_compatible_1_j2_L_4_mAb_S1__hi.m /;
+put dsp_product_compatible_1_j3_L_1_mAb_S1__hi ' ' dsp_product_compatible_1_j3_L_1_mAb_S1__hi.l ' ' dsp_product_compatible_1_j3_L_1_mAb_S1__hi.m /;
+put dsp_product_compatible_1_j3_L_2_mAb_S1__hi ' ' dsp_product_compatible_1_j3_L_2_mAb_S1__hi.l ' ' dsp_product_compatible_1_j3_L_2_mAb_S1__hi.m /;
+put dsp_product_compatible_1_j3_L_3_mAb_S1__hi ' ' dsp_product_compatible_1_j3_L_3_mAb_S1__hi.l ' ' dsp_product_compatible_1_j3_L_3_mAb_S1__hi.m /;
+put dsp_product_compatible_1_j3_L_4_mAb_S1__hi ' ' dsp_product_compatible_1_j3_L_4_mAb_S1__hi.l ' ' dsp_product_compatible_1_j3_L_4_mAb_S1__hi.m /;
+put ff_product_compatible_1_j1_L_1_mAb_S1__hi ' ' ff_product_compatible_1_j1_L_1_mAb_S1__hi.l ' ' ff_product_compatible_1_j1_L_1_mAb_S1__hi.m /;
+put ff_product_compatible_1_j1_L_2_mAb_S1__hi ' ' ff_product_compatible_1_j1_L_2_mAb_S1__hi.l ' ' ff_product_compatible_1_j1_L_2_mAb_S1__hi.m /;
+put ff_product_compatible_1_j1_L_3_mAb_S1__hi ' ' ff_product_compatible_1_j1_L_3_mAb_S1__hi.l ' ' ff_product_compatible_1_j1_L_3_mAb_S1__hi.m /;
+put ff_product_compatible_1_j1_L_4_mAb_S1__hi ' ' ff_product_compatible_1_j1_L_4_mAb_S1__hi.l ' ' ff_product_compatible_1_j1_L_4_mAb_S1__hi.m /;
+put ff_product_compatible_1_j2_L_1_mAb_S1__hi ' ' ff_product_compatible_1_j2_L_1_mAb_S1__hi.l ' ' ff_product_compatible_1_j2_L_1_mAb_S1__hi.m /;
+put ff_product_compatible_1_j2_L_2_mAb_S1__hi ' ' ff_product_compatible_1_j2_L_2_mAb_S1__hi.l ' ' ff_product_compatible_1_j2_L_2_mAb_S1__hi.m /;
+put ff_product_compatible_1_j2_L_3_mAb_S1__hi ' ' ff_product_compatible_1_j2_L_3_mAb_S1__hi.l ' ' ff_product_compatible_1_j2_L_3_mAb_S1__hi.m /;
+put ff_product_compatible_1_j2_L_4_mAb_S1__hi ' ' ff_product_compatible_1_j2_L_4_mAb_S1__hi.l ' ' ff_product_compatible_1_j2_L_4_mAb_S1__hi.m /;
+put ff_product_compatible_1_j3_L_1_mAb_S1__hi ' ' ff_product_compatible_1_j3_L_1_mAb_S1__hi.l ' ' ff_product_compatible_1_j3_L_1_mAb_S1__hi.m /;
+put ff_product_compatible_1_j3_L_2_mAb_S1__hi ' ' ff_product_compatible_1_j3_L_2_mAb_S1__hi.l ' ' ff_product_compatible_1_j3_L_2_mAb_S1__hi.m /;
+put ff_product_compatible_1_j3_L_3_mAb_S1__hi ' ' ff_product_compatible_1_j3_L_3_mAb_S1__hi.l ' ' ff_product_compatible_1_j3_L_3_mAb_S1__hi.m /;
+put ff_product_compatible_1_j3_L_4_mAb_S1__hi ' ' ff_product_compatible_1_j3_L_4_mAb_S1__hi.l ' ' ff_product_compatible_1_j3_L_4_mAb_S1__hi.m /;
+put network_link_jk_1_j1_k1__hi ' ' network_link_jk_1_j1_k1__hi.l ' ' network_link_jk_1_j1_k1__hi.m /;
+put network_link_jk_1_j2_k1__hi ' ' network_link_jk_1_j2_k1__hi.l ' ' network_link_jk_1_j2_k1__hi.m /;
+put network_link_jk_1_j3_k1__hi ' ' network_link_jk_1_j3_k1__hi.l ' ' network_link_jk_1_j3_k1__hi.m /;
+put network_link_kl_1_k1_l1__hi ' ' network_link_kl_1_k1_l1__hi.l ' ' network_link_kl_1_k1_l1__hi.m /;
+put network_link_kl_1_k1_l2__hi ' ' network_link_kl_1_k1_l2__hi.l ' ' network_link_kl_1_k1_l2__hi.m /;
+put network_link_kl_1_k1_l3__hi ' ' network_link_kl_1_k1_l3__hi.l ' ' network_link_kl_1_k1_l3__hi.m /;
+put network_link_kl_1_k1_l4__hi ' ' network_link_kl_1_k1_l4__hi.l ' ' network_link_kl_1_k1_l4__hi.m /;
+put network_link_kl_1_k1_l5__hi ' ' network_link_kl_1_k1_l5__hi.l ' ' network_link_kl_1_k1_l5__hi.m /;
+put sourcing_link_jk_1_k1__hi ' ' sourcing_link_jk_1_k1__hi.l ' ' sourcing_link_jk_1_k1__hi.m /;
+put inventory_ud_1_j1_L_mAb_S1_ ' ' inventory_ud_1_j1_L_mAb_S1_.l ' ' inventory_ud_1_j1_L_mAb_S1_.m /;
+put inventory_ud_1_j2_L_mAb_S1_ ' ' inventory_ud_1_j2_L_mAb_S1_.l ' ' inventory_ud_1_j2_L_mAb_S1_.m /;
+put inventory_ud_1_j3_L_mAb_S1_ ' ' inventory_ud_1_j3_L_mAb_S1_.l ' ' inventory_ud_1_j3_L_mAb_S1_.m /;
+put inventory_dg_1_j1_L_mAb_S1_ ' ' inventory_dg_1_j1_L_mAb_S1_.l ' ' inventory_dg_1_j1_L_mAb_S1_.m /;
+put inventory_dg_1_j2_L_mAb_S1_ ' ' inventory_dg_1_j2_L_mAb_S1_.l ' ' inventory_dg_1_j2_L_mAb_S1_.m /;
+put inventory_dg_1_j3_L_mAb_S1_ ' ' inventory_dg_1_j3_L_mAb_S1_.l ' ' inventory_dg_1_j3_L_mAb_S1_.m /;
+put inventory_j_1_j1_L_mAb_S1_ ' ' inventory_j_1_j1_L_mAb_S1_.l ' ' inventory_j_1_j1_L_mAb_S1_.m /;
+put inventory_j_1_j2_L_mAb_S1_ ' ' inventory_j_1_j2_L_mAb_S1_.l ' ' inventory_j_1_j2_L_mAb_S1_.m /;
+put inventory_j_1_j3_L_mAb_S1_ ' ' inventory_j_1_j3_L_mAb_S1_.l ' ' inventory_j_1_j3_L_mAb_S1_.m /;
+put inventory_k_1_k1_L_mAb_S1_ ' ' inventory_k_1_k1_L_mAb_S1_.l ' ' inventory_k_1_k1_L_mAb_S1_.m /;
+put inventory_l_1_l1_L_mAb_S1_ ' ' inventory_l_1_l1_L_mAb_S1_.l ' ' inventory_l_1_l1_L_mAb_S1_.m /;
+put inventory_l_1_l2_L_mAb_S1_ ' ' inventory_l_1_l2_L_mAb_S1_.l ' ' inventory_l_1_l2_L_mAb_S1_.m /;
+put inventory_l_1_l3_L_mAb_S1_ ' ' inventory_l_1_l3_L_mAb_S1_.l ' ' inventory_l_1_l3_L_mAb_S1_.m /;
+put inventory_l_1_l4_L_mAb_S1_ ' ' inventory_l_1_l4_L_mAb_S1_.l ' ' inventory_l_1_l4_L_mAb_S1_.m /;
+put inventory_l_1_l5_L_mAb_S1_ ' ' inventory_l_1_l5_L_mAb_S1_.l ' ' inventory_l_1_l5_L_mAb_S1_.m /;
+put transport_flow_jk_1_j1_k1_mAb_S1_ ' ' transport_flow_jk_1_j1_k1_mAb_S1_.l ' ' transport_flow_jk_1_j1_k1_mAb_S1_.m /;
+put transport_flow_jk_1_j2_k1_mAb_S1_ ' ' transport_flow_jk_1_j2_k1_mAb_S1_.l ' ' transport_flow_jk_1_j2_k1_mAb_S1_.m /;
+put transport_flow_jk_1_j3_k1_mAb_S1_ ' ' transport_flow_jk_1_j3_k1_mAb_S1_.l ' ' transport_flow_jk_1_j3_k1_mAb_S1_.m /;
+put transport_flow_kl_1_k1_l1_mAb_S1_ ' ' transport_flow_kl_1_k1_l1_mAb_S1_.l ' ' transport_flow_kl_1_k1_l1_mAb_S1_.m /;
+put transport_flow_kl_1_k1_l2_mAb_S1_ ' ' transport_flow_kl_1_k1_l2_mAb_S1_.l ' ' transport_flow_kl_1_k1_l2_mAb_S1_.m /;
+put transport_flow_kl_1_k1_l3_mAb_S1_ ' ' transport_flow_kl_1_k1_l3_mAb_S1_.l ' ' transport_flow_kl_1_k1_l3_mAb_S1_.m /;
+put transport_flow_kl_1_k1_l4_mAb_S1_ ' ' transport_flow_kl_1_k1_l4_mAb_S1_.l ' ' transport_flow_kl_1_k1_l4_mAb_S1_.m /;
+put transport_flow_kl_1_k1_l5_mAb_S1_ ' ' transport_flow_kl_1_k1_l5_mAb_S1_.l ' ' transport_flow_kl_1_k1_l5_mAb_S1_.m /;
+put sales_product_1_l1_mAb_S1_ ' ' sales_product_1_l1_mAb_S1_.l ' ' sales_product_1_l1_mAb_S1_.m /;
+put sales_product_1_l2_mAb_S1_ ' ' sales_product_1_l2_mAb_S1_.l ' ' sales_product_1_l2_mAb_S1_.m /;
+put sales_product_1_l3_mAb_S1_ ' ' sales_product_1_l3_mAb_S1_.l ' ' sales_product_1_l3_mAb_S1_.m /;
+put sales_product_1_l4_mAb_S1_ ' ' sales_product_1_l4_mAb_S1_.l ' ' sales_product_1_l4_mAb_S1_.m /;
+put sales_product_1_l5_mAb_S1_ ' ' sales_product_1_l5_mAb_S1_.l ' ' sales_product_1_l5_mAb_S1_.m /;
+put usp_time_allocation_max_1_j1_L_1_mAb_S1__hi ' ' usp_time_allocation_max_1_j1_L_1_mAb_S1__hi.l ' ' usp_time_allocation_max_1_j1_L_1_mAb_S1__hi.m /;
+put usp_time_allocation_max_1_j1_L_2_mAb_S1__hi ' ' usp_time_allocation_max_1_j1_L_2_mAb_S1__hi.l ' ' usp_time_allocation_max_1_j1_L_2_mAb_S1__hi.m /;
+put usp_time_allocation_max_1_j1_L_3_mAb_S1__hi ' ' usp_time_allocation_max_1_j1_L_3_mAb_S1__hi.l ' ' usp_time_allocation_max_1_j1_L_3_mAb_S1__hi.m /;
+put usp_time_allocation_max_1_j1_L_4_mAb_S1__hi ' ' usp_time_allocation_max_1_j1_L_4_mAb_S1__hi.l ' ' usp_time_allocation_max_1_j1_L_4_mAb_S1__hi.m /;
+put usp_time_allocation_max_1_j2_L_1_mAb_S1__hi ' ' usp_time_allocation_max_1_j2_L_1_mAb_S1__hi.l ' ' usp_time_allocation_max_1_j2_L_1_mAb_S1__hi.m /;
+put usp_time_allocation_max_1_j2_L_2_mAb_S1__hi ' ' usp_time_allocation_max_1_j2_L_2_mAb_S1__hi.l ' ' usp_time_allocation_max_1_j2_L_2_mAb_S1__hi.m /;
+put usp_time_allocation_max_1_j2_L_3_mAb_S1__hi ' ' usp_time_allocation_max_1_j2_L_3_mAb_S1__hi.l ' ' usp_time_allocation_max_1_j2_L_3_mAb_S1__hi.m /;
+put usp_time_allocation_max_1_j2_L_4_mAb_S1__hi ' ' usp_time_allocation_max_1_j2_L_4_mAb_S1__hi.l ' ' usp_time_allocation_max_1_j2_L_4_mAb_S1__hi.m /;
+put usp_time_allocation_max_1_j3_L_1_mAb_S1__hi ' ' usp_time_allocation_max_1_j3_L_1_mAb_S1__hi.l ' ' usp_time_allocation_max_1_j3_L_1_mAb_S1__hi.m /;
+put usp_time_allocation_max_1_j3_L_2_mAb_S1__hi ' ' usp_time_allocation_max_1_j3_L_2_mAb_S1__hi.l ' ' usp_time_allocation_max_1_j3_L_2_mAb_S1__hi.m /;
+put usp_time_allocation_max_1_j3_L_3_mAb_S1__hi ' ' usp_time_allocation_max_1_j3_L_3_mAb_S1__hi.l ' ' usp_time_allocation_max_1_j3_L_3_mAb_S1__hi.m /;
+put usp_time_allocation_max_1_j3_L_4_mAb_S1__hi ' ' usp_time_allocation_max_1_j3_L_4_mAb_S1__hi.l ' ' usp_time_allocation_max_1_j3_L_4_mAb_S1__hi.m /;
+put usp_time_allocation_min_1_j1_L_1_mAb_S1__hi ' ' usp_time_allocation_min_1_j1_L_1_mAb_S1__hi.l ' ' usp_time_allocation_min_1_j1_L_1_mAb_S1__hi.m /;
+put usp_time_allocation_min_1_j1_L_2_mAb_S1__hi ' ' usp_time_allocation_min_1_j1_L_2_mAb_S1__hi.l ' ' usp_time_allocation_min_1_j1_L_2_mAb_S1__hi.m /;
+put usp_time_allocation_min_1_j1_L_3_mAb_S1__hi ' ' usp_time_allocation_min_1_j1_L_3_mAb_S1__hi.l ' ' usp_time_allocation_min_1_j1_L_3_mAb_S1__hi.m /;
+put usp_time_allocation_min_1_j1_L_4_mAb_S1__hi ' ' usp_time_allocation_min_1_j1_L_4_mAb_S1__hi.l ' ' usp_time_allocation_min_1_j1_L_4_mAb_S1__hi.m /;
+put usp_time_allocation_min_1_j2_L_1_mAb_S1__hi ' ' usp_time_allocation_min_1_j2_L_1_mAb_S1__hi.l ' ' usp_time_allocation_min_1_j2_L_1_mAb_S1__hi.m /;
+put usp_time_allocation_min_1_j2_L_2_mAb_S1__hi ' ' usp_time_allocation_min_1_j2_L_2_mAb_S1__hi.l ' ' usp_time_allocation_min_1_j2_L_2_mAb_S1__hi.m /;
+put usp_time_allocation_min_1_j2_L_3_mAb_S1__hi ' ' usp_time_allocation_min_1_j2_L_3_mAb_S1__hi.l ' ' usp_time_allocation_min_1_j2_L_3_mAb_S1__hi.m /;
+put usp_time_allocation_min_1_j2_L_4_mAb_S1__hi ' ' usp_time_allocation_min_1_j2_L_4_mAb_S1__hi.l ' ' usp_time_allocation_min_1_j2_L_4_mAb_S1__hi.m /;
+put usp_time_allocation_min_1_j3_L_1_mAb_S1__hi ' ' usp_time_allocation_min_1_j3_L_1_mAb_S1__hi.l ' ' usp_time_allocation_min_1_j3_L_1_mAb_S1__hi.m /;
+put usp_time_allocation_min_1_j3_L_2_mAb_S1__hi ' ' usp_time_allocation_min_1_j3_L_2_mAb_S1__hi.l ' ' usp_time_allocation_min_1_j3_L_2_mAb_S1__hi.m /;
+put usp_time_allocation_min_1_j3_L_3_mAb_S1__hi ' ' usp_time_allocation_min_1_j3_L_3_mAb_S1__hi.l ' ' usp_time_allocation_min_1_j3_L_3_mAb_S1__hi.m /;
+put usp_time_allocation_min_1_j3_L_4_mAb_S1__hi ' ' usp_time_allocation_min_1_j3_L_4_mAb_S1__hi.l ' ' usp_time_allocation_min_1_j3_L_4_mAb_S1__hi.m /;
+put max_utilisation_rule_1_j1_L_1_S1_mAb__hi ' ' max_utilisation_rule_1_j1_L_1_S1_mAb__hi.l ' ' max_utilisation_rule_1_j1_L_1_S1_mAb__hi.m /;
+put max_utilisation_rule_1_j1_L_2_S1_mAb__hi ' ' max_utilisation_rule_1_j1_L_2_S1_mAb__hi.l ' ' max_utilisation_rule_1_j1_L_2_S1_mAb__hi.m /;
+put max_utilisation_rule_1_j1_L_3_S1_mAb__hi ' ' max_utilisation_rule_1_j1_L_3_S1_mAb__hi.l ' ' max_utilisation_rule_1_j1_L_3_S1_mAb__hi.m /;
+put max_utilisation_rule_1_j1_L_4_S1_mAb__hi ' ' max_utilisation_rule_1_j1_L_4_S1_mAb__hi.l ' ' max_utilisation_rule_1_j1_L_4_S1_mAb__hi.m /;
+put max_utilisation_rule_1_j2_L_1_S1_mAb__hi ' ' max_utilisation_rule_1_j2_L_1_S1_mAb__hi.l ' ' max_utilisation_rule_1_j2_L_1_S1_mAb__hi.m /;
+put max_utilisation_rule_1_j2_L_2_S1_mAb__hi ' ' max_utilisation_rule_1_j2_L_2_S1_mAb__hi.l ' ' max_utilisation_rule_1_j2_L_2_S1_mAb__hi.m /;
+put max_utilisation_rule_1_j2_L_3_S1_mAb__hi ' ' max_utilisation_rule_1_j2_L_3_S1_mAb__hi.l ' ' max_utilisation_rule_1_j2_L_3_S1_mAb__hi.m /;
+put max_utilisation_rule_1_j2_L_4_S1_mAb__hi ' ' max_utilisation_rule_1_j2_L_4_S1_mAb__hi.l ' ' max_utilisation_rule_1_j2_L_4_S1_mAb__hi.m /;
+put max_utilisation_rule_1_j3_L_1_S1_mAb__hi ' ' max_utilisation_rule_1_j3_L_1_S1_mAb__hi.l ' ' max_utilisation_rule_1_j3_L_1_S1_mAb__hi.m /;
+put max_utilisation_rule_1_j3_L_2_S1_mAb__hi ' ' max_utilisation_rule_1_j3_L_2_S1_mAb__hi.l ' ' max_utilisation_rule_1_j3_L_2_S1_mAb__hi.m /;
+put max_utilisation_rule_1_j3_L_3_S1_mAb__hi ' ' max_utilisation_rule_1_j3_L_3_S1_mAb__hi.l ' ' max_utilisation_rule_1_j3_L_3_S1_mAb__hi.m /;
+put max_utilisation_rule_1_j3_L_4_S1_mAb__hi ' ' max_utilisation_rule_1_j3_L_4_S1_mAb__hi.l ' ' max_utilisation_rule_1_j3_L_4_S1_mAb__hi.m /;
+put dsp_time_allocation_max_1_j1_L_1_mAb_S1__hi ' ' dsp_time_allocation_max_1_j1_L_1_mAb_S1__hi.l ' ' dsp_time_allocation_max_1_j1_L_1_mAb_S1__hi.m /;
+put dsp_time_allocation_max_1_j1_L_2_mAb_S1__hi ' ' dsp_time_allocation_max_1_j1_L_2_mAb_S1__hi.l ' ' dsp_time_allocation_max_1_j1_L_2_mAb_S1__hi.m /;
+put dsp_time_allocation_max_1_j1_L_3_mAb_S1__hi ' ' dsp_time_allocation_max_1_j1_L_3_mAb_S1__hi.l ' ' dsp_time_allocation_max_1_j1_L_3_mAb_S1__hi.m /;
+put dsp_time_allocation_max_1_j1_L_4_mAb_S1__hi ' ' dsp_time_allocation_max_1_j1_L_4_mAb_S1__hi.l ' ' dsp_time_allocation_max_1_j1_L_4_mAb_S1__hi.m /;
+put dsp_time_allocation_max_1_j2_L_1_mAb_S1__hi ' ' dsp_time_allocation_max_1_j2_L_1_mAb_S1__hi.l ' ' dsp_time_allocation_max_1_j2_L_1_mAb_S1__hi.m /;
+put dsp_time_allocation_max_1_j2_L_2_mAb_S1__hi ' ' dsp_time_allocation_max_1_j2_L_2_mAb_S1__hi.l ' ' dsp_time_allocation_max_1_j2_L_2_mAb_S1__hi.m /;
+put dsp_time_allocation_max_1_j2_L_3_mAb_S1__hi ' ' dsp_time_allocation_max_1_j2_L_3_mAb_S1__hi.l ' ' dsp_time_allocation_max_1_j2_L_3_mAb_S1__hi.m /;
+put dsp_time_allocation_max_1_j2_L_4_mAb_S1__hi ' ' dsp_time_allocation_max_1_j2_L_4_mAb_S1__hi.l ' ' dsp_time_allocation_max_1_j2_L_4_mAb_S1__hi.m /;
+put dsp_time_allocation_max_1_j3_L_1_mAb_S1__hi ' ' dsp_time_allocation_max_1_j3_L_1_mAb_S1__hi.l ' ' dsp_time_allocation_max_1_j3_L_1_mAb_S1__hi.m /;
+put dsp_time_allocation_max_1_j3_L_2_mAb_S1__hi ' ' dsp_time_allocation_max_1_j3_L_2_mAb_S1__hi.l ' ' dsp_time_allocation_max_1_j3_L_2_mAb_S1__hi.m /;
+put dsp_time_allocation_max_1_j3_L_3_mAb_S1__hi ' ' dsp_time_allocation_max_1_j3_L_3_mAb_S1__hi.l ' ' dsp_time_allocation_max_1_j3_L_3_mAb_S1__hi.m /;
+put dsp_time_allocation_max_1_j3_L_4_mAb_S1__hi ' ' dsp_time_allocation_max_1_j3_L_4_mAb_S1__hi.l ' ' dsp_time_allocation_max_1_j3_L_4_mAb_S1__hi.m /;
+put dsp_time_allocation_min_1_j1_L_1_mAb_S1__hi ' ' dsp_time_allocation_min_1_j1_L_1_mAb_S1__hi.l ' ' dsp_time_allocation_min_1_j1_L_1_mAb_S1__hi.m /;
+put dsp_time_allocation_min_1_j1_L_2_mAb_S1__hi ' ' dsp_time_allocation_min_1_j1_L_2_mAb_S1__hi.l ' ' dsp_time_allocation_min_1_j1_L_2_mAb_S1__hi.m /;
+put dsp_time_allocation_min_1_j1_L_3_mAb_S1__hi ' ' dsp_time_allocation_min_1_j1_L_3_mAb_S1__hi.l ' ' dsp_time_allocation_min_1_j1_L_3_mAb_S1__hi.m /;
+put dsp_time_allocation_min_1_j1_L_4_mAb_S1__hi ' ' dsp_time_allocation_min_1_j1_L_4_mAb_S1__hi.l ' ' dsp_time_allocation_min_1_j1_L_4_mAb_S1__hi.m /;
+put dsp_time_allocation_min_1_j2_L_1_mAb_S1__hi ' ' dsp_time_allocation_min_1_j2_L_1_mAb_S1__hi.l ' ' dsp_time_allocation_min_1_j2_L_1_mAb_S1__hi.m /;
+put dsp_time_allocation_min_1_j2_L_2_mAb_S1__hi ' ' dsp_time_allocation_min_1_j2_L_2_mAb_S1__hi.l ' ' dsp_time_allocation_min_1_j2_L_2_mAb_S1__hi.m /;
+put dsp_time_allocation_min_1_j2_L_3_mAb_S1__hi ' ' dsp_time_allocation_min_1_j2_L_3_mAb_S1__hi.l ' ' dsp_time_allocation_min_1_j2_L_3_mAb_S1__hi.m /;
+put dsp_time_allocation_min_1_j2_L_4_mAb_S1__hi ' ' dsp_time_allocation_min_1_j2_L_4_mAb_S1__hi.l ' ' dsp_time_allocation_min_1_j2_L_4_mAb_S1__hi.m /;
+put dsp_time_allocation_min_1_j3_L_1_mAb_S1__hi ' ' dsp_time_allocation_min_1_j3_L_1_mAb_S1__hi.l ' ' dsp_time_allocation_min_1_j3_L_1_mAb_S1__hi.m /;
+put dsp_time_allocation_min_1_j3_L_2_mAb_S1__hi ' ' dsp_time_allocation_min_1_j3_L_2_mAb_S1__hi.l ' ' dsp_time_allocation_min_1_j3_L_2_mAb_S1__hi.m /;
+put dsp_time_allocation_min_1_j3_L_3_mAb_S1__hi ' ' dsp_time_allocation_min_1_j3_L_3_mAb_S1__hi.l ' ' dsp_time_allocation_min_1_j3_L_3_mAb_S1__hi.m /;
+put dsp_time_allocation_min_1_j3_L_4_mAb_S1__hi ' ' dsp_time_allocation_min_1_j3_L_4_mAb_S1__hi.l ' ' dsp_time_allocation_min_1_j3_L_4_mAb_S1__hi.m /;
+put ff_time_allocation_max_1_j1_L_1_mAb_S1__hi ' ' ff_time_allocation_max_1_j1_L_1_mAb_S1__hi.l ' ' ff_time_allocation_max_1_j1_L_1_mAb_S1__hi.m /;
+put ff_time_allocation_max_1_j1_L_2_mAb_S1__hi ' ' ff_time_allocation_max_1_j1_L_2_mAb_S1__hi.l ' ' ff_time_allocation_max_1_j1_L_2_mAb_S1__hi.m /;
+put ff_time_allocation_max_1_j1_L_3_mAb_S1__hi ' ' ff_time_allocation_max_1_j1_L_3_mAb_S1__hi.l ' ' ff_time_allocation_max_1_j1_L_3_mAb_S1__hi.m /;
+put ff_time_allocation_max_1_j1_L_4_mAb_S1__hi ' ' ff_time_allocation_max_1_j1_L_4_mAb_S1__hi.l ' ' ff_time_allocation_max_1_j1_L_4_mAb_S1__hi.m /;
+put ff_time_allocation_max_1_j2_L_1_mAb_S1__hi ' ' ff_time_allocation_max_1_j2_L_1_mAb_S1__hi.l ' ' ff_time_allocation_max_1_j2_L_1_mAb_S1__hi.m /;
+put ff_time_allocation_max_1_j2_L_2_mAb_S1__hi ' ' ff_time_allocation_max_1_j2_L_2_mAb_S1__hi.l ' ' ff_time_allocation_max_1_j2_L_2_mAb_S1__hi.m /;
+put ff_time_allocation_max_1_j2_L_3_mAb_S1__hi ' ' ff_time_allocation_max_1_j2_L_3_mAb_S1__hi.l ' ' ff_time_allocation_max_1_j2_L_3_mAb_S1__hi.m /;
+put ff_time_allocation_max_1_j2_L_4_mAb_S1__hi ' ' ff_time_allocation_max_1_j2_L_4_mAb_S1__hi.l ' ' ff_time_allocation_max_1_j2_L_4_mAb_S1__hi.m /;
+put ff_time_allocation_max_1_j3_L_1_mAb_S1__hi ' ' ff_time_allocation_max_1_j3_L_1_mAb_S1__hi.l ' ' ff_time_allocation_max_1_j3_L_1_mAb_S1__hi.m /;
+put ff_time_allocation_max_1_j3_L_2_mAb_S1__hi ' ' ff_time_allocation_max_1_j3_L_2_mAb_S1__hi.l ' ' ff_time_allocation_max_1_j3_L_2_mAb_S1__hi.m /;
+put ff_time_allocation_max_1_j3_L_3_mAb_S1__hi ' ' ff_time_allocation_max_1_j3_L_3_mAb_S1__hi.l ' ' ff_time_allocation_max_1_j3_L_3_mAb_S1__hi.m /;
+put ff_time_allocation_max_1_j3_L_4_mAb_S1__hi ' ' ff_time_allocation_max_1_j3_L_4_mAb_S1__hi.l ' ' ff_time_allocation_max_1_j3_L_4_mAb_S1__hi.m /;
+put ff_time_allocation_min_1_j1_L_1_mAb_S1__hi ' ' ff_time_allocation_min_1_j1_L_1_mAb_S1__hi.l ' ' ff_time_allocation_min_1_j1_L_1_mAb_S1__hi.m /;
+put ff_time_allocation_min_1_j1_L_2_mAb_S1__hi ' ' ff_time_allocation_min_1_j1_L_2_mAb_S1__hi.l ' ' ff_time_allocation_min_1_j1_L_2_mAb_S1__hi.m /;
+put ff_time_allocation_min_1_j1_L_3_mAb_S1__hi ' ' ff_time_allocation_min_1_j1_L_3_mAb_S1__hi.l ' ' ff_time_allocation_min_1_j1_L_3_mAb_S1__hi.m /;
+put ff_time_allocation_min_1_j1_L_4_mAb_S1__hi ' ' ff_time_allocation_min_1_j1_L_4_mAb_S1__hi.l ' ' ff_time_allocation_min_1_j1_L_4_mAb_S1__hi.m /;
+put ff_time_allocation_min_1_j2_L_1_mAb_S1__hi ' ' ff_time_allocation_min_1_j2_L_1_mAb_S1__hi.l ' ' ff_time_allocation_min_1_j2_L_1_mAb_S1__hi.m /;
+put ff_time_allocation_min_1_j2_L_2_mAb_S1__hi ' ' ff_time_allocation_min_1_j2_L_2_mAb_S1__hi.l ' ' ff_time_allocation_min_1_j2_L_2_mAb_S1__hi.m /;
+put ff_time_allocation_min_1_j2_L_3_mAb_S1__hi ' ' ff_time_allocation_min_1_j2_L_3_mAb_S1__hi.l ' ' ff_time_allocation_min_1_j2_L_3_mAb_S1__hi.m /;
+put ff_time_allocation_min_1_j2_L_4_mAb_S1__hi ' ' ff_time_allocation_min_1_j2_L_4_mAb_S1__hi.l ' ' ff_time_allocation_min_1_j2_L_4_mAb_S1__hi.m /;
+put ff_time_allocation_min_1_j3_L_1_mAb_S1__hi ' ' ff_time_allocation_min_1_j3_L_1_mAb_S1__hi.l ' ' ff_time_allocation_min_1_j3_L_1_mAb_S1__hi.m /;
+put ff_time_allocation_min_1_j3_L_2_mAb_S1__hi ' ' ff_time_allocation_min_1_j3_L_2_mAb_S1__hi.l ' ' ff_time_allocation_min_1_j3_L_2_mAb_S1__hi.m /;
+put ff_time_allocation_min_1_j3_L_3_mAb_S1__hi ' ' ff_time_allocation_min_1_j3_L_3_mAb_S1__hi.l ' ' ff_time_allocation_min_1_j3_L_3_mAb_S1__hi.m /;
+put ff_time_allocation_min_1_j3_L_4_mAb_S1__hi ' ' ff_time_allocation_min_1_j3_L_4_mAb_S1__hi.l ' ' ff_time_allocation_min_1_j3_L_4_mAb_S1__hi.m /;
+put ff_batches_1_j1_L_1_mAb_S1_ ' ' ff_batches_1_j1_L_1_mAb_S1_.l ' ' ff_batches_1_j1_L_1_mAb_S1_.m /;
+put ff_batches_1_j1_L_2_mAb_S1_ ' ' ff_batches_1_j1_L_2_mAb_S1_.l ' ' ff_batches_1_j1_L_2_mAb_S1_.m /;
+put ff_batches_1_j1_L_3_mAb_S1_ ' ' ff_batches_1_j1_L_3_mAb_S1_.l ' ' ff_batches_1_j1_L_3_mAb_S1_.m /;
+put ff_batches_1_j1_L_4_mAb_S1_ ' ' ff_batches_1_j1_L_4_mAb_S1_.l ' ' ff_batches_1_j1_L_4_mAb_S1_.m /;
+put ff_batches_1_j2_L_1_mAb_S1_ ' ' ff_batches_1_j2_L_1_mAb_S1_.l ' ' ff_batches_1_j2_L_1_mAb_S1_.m /;
+put ff_batches_1_j2_L_2_mAb_S1_ ' ' ff_batches_1_j2_L_2_mAb_S1_.l ' ' ff_batches_1_j2_L_2_mAb_S1_.m /;
+put ff_batches_1_j2_L_3_mAb_S1_ ' ' ff_batches_1_j2_L_3_mAb_S1_.l ' ' ff_batches_1_j2_L_3_mAb_S1_.m /;
+put ff_batches_1_j2_L_4_mAb_S1_ ' ' ff_batches_1_j2_L_4_mAb_S1_.l ' ' ff_batches_1_j2_L_4_mAb_S1_.m /;
+put ff_batches_1_j3_L_1_mAb_S1_ ' ' ff_batches_1_j3_L_1_mAb_S1_.l ' ' ff_batches_1_j3_L_1_mAb_S1_.m /;
+put ff_batches_1_j3_L_2_mAb_S1_ ' ' ff_batches_1_j3_L_2_mAb_S1_.l ' ' ff_batches_1_j3_L_2_mAb_S1_.m /;
+put ff_batches_1_j3_L_3_mAb_S1_ ' ' ff_batches_1_j3_L_3_mAb_S1_.l ' ' ff_batches_1_j3_L_3_mAb_S1_.m /;
+put ff_batches_1_j3_L_4_mAb_S1_ ' ' ff_batches_1_j3_L_4_mAb_S1_.l ' ' ff_batches_1_j3_L_4_mAb_S1_.m /;
+put usp_batches_1_j1_L_1_mAb_S1_ ' ' usp_batches_1_j1_L_1_mAb_S1_.l ' ' usp_batches_1_j1_L_1_mAb_S1_.m /;
+put usp_batches_1_j1_L_2_mAb_S1_ ' ' usp_batches_1_j1_L_2_mAb_S1_.l ' ' usp_batches_1_j1_L_2_mAb_S1_.m /;
+put usp_batches_1_j1_L_3_mAb_S1_ ' ' usp_batches_1_j1_L_3_mAb_S1_.l ' ' usp_batches_1_j1_L_3_mAb_S1_.m /;
+put usp_batches_1_j1_L_4_mAb_S1_ ' ' usp_batches_1_j1_L_4_mAb_S1_.l ' ' usp_batches_1_j1_L_4_mAb_S1_.m /;
+put usp_batches_1_j2_L_1_mAb_S1_ ' ' usp_batches_1_j2_L_1_mAb_S1_.l ' ' usp_batches_1_j2_L_1_mAb_S1_.m /;
+put usp_batches_1_j2_L_2_mAb_S1_ ' ' usp_batches_1_j2_L_2_mAb_S1_.l ' ' usp_batches_1_j2_L_2_mAb_S1_.m /;
+put usp_batches_1_j2_L_3_mAb_S1_ ' ' usp_batches_1_j2_L_3_mAb_S1_.l ' ' usp_batches_1_j2_L_3_mAb_S1_.m /;
+put usp_batches_1_j2_L_4_mAb_S1_ ' ' usp_batches_1_j2_L_4_mAb_S1_.l ' ' usp_batches_1_j2_L_4_mAb_S1_.m /;
+put usp_batches_1_j3_L_1_mAb_S1_ ' ' usp_batches_1_j3_L_1_mAb_S1_.l ' ' usp_batches_1_j3_L_1_mAb_S1_.m /;
+put usp_batches_1_j3_L_2_mAb_S1_ ' ' usp_batches_1_j3_L_2_mAb_S1_.l ' ' usp_batches_1_j3_L_2_mAb_S1_.m /;
+put usp_batches_1_j3_L_3_mAb_S1_ ' ' usp_batches_1_j3_L_3_mAb_S1_.l ' ' usp_batches_1_j3_L_3_mAb_S1_.m /;
+put usp_batches_1_j3_L_4_mAb_S1_ ' ' usp_batches_1_j3_L_4_mAb_S1_.l ' ' usp_batches_1_j3_L_4_mAb_S1_.m /;
+put dsp_batches_1_j1_L_1_mAb_S1_ ' ' dsp_batches_1_j1_L_1_mAb_S1_.l ' ' dsp_batches_1_j1_L_1_mAb_S1_.m /;
+put dsp_batches_1_j1_L_2_mAb_S1_ ' ' dsp_batches_1_j1_L_2_mAb_S1_.l ' ' dsp_batches_1_j1_L_2_mAb_S1_.m /;
+put dsp_batches_1_j1_L_3_mAb_S1_ ' ' dsp_batches_1_j1_L_3_mAb_S1_.l ' ' dsp_batches_1_j1_L_3_mAb_S1_.m /;
+put dsp_batches_1_j1_L_4_mAb_S1_ ' ' dsp_batches_1_j1_L_4_mAb_S1_.l ' ' dsp_batches_1_j1_L_4_mAb_S1_.m /;
+put dsp_batches_1_j2_L_1_mAb_S1_ ' ' dsp_batches_1_j2_L_1_mAb_S1_.l ' ' dsp_batches_1_j2_L_1_mAb_S1_.m /;
+put dsp_batches_1_j2_L_2_mAb_S1_ ' ' dsp_batches_1_j2_L_2_mAb_S1_.l ' ' dsp_batches_1_j2_L_2_mAb_S1_.m /;
+put dsp_batches_1_j2_L_3_mAb_S1_ ' ' dsp_batches_1_j2_L_3_mAb_S1_.l ' ' dsp_batches_1_j2_L_3_mAb_S1_.m /;
+put dsp_batches_1_j2_L_4_mAb_S1_ ' ' dsp_batches_1_j2_L_4_mAb_S1_.l ' ' dsp_batches_1_j2_L_4_mAb_S1_.m /;
+put dsp_batches_1_j3_L_1_mAb_S1_ ' ' dsp_batches_1_j3_L_1_mAb_S1_.l ' ' dsp_batches_1_j3_L_1_mAb_S1_.m /;
+put dsp_batches_1_j3_L_2_mAb_S1_ ' ' dsp_batches_1_j3_L_2_mAb_S1_.l ' ' dsp_batches_1_j3_L_2_mAb_S1_.m /;
+put dsp_batches_1_j3_L_3_mAb_S1_ ' ' dsp_batches_1_j3_L_3_mAb_S1_.l ' ' dsp_batches_1_j3_L_3_mAb_S1_.m /;
+put dsp_batches_1_j3_L_4_mAb_S1_ ' ' dsp_batches_1_j3_L_4_mAb_S1_.l ' ' dsp_batches_1_j3_L_4_mAb_S1_.m /;
+put usp_mass_produced_1_j1_L_1_mAb_S1_ ' ' usp_mass_produced_1_j1_L_1_mAb_S1_.l ' ' usp_mass_produced_1_j1_L_1_mAb_S1_.m /;
+put usp_mass_produced_1_j1_L_2_mAb_S1_ ' ' usp_mass_produced_1_j1_L_2_mAb_S1_.l ' ' usp_mass_produced_1_j1_L_2_mAb_S1_.m /;
+put usp_mass_produced_1_j1_L_3_mAb_S1_ ' ' usp_mass_produced_1_j1_L_3_mAb_S1_.l ' ' usp_mass_produced_1_j1_L_3_mAb_S1_.m /;
+put usp_mass_produced_1_j1_L_4_mAb_S1_ ' ' usp_mass_produced_1_j1_L_4_mAb_S1_.l ' ' usp_mass_produced_1_j1_L_4_mAb_S1_.m /;
+put usp_mass_produced_1_j2_L_1_mAb_S1_ ' ' usp_mass_produced_1_j2_L_1_mAb_S1_.l ' ' usp_mass_produced_1_j2_L_1_mAb_S1_.m /;
+put usp_mass_produced_1_j2_L_2_mAb_S1_ ' ' usp_mass_produced_1_j2_L_2_mAb_S1_.l ' ' usp_mass_produced_1_j2_L_2_mAb_S1_.m /;
+put usp_mass_produced_1_j2_L_3_mAb_S1_ ' ' usp_mass_produced_1_j2_L_3_mAb_S1_.l ' ' usp_mass_produced_1_j2_L_3_mAb_S1_.m /;
+put usp_mass_produced_1_j2_L_4_mAb_S1_ ' ' usp_mass_produced_1_j2_L_4_mAb_S1_.l ' ' usp_mass_produced_1_j2_L_4_mAb_S1_.m /;
+put usp_mass_produced_1_j3_L_1_mAb_S1_ ' ' usp_mass_produced_1_j3_L_1_mAb_S1_.l ' ' usp_mass_produced_1_j3_L_1_mAb_S1_.m /;
+put usp_mass_produced_1_j3_L_2_mAb_S1_ ' ' usp_mass_produced_1_j3_L_2_mAb_S1_.l ' ' usp_mass_produced_1_j3_L_2_mAb_S1_.m /;
+put usp_mass_produced_1_j3_L_3_mAb_S1_ ' ' usp_mass_produced_1_j3_L_3_mAb_S1_.l ' ' usp_mass_produced_1_j3_L_3_mAb_S1_.m /;
+put usp_mass_produced_1_j3_L_4_mAb_S1_ ' ' usp_mass_produced_1_j3_L_4_mAb_S1_.l ' ' usp_mass_produced_1_j3_L_4_mAb_S1_.m /;
+put dsp_mass_produced_1_j1_L_1_mAb_S1_ ' ' dsp_mass_produced_1_j1_L_1_mAb_S1_.l ' ' dsp_mass_produced_1_j1_L_1_mAb_S1_.m /;
+put dsp_mass_produced_1_j1_L_2_mAb_S1_ ' ' dsp_mass_produced_1_j1_L_2_mAb_S1_.l ' ' dsp_mass_produced_1_j1_L_2_mAb_S1_.m /;
+put dsp_mass_produced_1_j1_L_3_mAb_S1_ ' ' dsp_mass_produced_1_j1_L_3_mAb_S1_.l ' ' dsp_mass_produced_1_j1_L_3_mAb_S1_.m /;
+put dsp_mass_produced_1_j1_L_4_mAb_S1_ ' ' dsp_mass_produced_1_j1_L_4_mAb_S1_.l ' ' dsp_mass_produced_1_j1_L_4_mAb_S1_.m /;
+put dsp_mass_produced_1_j2_L_1_mAb_S1_ ' ' dsp_mass_produced_1_j2_L_1_mAb_S1_.l ' ' dsp_mass_produced_1_j2_L_1_mAb_S1_.m /;
+put dsp_mass_produced_1_j2_L_2_mAb_S1_ ' ' dsp_mass_produced_1_j2_L_2_mAb_S1_.l ' ' dsp_mass_produced_1_j2_L_2_mAb_S1_.m /;
+put dsp_mass_produced_1_j2_L_3_mAb_S1_ ' ' dsp_mass_produced_1_j2_L_3_mAb_S1_.l ' ' dsp_mass_produced_1_j2_L_3_mAb_S1_.m /;
+put dsp_mass_produced_1_j2_L_4_mAb_S1_ ' ' dsp_mass_produced_1_j2_L_4_mAb_S1_.l ' ' dsp_mass_produced_1_j2_L_4_mAb_S1_.m /;
+put dsp_mass_produced_1_j3_L_1_mAb_S1_ ' ' dsp_mass_produced_1_j3_L_1_mAb_S1_.l ' ' dsp_mass_produced_1_j3_L_1_mAb_S1_.m /;
+put dsp_mass_produced_1_j3_L_2_mAb_S1_ ' ' dsp_mass_produced_1_j3_L_2_mAb_S1_.l ' ' dsp_mass_produced_1_j3_L_2_mAb_S1_.m /;
+put dsp_mass_produced_1_j3_L_3_mAb_S1_ ' ' dsp_mass_produced_1_j3_L_3_mAb_S1_.l ' ' dsp_mass_produced_1_j3_L_3_mAb_S1_.m /;
+put dsp_mass_produced_1_j3_L_4_mAb_S1_ ' ' dsp_mass_produced_1_j3_L_4_mAb_S1_.l ' ' dsp_mass_produced_1_j3_L_4_mAb_S1_.m /;
+put ff_mass_produced_1_j1_L_1_mAb_S1_ ' ' ff_mass_produced_1_j1_L_1_mAb_S1_.l ' ' ff_mass_produced_1_j1_L_1_mAb_S1_.m /;
+put ff_mass_produced_1_j1_L_2_mAb_S1_ ' ' ff_mass_produced_1_j1_L_2_mAb_S1_.l ' ' ff_mass_produced_1_j1_L_2_mAb_S1_.m /;
+put ff_mass_produced_1_j1_L_3_mAb_S1_ ' ' ff_mass_produced_1_j1_L_3_mAb_S1_.l ' ' ff_mass_produced_1_j1_L_3_mAb_S1_.m /;
+put ff_mass_produced_1_j1_L_4_mAb_S1_ ' ' ff_mass_produced_1_j1_L_4_mAb_S1_.l ' ' ff_mass_produced_1_j1_L_4_mAb_S1_.m /;
+put ff_mass_produced_1_j2_L_1_mAb_S1_ ' ' ff_mass_produced_1_j2_L_1_mAb_S1_.l ' ' ff_mass_produced_1_j2_L_1_mAb_S1_.m /;
+put ff_mass_produced_1_j2_L_2_mAb_S1_ ' ' ff_mass_produced_1_j2_L_2_mAb_S1_.l ' ' ff_mass_produced_1_j2_L_2_mAb_S1_.m /;
+put ff_mass_produced_1_j2_L_3_mAb_S1_ ' ' ff_mass_produced_1_j2_L_3_mAb_S1_.l ' ' ff_mass_produced_1_j2_L_3_mAb_S1_.m /;
+put ff_mass_produced_1_j2_L_4_mAb_S1_ ' ' ff_mass_produced_1_j2_L_4_mAb_S1_.l ' ' ff_mass_produced_1_j2_L_4_mAb_S1_.m /;
+put ff_mass_produced_1_j3_L_1_mAb_S1_ ' ' ff_mass_produced_1_j3_L_1_mAb_S1_.l ' ' ff_mass_produced_1_j3_L_1_mAb_S1_.m /;
+put ff_mass_produced_1_j3_L_2_mAb_S1_ ' ' ff_mass_produced_1_j3_L_2_mAb_S1_.l ' ' ff_mass_produced_1_j3_L_2_mAb_S1_.m /;
+put ff_mass_produced_1_j3_L_3_mAb_S1_ ' ' ff_mass_produced_1_j3_L_3_mAb_S1_.l ' ' ff_mass_produced_1_j3_L_3_mAb_S1_.m /;
+put ff_mass_produced_1_j3_L_4_mAb_S1_ ' ' ff_mass_produced_1_j3_L_4_mAb_S1_.l ' ' ff_mass_produced_1_j3_L_4_mAb_S1_.m /;
+put min_transport_jk_1_j1_k1_S1__hi ' ' min_transport_jk_1_j1_k1_S1__hi.l ' ' min_transport_jk_1_j1_k1_S1__hi.m /;
+put min_transport_jk_1_j2_k1_S1__hi ' ' min_transport_jk_1_j2_k1_S1__hi.l ' ' min_transport_jk_1_j2_k1_S1__hi.m /;
+put min_transport_jk_1_j3_k1_S1__hi ' ' min_transport_jk_1_j3_k1_S1__hi.l ' ' min_transport_jk_1_j3_k1_S1__hi.m /;
+put max_transport_jk_1_j1_k1_S1__hi ' ' max_transport_jk_1_j1_k1_S1__hi.l ' ' max_transport_jk_1_j1_k1_S1__hi.m /;
+put max_transport_jk_1_j2_k1_S1__hi ' ' max_transport_jk_1_j2_k1_S1__hi.l ' ' max_transport_jk_1_j2_k1_S1__hi.m /;
+put max_transport_jk_1_j3_k1_S1__hi ' ' max_transport_jk_1_j3_k1_S1__hi.l ' ' max_transport_jk_1_j3_k1_S1__hi.m /;
+put min_transport_kl_1_k1_l1_S1__hi ' ' min_transport_kl_1_k1_l1_S1__hi.l ' ' min_transport_kl_1_k1_l1_S1__hi.m /;
+put min_transport_kl_1_k1_l2_S1__hi ' ' min_transport_kl_1_k1_l2_S1__hi.l ' ' min_transport_kl_1_k1_l2_S1__hi.m /;
+put min_transport_kl_1_k1_l3_S1__hi ' ' min_transport_kl_1_k1_l3_S1__hi.l ' ' min_transport_kl_1_k1_l3_S1__hi.m /;
+put min_transport_kl_1_k1_l4_S1__hi ' ' min_transport_kl_1_k1_l4_S1__hi.l ' ' min_transport_kl_1_k1_l4_S1__hi.m /;
+put min_transport_kl_1_k1_l5_S1__hi ' ' min_transport_kl_1_k1_l5_S1__hi.l ' ' min_transport_kl_1_k1_l5_S1__hi.m /;
+put max_transport_kl_1_k1_l1_S1__hi ' ' max_transport_kl_1_k1_l1_S1__hi.l ' ' max_transport_kl_1_k1_l1_S1__hi.m /;
+put max_transport_kl_1_k1_l2_S1__hi ' ' max_transport_kl_1_k1_l2_S1__hi.l ' ' max_transport_kl_1_k1_l2_S1__hi.m /;
+put max_transport_kl_1_k1_l3_S1__hi ' ' max_transport_kl_1_k1_l3_S1__hi.l ' ' max_transport_kl_1_k1_l3_S1__hi.m /;
+put max_transport_kl_1_k1_l4_S1__hi ' ' max_transport_kl_1_k1_l4_S1__hi.l ' ' max_transport_kl_1_k1_l4_S1__hi.m /;
+put max_transport_kl_1_k1_l5_S1__hi ' ' max_transport_kl_1_k1_l5_S1__hi.l ' ' max_transport_kl_1_k1_l5_S1__hi.m /;
+put inventory_max_usp_1_j1_L_mAb_S1__hi ' ' inventory_max_usp_1_j1_L_mAb_S1__hi.l ' ' inventory_max_usp_1_j1_L_mAb_S1__hi.m /;
+put inventory_max_usp_1_j2_L_mAb_S1__hi ' ' inventory_max_usp_1_j2_L_mAb_S1__hi.l ' ' inventory_max_usp_1_j2_L_mAb_S1__hi.m /;
+put inventory_max_usp_1_j3_L_mAb_S1__hi ' ' inventory_max_usp_1_j3_L_mAb_S1__hi.l ' ' inventory_max_usp_1_j3_L_mAb_S1__hi.m /;
+put inventory_max_dsp_1_j1_L_mAb_S1__hi ' ' inventory_max_dsp_1_j1_L_mAb_S1__hi.l ' ' inventory_max_dsp_1_j1_L_mAb_S1__hi.m /;
+put inventory_max_dsp_1_j2_L_mAb_S1__hi ' ' inventory_max_dsp_1_j2_L_mAb_S1__hi.l ' ' inventory_max_dsp_1_j2_L_mAb_S1__hi.m /;
+put inventory_max_dsp_1_j3_L_mAb_S1__hi ' ' inventory_max_dsp_1_j3_L_mAb_S1__hi.l ' ' inventory_max_dsp_1_j3_L_mAb_S1__hi.m /;
+put inventory_max_ff_1_j1_L_mAb_S1__hi ' ' inventory_max_ff_1_j1_L_mAb_S1__hi.l ' ' inventory_max_ff_1_j1_L_mAb_S1__hi.m /;
+put inventory_max_ff_1_j2_L_mAb_S1__hi ' ' inventory_max_ff_1_j2_L_mAb_S1__hi.l ' ' inventory_max_ff_1_j2_L_mAb_S1__hi.m /;
+put inventory_max_ff_1_j3_L_mAb_S1__hi ' ' inventory_max_ff_1_j3_L_mAb_S1__hi.l ' ' inventory_max_ff_1_j3_L_mAb_S1__hi.m /;
+put inventory_max_stor_1_k1_L_mAb_S1__hi ' ' inventory_max_stor_1_k1_L_mAb_S1__hi.l ' ' inventory_max_stor_1_k1_L_mAb_S1__hi.m /;
+put inventory_max_demand_1_l1_L_mAb_S1__hi ' ' inventory_max_demand_1_l1_L_mAb_S1__hi.l ' ' inventory_max_demand_1_l1_L_mAb_S1__hi.m /;
+put inventory_max_demand_1_l2_L_mAb_S1__hi ' ' inventory_max_demand_1_l2_L_mAb_S1__hi.l ' ' inventory_max_demand_1_l2_L_mAb_S1__hi.m /;
+put inventory_max_demand_1_l3_L_mAb_S1__hi ' ' inventory_max_demand_1_l3_L_mAb_S1__hi.l ' ' inventory_max_demand_1_l3_L_mAb_S1__hi.m /;
+put inventory_max_demand_1_l4_L_mAb_S1__hi ' ' inventory_max_demand_1_l4_L_mAb_S1__hi.l ' ' inventory_max_demand_1_l4_L_mAb_S1__hi.m /;
+put inventory_max_demand_1_l5_L_mAb_S1__hi ' ' inventory_max_demand_1_l5_L_mAb_S1__hi.l ' ' inventory_max_demand_1_l5_L_mAb_S1__hi.m /;
+put expect_cost ' ' expect_cost.l ' ' expect_cost.m /;
+put missed_deliveries_1_l1_mAb_S1__lo ' ' missed_deliveries_1_l1_mAb_S1__lo.l ' ' missed_deliveries_1_l1_mAb_S1__lo.m /;
+put missed_deliveries_1_l2_mAb_S1__lo ' ' missed_deliveries_1_l2_mAb_S1__lo.l ' ' missed_deliveries_1_l2_mAb_S1__lo.m /;
+put missed_deliveries_1_l3_mAb_S1__lo ' ' missed_deliveries_1_l3_mAb_S1__lo.l ' ' missed_deliveries_1_l3_mAb_S1__lo.m /;
+put missed_deliveries_1_l4_mAb_S1__lo ' ' missed_deliveries_1_l4_mAb_S1__lo.l ' ' missed_deliveries_1_l4_mAb_S1__lo.m /;
+put missed_deliveries_1_l5_mAb_S1__lo ' ' missed_deliveries_1_l5_mAb_S1__lo.l ' ' missed_deliveries_1_l5_mAb_S1__lo.m /;
+put actual_1_l1_mAb_ ' ' actual_1_l1_mAb_.l ' ' actual_1_l1_mAb_.m /;
+put actual_1_l2_mAb_ ' ' actual_1_l2_mAb_.l ' ' actual_1_l2_mAb_.m /;
+put actual_1_l3_mAb_ ' ' actual_1_l3_mAb_.l ' ' actual_1_l3_mAb_.m /;
+put actual_1_l4_mAb_ ' ' actual_1_l4_mAb_.l ' ' actual_1_l4_mAb_.m /;
+put actual_1_l5_mAb_ ' ' actual_1_l5_mAb_.l ' ' actual_1_l5_mAb_.m /;
+put expected_saleszzz_mAb_ ' ' expected_saleszzz_mAb_.l ' ' expected_saleszzz_mAb_.m /;
+put line_batch_capacity_1__hi ' ' line_batch_capacity_1__hi.l ' ' line_batch_capacity_1__hi.m /;
+put line_batch_capacity_2__hi ' ' line_batch_capacity_2__hi.l ' ' line_batch_capacity_2__hi.m /;
+put line_batch_capacity_3__hi ' ' line_batch_capacity_3__hi.l ' ' line_batch_capacity_3__hi.m /;
+put line_batch_capacity_4__hi ' ' line_batch_capacity_4__hi.l ' ' line_batch_capacity_4__hi.m /;
+put line_batch_capacity_5__hi ' ' line_batch_capacity_5__hi.l ' ' line_batch_capacity_5__hi.m /;
+put line_batch_capacity_6__hi ' ' line_batch_capacity_6__hi.l ' ' line_batch_capacity_6__hi.m /;
+put line_batch_capacity_7__hi ' ' line_batch_capacity_7__hi.l ' ' line_batch_capacity_7__hi.m /;
+put line_batch_capacity_8__hi ' ' line_batch_capacity_8__hi.l ' ' line_batch_capacity_8__hi.m /;
+put line_batch_capacity_9__hi ' ' line_batch_capacity_9__hi.l ' ' line_batch_capacity_9__hi.m /;
+put line_batch_capacity_10__hi ' ' line_batch_capacity_10__hi.l ' ' line_batch_capacity_10__hi.m /;
+put line_batch_capacity_11__hi ' ' line_batch_capacity_11__hi.l ' ' line_batch_capacity_11__hi.m /;
+put line_batch_capacity_12__hi ' ' line_batch_capacity_12__hi.l ' ' line_batch_capacity_12__hi.m /;
+put line_batch_capacity_13__hi ' ' line_batch_capacity_13__hi.l ' ' line_batch_capacity_13__hi.m /;
+put line_batch_capacity_14__hi ' ' line_batch_capacity_14__hi.l ' ' line_batch_capacity_14__hi.m /;
+put line_batch_capacity_15__hi ' ' line_batch_capacity_15__hi.l ' ' line_batch_capacity_15__hi.m /;
+put line_batch_capacity_16__hi ' ' line_batch_capacity_16__hi.l ' ' line_batch_capacity_16__hi.m /;
+put line_batch_capacity_17__hi ' ' line_batch_capacity_17__hi.l ' ' line_batch_capacity_17__hi.m /;
+put line_batch_capacity_18__hi ' ' line_batch_capacity_18__hi.l ' ' line_batch_capacity_18__hi.m /;
+put line_batch_capacity_19__hi ' ' line_batch_capacity_19__hi.l ' ' line_batch_capacity_19__hi.m /;
+put line_batch_capacity_20__hi ' ' line_batch_capacity_20__hi.l ' ' line_batch_capacity_20__hi.m /;
+put line_batch_capacity_21__hi ' ' line_batch_capacity_21__hi.l ' ' line_batch_capacity_21__hi.m /;
+put line_batch_capacity_22__hi ' ' line_batch_capacity_22__hi.l ' ' line_batch_capacity_22__hi.m /;
+put line_batch_capacity_23__hi ' ' line_batch_capacity_23__hi.l ' ' line_batch_capacity_23__hi.m /;
+put line_batch_capacity_24__hi ' ' line_batch_capacity_24__hi.l ' ' line_batch_capacity_24__hi.m /;
+put line_batch_capacity_25__hi ' ' line_batch_capacity_25__hi.l ' ' line_batch_capacity_25__hi.m /;
+put line_batch_capacity_26__hi ' ' line_batch_capacity_26__hi.l ' ' line_batch_capacity_26__hi.m /;
+put line_batch_capacity_27__hi ' ' line_batch_capacity_27__hi.l ' ' line_batch_capacity_27__hi.m /;
+put line_batch_capacity_28__hi ' ' line_batch_capacity_28__hi.l ' ' line_batch_capacity_28__hi.m /;
+put line_batch_capacity_29__hi ' ' line_batch_capacity_29__hi.l ' ' line_batch_capacity_29__hi.m /;
+put line_batch_capacity_30__hi ' ' line_batch_capacity_30__hi.l ' ' line_batch_capacity_30__hi.m /;
+put line_batch_capacity_31__hi ' ' line_batch_capacity_31__hi.l ' ' line_batch_capacity_31__hi.m /;
+put line_batch_capacity_32__hi ' ' line_batch_capacity_32__hi.l ' ' line_batch_capacity_32__hi.m /;
+put line_batch_capacity_33__hi ' ' line_batch_capacity_33__hi.l ' ' line_batch_capacity_33__hi.m /;
+put line_batch_capacity_34__hi ' ' line_batch_capacity_34__hi.l ' ' line_batch_capacity_34__hi.m /;
+put line_batch_capacity_35__hi ' ' line_batch_capacity_35__hi.l ' ' line_batch_capacity_35__hi.m /;
+put line_batch_capacity_36__hi ' ' line_batch_capacity_36__hi.l ' ' line_batch_capacity_36__hi.m /;
+put is_block_constraints_1__hi ' ' is_block_constraints_1__hi.l ' ' is_block_constraints_1__hi.m /;
+put is_block_constraints_2_ ' ' is_block_constraints_2_.l ' ' is_block_constraints_2_.m /;
+put is_block_constraints_3_ ' ' is_block_constraints_3_.l ' ' is_block_constraints_3_.m /;
+put is_block_constraints_4__hi ' ' is_block_constraints_4__hi.l ' ' is_block_constraints_4__hi.m /;
+put is_block_constraints_5__hi ' ' is_block_constraints_5__hi.l ' ' is_block_constraints_5__hi.m /;
+put is_block_constraints_6_ ' ' is_block_constraints_6_.l ' ' is_block_constraints_6_.m /;
+put is_block_constraints_7_ ' ' is_block_constraints_7_.l ' ' is_block_constraints_7_.m /;
+put is_block_constraints_8_ ' ' is_block_constraints_8_.l ' ' is_block_constraints_8_.m /;
+put is_block_constraints_9_ ' ' is_block_constraints_9_.l ' ' is_block_constraints_9_.m /;
+put is_block_constraints_10_ ' ' is_block_constraints_10_.l ' ' is_block_constraints_10_.m /;
+put is_block_constraints_11_ ' ' is_block_constraints_11_.l ' ' is_block_constraints_11_.m /;
+put is_block_constraints_12__hi ' ' is_block_constraints_12__hi.l ' ' is_block_constraints_12__hi.m /;
+put is_block_constraints_13__hi ' ' is_block_constraints_13__hi.l ' ' is_block_constraints_13__hi.m /;
+put is_block_constraints_14__hi ' ' is_block_constraints_14__hi.l ' ' is_block_constraints_14__hi.m /;
+put is_block_constraints_15__hi ' ' is_block_constraints_15__hi.l ' ' is_block_constraints_15__hi.m /;
+put is_block_constraints_16__hi ' ' is_block_constraints_16__hi.l ' ' is_block_constraints_16__hi.m /;
+put is_block_constraints_17__hi ' ' is_block_constraints_17__hi.l ' ' is_block_constraints_17__hi.m /;
+put is_block_constraints_18__hi ' ' is_block_constraints_18__hi.l ' ' is_block_constraints_18__hi.m /;
+put is_block_constraints_19__hi ' ' is_block_constraints_19__hi.l ' ' is_block_constraints_19__hi.m /;
+put is_block_constraints_20__hi ' ' is_block_constraints_20__hi.l ' ' is_block_constraints_20__hi.m /;
+put is_block_constraints_21__hi ' ' is_block_constraints_21__hi.l ' ' is_block_constraints_21__hi.m /;
+put is_block_constraints_22__hi ' ' is_block_constraints_22__hi.l ' ' is_block_constraints_22__hi.m /;
+put is_block_constraints_23__hi ' ' is_block_constraints_23__hi.l ' ' is_block_constraints_23__hi.m /;
+put is_block_constraints_24__hi ' ' is_block_constraints_24__hi.l ' ' is_block_constraints_24__hi.m /;
+put is_block_constraints_25__hi ' ' is_block_constraints_25__hi.l ' ' is_block_constraints_25__hi.m /;
+put is_block_constraints_26__hi ' ' is_block_constraints_26__hi.l ' ' is_block_constraints_26__hi.m /;
+put is_block_constraints_27__hi ' ' is_block_constraints_27__hi.l ' ' is_block_constraints_27__hi.m /;
+put is_block_constraints_28_ ' ' is_block_constraints_28_.l ' ' is_block_constraints_28_.m /;
+put is_block_constraints_29_ ' ' is_block_constraints_29_.l ' ' is_block_constraints_29_.m /;
+put is_block_constraints_30_ ' ' is_block_constraints_30_.l ' ' is_block_constraints_30_.m /;
+put is_block_constraints_31_ ' ' is_block_constraints_31_.l ' ' is_block_constraints_31_.m /;
+put is_block_constraints_32_ ' ' is_block_constraints_32_.l ' ' is_block_constraints_32_.m /;
+put is_block_constraints_33__hi ' ' is_block_constraints_33__hi.l ' ' is_block_constraints_33__hi.m /;
+put is_block_constraints_34__hi ' ' is_block_constraints_34__hi.l ' ' is_block_constraints_34__hi.m /;
+put is_block_constraints_35_ ' ' is_block_constraints_35_.l ' ' is_block_constraints_35_.m /;
+put is_block_constraints_36_ ' ' is_block_constraints_36_.l ' ' is_block_constraints_36_.m /;
+put is_block_constraints_37__hi ' ' is_block_constraints_37__hi.l ' ' is_block_constraints_37__hi.m /;
+put is_block_constraints_38__hi ' ' is_block_constraints_38__hi.l ' ' is_block_constraints_38__hi.m /;
+put is_block_constraints_39_ ' ' is_block_constraints_39_.l ' ' is_block_constraints_39_.m /;
+put is_block_constraints_40_ ' ' is_block_constraints_40_.l ' ' is_block_constraints_40_.m /;
+put is_block_constraints_41_ ' ' is_block_constraints_41_.l ' ' is_block_constraints_41_.m /;
+put is_block_constraints_42_ ' ' is_block_constraints_42_.l ' ' is_block_constraints_42_.m /;
+put is_block_constraints_43_ ' ' is_block_constraints_43_.l ' ' is_block_constraints_43_.m /;
+put is_block_constraints_44_ ' ' is_block_constraints_44_.l ' ' is_block_constraints_44_.m /;
+put is_block_constraints_45__hi ' ' is_block_constraints_45__hi.l ' ' is_block_constraints_45__hi.m /;
+put is_block_constraints_46__hi ' ' is_block_constraints_46__hi.l ' ' is_block_constraints_46__hi.m /;
+put is_block_constraints_47__hi ' ' is_block_constraints_47__hi.l ' ' is_block_constraints_47__hi.m /;
+put is_block_constraints_48__hi ' ' is_block_constraints_48__hi.l ' ' is_block_constraints_48__hi.m /;
+put is_block_constraints_49__hi ' ' is_block_constraints_49__hi.l ' ' is_block_constraints_49__hi.m /;
+put is_block_constraints_50__hi ' ' is_block_constraints_50__hi.l ' ' is_block_constraints_50__hi.m /;
+put is_block_constraints_51__hi ' ' is_block_constraints_51__hi.l ' ' is_block_constraints_51__hi.m /;
+put is_block_constraints_52__hi ' ' is_block_constraints_52__hi.l ' ' is_block_constraints_52__hi.m /;
+put is_block_constraints_53__hi ' ' is_block_constraints_53__hi.l ' ' is_block_constraints_53__hi.m /;
+put is_block_constraints_54__hi ' ' is_block_constraints_54__hi.l ' ' is_block_constraints_54__hi.m /;
+put is_block_constraints_55__hi ' ' is_block_constraints_55__hi.l ' ' is_block_constraints_55__hi.m /;
+put is_block_constraints_56__hi ' ' is_block_constraints_56__hi.l ' ' is_block_constraints_56__hi.m /;
+put is_block_constraints_57__hi ' ' is_block_constraints_57__hi.l ' ' is_block_constraints_57__hi.m /;
+put is_block_constraints_58__hi ' ' is_block_constraints_58__hi.l ' ' is_block_constraints_58__hi.m /;
+put is_block_constraints_59__hi ' ' is_block_constraints_59__hi.l ' ' is_block_constraints_59__hi.m /;
+put is_block_constraints_60__hi ' ' is_block_constraints_60__hi.l ' ' is_block_constraints_60__hi.m /;
+put is_block_constraints_61_ ' ' is_block_constraints_61_.l ' ' is_block_constraints_61_.m /;
+put is_block_constraints_62_ ' ' is_block_constraints_62_.l ' ' is_block_constraints_62_.m /;
+put is_block_constraints_63_ ' ' is_block_constraints_63_.l ' ' is_block_constraints_63_.m /;
+put is_block_constraints_64_ ' ' is_block_constraints_64_.l ' ' is_block_constraints_64_.m /;
+put is_block_constraints_65_ ' ' is_block_constraints_65_.l ' ' is_block_constraints_65_.m /;
+put is_block_constraints_66__hi ' ' is_block_constraints_66__hi.l ' ' is_block_constraints_66__hi.m /;
+put is_block_constraints_67__hi ' ' is_block_constraints_67__hi.l ' ' is_block_constraints_67__hi.m /;
+put is_block_constraints_68_ ' ' is_block_constraints_68_.l ' ' is_block_constraints_68_.m /;
+put is_block_constraints_69_ ' ' is_block_constraints_69_.l ' ' is_block_constraints_69_.m /;
+put is_block_constraints_70__hi ' ' is_block_constraints_70__hi.l ' ' is_block_constraints_70__hi.m /;
+put is_block_constraints_71__hi ' ' is_block_constraints_71__hi.l ' ' is_block_constraints_71__hi.m /;
+put is_block_constraints_72_ ' ' is_block_constraints_72_.l ' ' is_block_constraints_72_.m /;
+put is_block_constraints_73_ ' ' is_block_constraints_73_.l ' ' is_block_constraints_73_.m /;
+put is_block_constraints_74_ ' ' is_block_constraints_74_.l ' ' is_block_constraints_74_.m /;
+put is_block_constraints_75_ ' ' is_block_constraints_75_.l ' ' is_block_constraints_75_.m /;
+put is_block_constraints_76_ ' ' is_block_constraints_76_.l ' ' is_block_constraints_76_.m /;
+put is_block_constraints_77_ ' ' is_block_constraints_77_.l ' ' is_block_constraints_77_.m /;
+put is_block_constraints_78__hi ' ' is_block_constraints_78__hi.l ' ' is_block_constraints_78__hi.m /;
+put is_block_constraints_79__hi ' ' is_block_constraints_79__hi.l ' ' is_block_constraints_79__hi.m /;
+put is_block_constraints_80__hi ' ' is_block_constraints_80__hi.l ' ' is_block_constraints_80__hi.m /;
+put is_block_constraints_81__hi ' ' is_block_constraints_81__hi.l ' ' is_block_constraints_81__hi.m /;
+put is_block_constraints_82__hi ' ' is_block_constraints_82__hi.l ' ' is_block_constraints_82__hi.m /;
+put is_block_constraints_83__hi ' ' is_block_constraints_83__hi.l ' ' is_block_constraints_83__hi.m /;
+put is_block_constraints_84__hi ' ' is_block_constraints_84__hi.l ' ' is_block_constraints_84__hi.m /;
+put is_block_constraints_85__hi ' ' is_block_constraints_85__hi.l ' ' is_block_constraints_85__hi.m /;
+put is_block_constraints_86__hi ' ' is_block_constraints_86__hi.l ' ' is_block_constraints_86__hi.m /;
+put is_block_constraints_87__hi ' ' is_block_constraints_87__hi.l ' ' is_block_constraints_87__hi.m /;
+put is_block_constraints_88__hi ' ' is_block_constraints_88__hi.l ' ' is_block_constraints_88__hi.m /;
+put is_block_constraints_89__hi ' ' is_block_constraints_89__hi.l ' ' is_block_constraints_89__hi.m /;
+put is_block_constraints_90__hi ' ' is_block_constraints_90__hi.l ' ' is_block_constraints_90__hi.m /;
+put is_block_constraints_91__hi ' ' is_block_constraints_91__hi.l ' ' is_block_constraints_91__hi.m /;
+put is_block_constraints_92__hi ' ' is_block_constraints_92__hi.l ' ' is_block_constraints_92__hi.m /;
+put is_block_constraints_93__hi ' ' is_block_constraints_93__hi.l ' ' is_block_constraints_93__hi.m /;
+put is_block_constraints_94_ ' ' is_block_constraints_94_.l ' ' is_block_constraints_94_.m /;
+put is_block_constraints_95_ ' ' is_block_constraints_95_.l ' ' is_block_constraints_95_.m /;
+put is_block_constraints_96_ ' ' is_block_constraints_96_.l ' ' is_block_constraints_96_.m /;
+put is_block_constraints_97_ ' ' is_block_constraints_97_.l ' ' is_block_constraints_97_.m /;
+put is_block_constraints_98_ ' ' is_block_constraints_98_.l ' ' is_block_constraints_98_.m /;
+put is_block_constraints_99__hi ' ' is_block_constraints_99__hi.l ' ' is_block_constraints_99__hi.m /;
+put joint_objective ' ' joint_objective.l ' ' joint_objective.m /;
+put GAMS_OBJECTIVE ' ' GAMS_OBJECTIVE.l ' ' GAMS_OBJECTIVE.m;
+
+file statresults /'joint_solutionstat.dat'/;
+statresults.nd=15;
+statresults.nw=21;
+put statresults;
+put 'SYMBOL   :   VALUE' /;
+put 'MODELSTAT' ' ' MODELSTAT /;
+
+put 'SOLVESTAT' ' ' SOLVESTAT /;
+
+put 'OBJEST' ' ' OBJEST /;
+
+put 'OBJVAL' ' ' OBJVAL /;
+
+put 'NUMVAR' ' ' NUMVAR /;
+
+put 'NUMEQU' ' ' NUMEQU /;
+
+put 'NUMDVAR' ' ' NUMDVAR /;
+
+put 'NUMNZ' ' ' NUMNZ /;
+
+put 'ETSOLVE' ' ' ETSOLVE /;

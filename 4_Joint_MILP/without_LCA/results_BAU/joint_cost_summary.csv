@@ -1,0 +1,12 @@
+metric,GBP_per_year
+supply_original_cost_gbp,474709448.77955145
+embedded_electricity_deduction_gbp,6453688.590285552
+supply_cost_gbp,468255760.1892659
+is_plastics_cost,228163.12829164465
+is_transport_cost,7412.58
+is_electricity_cost,11528848.935449997
+is_water_cost,46512.460150807994
+is_biomass_cost,138.0
+is_cost_gbp,11811075.10389245
+total_cost_gbp,480066835.29315835
+shortage_penalty_gbp,0.0

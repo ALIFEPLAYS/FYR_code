@@ -1,0 +1,9 @@
+Reporting only: no PB objective terms, constraints or changes to the solved decisions.
+Raw impacts cover annual activity in the displayed method units; fractions are ratios (1 = 100%).
+Network budgets are the four fixed alternative allocation scenarios saved in the workbook.
+Scope: supplied PB route inventories; excludes transport and the SUT fabrication proxy (no PB coefficients).
+Embedded plastic/biomass credits are retained; avoided utility-water supply is counted once.
+Nine workbook indicators are reported; novel entities are not covered by the supplied method.
+Supplemental site quantities equal solved site batches times joint_planetary_boundary_batch_inventory.csv quantities. That file records source cells, proxies, vent carbon split and unresolved inputs.
+Additional CIP wastewater receives average treatment without a water reuse credit. Gross effluent loads are not added as direct environmental releases.
+Awaiting compatible per-batch quantities: brine_makeup, compressed_air, labware_pp, labware_ps, effluent_p, effluent_phosphate, effluent_ammonium, effluent_nitrate, effluent_cod, effluent_bod5.
