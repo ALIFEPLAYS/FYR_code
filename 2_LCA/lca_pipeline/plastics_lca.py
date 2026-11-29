@@ -1692,6 +1692,80 @@ def run_plastics_lca(sut_inventory, settings, project_root):
 
 
     # ---------------------------------------------------------------------
+    # Mechanical-recycling residue not covered by the background recycling activity
+    # ---------------------------------------------------------------------
+    # The ecoinvent 3.12 recycling activities are defined per kg of recycled OUTPUT.
+    # Each consumes r_in kg of waste for recycling and already treats its own process
+    # losses (e.g. 'market group for waste plastic, mixture'). The route demands R kg
+    # of output per kg incoming SUT waste (R = recovery fraction), so it covers only
+    # R * r_in kg of the incoming kg. The remainder, 1 - R * r_in, is otherwise
+    # untreated and is sent here to the same residue pathway used inside the
+    # recycling activities. Credits and the processing burden remain scaled by R.
+    recycling_residue_detailed = pd.DataFrame()
+    recycling_residue_fractions = {}
+    residue_settings = settings["plastics"].get("recycling_residue_treatment", {})
+    if residue_settings.get("enabled", False):
+        residue_activity, _ = find_exact_activity(
+            name=residue_settings.get("activity_name", "market group for waste plastic, mixture"),
+            reference_product=residue_settings.get("reference_product", "waste plastic, mixture"),
+            preferred_locations=residue_settings.get("preferred_locations", ["RER"]),
+        )
+        residue_sign = float(np.sign(residue_activity.rp_exchange()["amount"]))
+        if residue_sign == 0:
+            raise ValueError("Residue treatment activity has zero reference production.")
+        recycled_rows = eol_pathway_assignments[eol_pathway_assignments["mechanically_recycled"].astype(bool)].copy()
+        for activity_key in recycled_rows["activity_key"].unique():
+            recycling_activity = get_explicit_eol_activity(activity_key)
+            waste_in = sum(
+                float(exchange["amount"])
+                for exchange in recycling_activity.technosphere()
+                if str(exchange.input.get("reference product", "")).startswith("waste")
+                and "for recycling" in str(exchange.input.get("reference product", ""))
+            )
+            if waste_in <= 0:
+                raise ValueError(f"No waste-for-recycling input found in {recycling_activity['name']}.")
+            for polymer in recycled_rows.loc[recycled_rows["activity_key"].eq(activity_key), POLYMER_COL].unique():
+                recovery = float(RECYCLING_RECOVERY_FRACTIONS_BY_POLYMER[polymer])
+                covered = recovery * waste_in
+                if covered > 1.0 + 1e-9:
+                    raise ValueError(
+                        f"{polymer}: recovery {recovery} implies {covered:.4f} kg waste input per kg routed, "
+                        "more than the incoming kg; reduce the recovery fraction or revise the dataset."
+                    )
+                recycling_residue_fractions[polymer] = {
+                    "recycling_activity": recycling_activity["name"],
+                    "waste_input_kg_per_kg_output": waste_in,
+                    "recovery_fraction": recovery,
+                    "covered_waste_kg_per_kg_input": covered,
+                    "untreated_residue_kg_per_kg_input": max(0.0, 1.0 - covered),
+                }
+        metadata = activity_metadata(residue_activity, "recycling_residue_exact_metadata", residue_activity["name"])
+        pieces = []
+        for impact_category, method in LCIA_METHODS.items():
+            lca = bc.LCA({residue_activity: residue_sign}, method)
+            lca.lci(); lca.lcia()
+            impact_per_kg_residue = float(lca.score)
+            detail = recycled_rows.copy()
+            gap = detail[POLYMER_COL].map(lambda p: recycling_residue_fractions[p]["untreated_residue_kg_per_kg_input"])
+            detail["life_cycle_stage"] = "recycling_residue_treatment"
+            detail["impact_category"] = impact_category
+            detail["impact_per_kg"] = gap * impact_per_kg_residue
+            detail["impact_per_batch"] = detail[MASS_COL] * detail["impact_per_kg"]
+            detail["activity_demand_amount"] = residue_sign * gap
+            detail["activity_demand_basis"] = "kg_untreated_recycling_residue_per_kg_input_SUT_waste"
+            detail["demand_orientation_note"] = (
+                "Residue 1 - R x r_in kg per kg incoming waste, where r_in is the waste input per kg output of the "
+                "ecoinvent recycling activity; treated by the same residue pathway the recycling activity uses."
+            )
+            detail["eol_sink"] = "recycling_residue_treatment"
+            for key, value in metadata.items(): detail[key] = value
+            pieces.append(detail)
+        recycling_residue_detailed = pd.concat(pieces, ignore_index=True, sort=False)
+        print("Recycling residue fractions:")
+        display(pd.DataFrame(recycling_residue_fractions).T)
+
+
+    # ---------------------------------------------------------------------
     # Full detailed SUT plastics LCA table by EOL pathway
     # ---------------------------------------------------------------------
 
@@ -1716,6 +1790,8 @@ def run_plastics_lca(sut_inventory, settings, project_root):
     lca_parts = [production_expanded, manufacturing_expanded, eol_impacts_detailed]
     if len(autoclave_cleaning_detailed) > 0:
         lca_parts.append(autoclave_cleaning_detailed)
+    if len(recycling_residue_detailed) > 0:
+        lca_parts.append(recycling_residue_detailed)
     if len(recycling_credits_detailed) > 0:
         lca_parts.append(recycling_credits_detailed)
     if "efw_energy_credits_detailed" in locals() and len(efw_energy_credits_detailed) > 0:
@@ -2291,7 +2367,7 @@ def run_plastics_lca(sut_inventory, settings, project_root):
         "efw_heat_credit",
         "efw_electricity_credit",
     ])
-    optimisation_lca_database["is_eol_treatment"] = optimisation_lca_database["life_cycle_stage"].isin(["plastic_end_of_life", "autoclave_cleaning"])
+    optimisation_lca_database["is_eol_treatment"] = optimisation_lca_database["life_cycle_stage"].isin(["plastic_end_of_life", "autoclave_cleaning", "recycling_residue_treatment"])
     optimisation_lca_database["is_production"] = optimisation_lca_database[
         "life_cycle_stage"
     ].isin(["virgin_polymer_production", "sut_component_manufacturing"])

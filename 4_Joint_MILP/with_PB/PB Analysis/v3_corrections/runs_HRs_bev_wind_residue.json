@@ -1,0 +1,1158 @@
+{
+ "scenario": "HRs_bev_wind_residue",
+ "pb_file": "2a_PB-LCIA/PB_LCIA_perkg.xlsx",
+ "master": "2_LCA/outputs/master_lca_route_factor_database_ecoinvent_3_12.xlsx",
+ "bev_charging": "onshore_wind",
+ "bev_payload_t": null,
+ "budgets": {
+  "GVA": {
+   "Climate Change": 1.6745e-06,
+   "Ocean Acidification": 1.152056e-06,
+   "Change in Biosphere Integrity": 1.6745e-05,
+   "Phosphorus Cycle": 1.6745e-05,
+   "Nitrogen Cycle": 0.000103819,
+   "Atmospheric Aerosol Loading": 1.84195e-07,
+   "Freshwater Use": 0.006698,
+   "Stratospheric Ozone Depletion": 2.428025e-05,
+   "Land-system Change": 0.00014249994999999998
+  },
+  "SQ": {
+   "Climate Change": 1.5603924179723e-06,
+   "Ocean Acidification": 1.0293386041815781e-06,
+   "Change in Biosphere Integrity": 2.604856149319773e-06,
+   "Phosphorus Cycle": 6.979526749495476e-06,
+   "Nitrogen Cycle": 7.917920052642132e-08,
+   "Atmospheric Aerosol Loading": 2.22950756741687e-07,
+   "Freshwater Use": 0.0003439322340739872,
+   "Stratospheric Ozone Depletion": 3.69693081969168e-07,
+   "Land-system Change": 1.1518866699718471e-07
+  }
+ },
+ "runs": [
+  {
+   "label": "BAU p=0.0",
+   "p": 0.0,
+   "kind": "BAU",
+   "status": "ok",
+   "modelstat": 1.0,
+   "gap": 3.7247227034117544e-16,
+   "total_cost": 480066835.2931585,
+   "objective": 480073145.2099312,
+   "tiebreak": 6309.9167727272725,
+   "slack_total": 0.0,
+   "unmet_demand_kg": 4.274625098332763e-11,
+   "impact": {
+    "Climate Change": 4.83721649571413e-06,
+    "Ocean Acidification": 1.0438522785005384e-06,
+    "Change in Biosphere Integrity": 5.991169143435477e-06,
+    "Phosphorus Cycle": 2.7918106997981905e-06,
+    "Nitrogen Cycle": 2.1071960636096507e-07,
+    "Atmospheric Aerosol Loading": 1.114753783708435e-07,
+    "Freshwater Use": 0.0002235559521480917,
+    "Stratospheric Ozone Depletion": 1.5527109442705054e-07,
+    "Land-system Change": 1.8849473467419308e-07
+   },
+   "batches": {
+    "j1": 328,
+    "j2": 328,
+    "j3": 205
+   },
+   "open": {
+    "j1": 1,
+    "j2": 1,
+    "j3": 1
+   },
+   "lines": {
+    "j1": [
+     3,
+     1,
+     3
+    ],
+    "j2": [
+     3,
+     1,
+     3
+    ],
+    "j3": [
+     2,
+     1,
+     3
+    ]
+   },
+   "grid_kwh": {
+    "j1": 24037778.18181818,
+    "j2": 24037778.181818184,
+    "j3": 15023611.363636363
+   },
+   "wind_kwh": {
+    "j1": 0.0,
+    "j2": 0.0,
+    "j3": 0.0
+   },
+   "wind_share": {
+    "j1": 0.0,
+    "j2": 0.0,
+    "j3": 0.0
+   },
+   "wind_share_total": 0.0,
+   "plastic_t": {
+    "EVOH|landfill_all": 12.87064989,
+    "EVOH|incineration_efw_heat_electricity": 0.0,
+    "LDPE|landfill_all": 2.96233938,
+    "LDPE|incineration_efw_heat_electricity": 0.0,
+    "LDPE|mechanical_recycling_polyolefins": 0.0,
+    "LLDPE|landfill_all": 159.07709433,
+    "LLDPE|incineration_efw_heat_electricity": 0.0,
+    "LLDPE|mechanical_recycling_polyolefins": 0.0,
+    "Other|landfill_all": 5.31113877,
+    "Other|incineration_efw_heat_electricity": 0.0,
+    "PP|landfill_all": 302.76639666,
+    "PP|incineration_efw_heat_electricity": 0.0,
+    "PP|mechanical_recycling_polyolefins": 0.0,
+    "TPE|landfill_all": 268.81022700000005,
+    "TPE|incineration_efw_heat_electricity": 0.0,
+    "TPE|mechanical_recycling_tpe_tubing": 0.0
+   },
+   "journeys": {
+    "landfill_all|diesel_articulated_hgv": 39,
+    "landfill_all|battery_electric_articulated_hgv": 0,
+    "incineration_efw_heat_electricity|diesel_articulated_hgv": 0,
+    "incineration_efw_heat_electricity|battery_electric_articulated_hgv": 0,
+    "mechanical_recycling_polyolefins|diesel_articulated_hgv": 0,
+    "mechanical_recycling_polyolefins|battery_electric_articulated_hgv": 0,
+    "mechanical_recycling_tpe_tubing|diesel_articulated_hgv": 0,
+    "mechanical_recycling_tpe_tubing|battery_electric_articulated_hgv": 0
+   },
+   "reuse_m3": {
+    "j1": 0.0,
+    "j2": 0.0,
+    "j3": 0.0
+   },
+   "qREU_share": {
+    "j1": 0.0,
+    "j2": 0.0,
+    "j3": 0.0
+   },
+   "biomass_route": {
+    "j1": "ad_gas_supply",
+    "j2": "ad_gas_supply",
+    "j3": "ad_gas_supply"
+   },
+   "costs": {
+    "SC capital (annualised)": 138926331.18067625,
+    "SC manufacturing operating": 335375357.4389241,
+    "SC product freight": 405815.37518509844,
+    "SC storage handling": 1637.9492661000002,
+    "SC site activation": 306.8355,
+    "SC embedded electricity deduction": -6453688.590285552,
+    "IS plastic management": 228163.12829164474,
+    "IS waste transport": 7412.58,
+    "IS electricity": 11528848.93545,
+    "IS water": 46512.460150808,
+    "IS biomass": 138.0,
+    "Tie-break (solver only)": 6309.9167727272725
+   },
+   "row_scale_attempts": "x1: ok",
+   "seconds": 1.4
+  },
+  {
+   "label": "cost-only p=0.0",
+   "role": "cost_only",
+   "p": 0.0,
+   "kind": "joint",
+   "status": "ok",
+   "modelstat": 1.0,
+   "gap": 1.2424045808379512e-16,
+   "total_cost": 479752294.0167342,
+   "objective": 479752294.0167342,
+   "tiebreak": 0.0,
+   "slack_total": 0.0,
+   "unmet_demand_kg": 4.274625098332763e-11,
+   "impact": {
+    "Climate Change": 7.44438791795966e-07,
+    "Ocean Acidification": 1.640903752304916e-07,
+    "Change in Biosphere Integrity": 8.890436927960284e-07,
+    "Phosphorus Cycle": 1.4298735878502096e-06,
+    "Nitrogen Cycle": 8.097801966360734e-08,
+    "Atmospheric Aerosol Loading": 2.2111578619915943e-08,
+    "Freshwater Use": 0.00010400793245094963,
+    "Stratospheric Ozone Depletion": 2.6453897855594287e-08,
+    "Land-system Change": 1.246227620881686e-07
+   },
+   "batches": {
+    "j1": 321,
+    "j2": 320,
+    "j3": 220
+   },
+   "open": {
+    "j1": 1,
+    "j2": 1,
+    "j3": 1
+   },
+   "lines": {
+    "j1": [
+     3,
+     1,
+     3
+    ],
+    "j2": [
+     3,
+     1,
+     4
+    ],
+    "j3": [
+     2,
+     1,
+     3
+    ]
+   },
+   "grid_kwh": {
+    "j1": 0.0,
+    "j2": 0.0,
+    "j3": 0.0
+   },
+   "wind_kwh": {
+    "j1": 23524776.818181816,
+    "j2": 23451490.90909091,
+    "j3": 16122899.999999998
+   },
+   "wind_share": {
+    "j1": 1.0,
+    "j2": 1.0,
+    "j3": 1.0
+   },
+   "wind_share_total": 1.0,
+   "plastic_t": {
+    "EVOH|landfill_all": 0.0,
+    "EVOH|incineration_efw_heat_electricity": 12.87064989,
+    "LDPE|landfill_all": 0.0,
+    "LDPE|incineration_efw_heat_electricity": 0.0,
+    "LDPE|mechanical_recycling_polyolefins": 2.96233938,
+    "LLDPE|landfill_all": 0.0,
+    "LLDPE|incineration_efw_heat_electricity": 0.0,
+    "LLDPE|mechanical_recycling_polyolefins": 159.07709433000002,
+    "Other|landfill_all": 0.0,
+    "Other|incineration_efw_heat_electricity": 5.31113877,
+    "PP|landfill_all": 0.0,
+    "PP|incineration_efw_heat_electricity": 0.0,
+    "PP|mechanical_recycling_polyolefins": 302.76639666,
+    "TPE|landfill_all": 0.0,
+    "TPE|incineration_efw_heat_electricity": 0.21844700000004,
+    "TPE|mechanical_recycling_tpe_tubing": 268.5917800000001
+   },
+   "journeys": {
+    "landfill_all|diesel_articulated_hgv": 0,
+    "landfill_all|battery_electric_articulated_hgv": 0,
+    "incineration_efw_heat_electricity|diesel_articulated_hgv": 3,
+    "incineration_efw_heat_electricity|battery_electric_articulated_hgv": 0,
+    "mechanical_recycling_polyolefins|diesel_articulated_hgv": 24,
+    "mechanical_recycling_polyolefins|battery_electric_articulated_hgv": 0,
+    "mechanical_recycling_tpe_tubing|diesel_articulated_hgv": 14,
+    "mechanical_recycling_tpe_tubing|battery_electric_articulated_hgv": 0
+   },
+   "reuse_m3": {
+    "j1": 2167.03569,
+    "j2": 2160.2847999999994,
+    "j3": 1485.1958
+   },
+   "qREU_share": {
+    "j1": 1.0,
+    "j2": 0.9999999999999998,
+    "j3": 1.0
+   },
+   "biomass_route": {
+    "j1": "ad_gas_supply",
+    "j2": "ad_gas_supply",
+    "j3": "ad_gas_supply"
+   },
+   "costs": {
+    "SC capital (annualised)": 138926331.18067625,
+    "SC manufacturing operating": 335375357.438924,
+    "SC product freight": 406909.71933762345,
+    "SC storage handling": 1637.9492661000002,
+    "SC site activation": 306.8355,
+    "SC embedded electricity deduction": -6453688.590285552,
+    "IS plastic management": -93925.6410042127,
+    "IS waste transport": 35731.64,
+    "IS electricity": 11528848.93545,
+    "IS water": 24646.548870000002,
+    "IS biomass": 138.0,
+    "Tie-break (solver only)": 0.0
+   },
+   "row_scale_attempts": "x1: ok",
+   "seconds": 1.6,
+   "T_by_method": {
+    "GVA": {
+     "Climate Change": 0.44457377831947803,
+     "Ocean Acidification": 0.14243263802323117,
+     "Change in Biosphere Integrity": 0.05309308407262039,
+     "Phosphorus Cycle": 0.08539107720813435,
+     "Nitrogen Cycle": 0.0007799922910412095,
+     "Atmospheric Aerosol Loading": 0.12004440196485217,
+     "Freshwater Use": 0.015528207293363636,
+     "Stratospheric Ozone Depletion": 0.0010895232897352493,
+     "Land-system Change": 0.0008745460057225889
+    },
+    "SQ": {
+     "Climate Change": 0.47708434315731285,
+     "Ocean Acidification": 0.15941340834191198,
+     "Change in Biosphere Integrity": 0.3413024143495185,
+     "Phosphorus Cycle": 0.20486683971138442,
+     "Nitrogen Cycle": 1.0227183291221256,
+     "Atmospheric Aerosol Loading": 0.09917696150964242,
+     "Freshwater Use": 0.30240821344060265,
+     "Stratospheric Ozone Depletion": 0.07155637783289792,
+     "Land-system Change": 1.0819012437327231
+    }
+   }
+  },
+  {
+   "label": "B1 SQ p=0.0",
+   "role": "B_stage1",
+   "method": "SQ",
+   "p": 0.0,
+   "kind": "joint",
+   "status": "ok",
+   "modelstat": 1.0,
+   "gap": 0.0,
+   "total_cost": 742310908.9105064,
+   "objective": 1.079237553977585,
+   "tiebreak": 0.0,
+   "slack_total": 0.0,
+   "unmet_demand_kg": 4.274625098332763e-11,
+   "impact": {
+    "Climate Change": 9.331158391767868e-07,
+    "Ocean Acidification": 2.0784413119124867e-07,
+    "Change in Biosphere Integrity": 1.058122314240152e-06,
+    "Phosphorus Cycle": 1.4342044168005936e-06,
+    "Nitrogen Cycle": 8.149421045028276e-08,
+    "Atmospheric Aerosol Loading": 2.2130381964087996e-08,
+    "Freshwater Use": 0.0001076110530052409,
+    "Stratospheric Ozone Depletion": 2.5458998402738358e-08,
+    "Land-system Change": 1.2431593521598018e-07
+   },
+   "T": {
+    "Climate Change": 0.5980007518809614,
+    "Ocean Acidification": 0.20192007794801836,
+    "Change in Biosphere Integrity": 0.40621141958893503,
+    "Phosphorus Cycle": 0.2054873443825209,
+    "Nitrogen Cycle": 1.0292376016487934,
+    "Atmospheric Aerosol Loading": 0.09926130006245497,
+    "Freshwater Use": 0.3128844648567934,
+    "Stratospheric Ozone Depletion": 0.06886522806196739,
+    "Land-system Change": 1.079237553977585
+   },
+   "binding": "Land-system Change",
+   "batches": {
+    "j1": 378,
+    "j2": 105,
+    "j3": 378
+   },
+   "open": {
+    "j1": 1,
+    "j2": 1,
+    "j3": 1
+   },
+   "lines": {
+    "j1": [
+     4,
+     4,
+     3
+    ],
+    "j2": [
+     4,
+     4,
+     3
+    ],
+    "j3": [
+     4,
+     4,
+     4
+    ]
+   },
+   "grid_kwh": {
+    "j1": 0.0,
+    "j2": 0.0,
+    "j3": 0.0
+   },
+   "wind_kwh": {
+    "j1": 27702073.636363637,
+    "j2": 7695020.454545454,
+    "j3": 27702073.636363633
+   },
+   "wind_share": {
+    "j1": 1.0,
+    "j2": 1.0,
+    "j3": 1.0
+   },
+   "wind_share_total": 1.0,
+   "plastic_t": {
+    "EVOH|landfill_all": 0.0,
+    "EVOH|incineration_efw_heat_electricity": 12.87064989,
+    "LDPE|landfill_all": 0.0,
+    "LDPE|incineration_efw_heat_electricity": 0.0,
+    "LDPE|mechanical_recycling_polyolefins": 2.96233938,
+    "LLDPE|landfill_all": 0.0,
+    "LLDPE|incineration_efw_heat_electricity": 0.0,
+    "LLDPE|mechanical_recycling_polyolefins": 159.07709433,
+    "Other|landfill_all": 0.0,
+    "Other|incineration_efw_heat_electricity": 5.3111387699999995,
+    "PP|landfill_all": 0.0,
+    "PP|incineration_efw_heat_electricity": 284.80583037,
+    "PP|mechanical_recycling_polyolefins": 17.960566289999996,
+    "TPE|landfill_all": 0.0,
+    "TPE|incineration_efw_heat_electricity": 0.0,
+    "TPE|mechanical_recycling_tpe_tubing": 268.81022700000005
+   },
+   "journeys": {
+    "landfill_all|diesel_articulated_hgv": 0,
+    "landfill_all|battery_electric_articulated_hgv": 0,
+    "incineration_efw_heat_electricity|diesel_articulated_hgv": 16,
+    "incineration_efw_heat_electricity|battery_electric_articulated_hgv": 0,
+    "mechanical_recycling_polyolefins|diesel_articulated_hgv": 9,
+    "mechanical_recycling_polyolefins|battery_electric_articulated_hgv": 0,
+    "mechanical_recycling_tpe_tubing|diesel_articulated_hgv": 14,
+    "mechanical_recycling_tpe_tubing|battery_electric_articulated_hgv": 0
+   },
+   "reuse_m3": {
+    "j1": 2551.83642,
+    "j2": 708.84345,
+    "j3": 2551.83642
+   },
+   "qREU_share": {
+    "j1": 1.0,
+    "j2": 1.0,
+    "j3": 1.0
+   },
+   "biomass_route": {
+    "j1": "ad_gas_supply",
+    "j2": "ad_gas_supply",
+    "j3": "ad_gas_supply"
+   },
+   "costs": {
+    "SC capital (annualised)": 259765648.9108049,
+    "SC manufacturing operating": 477039237.67208403,
+    "SC product freight": 410510.97856313863,
+    "SC storage handling": 1637.9492661000002,
+    "SC site activation": 306.8355,
+    "SC embedded electricity deduction": -6453688.590285552,
+    "IS plastic management": -34588.609746196154,
+    "IS waste transport": 28210.279999999995,
+    "IS electricity": 11528848.93545,
+    "IS water": 24646.54887,
+    "IS biomass": 138.0,
+    "Tie-break (solver only)": 0.0
+   },
+   "P_star": 1.079237553977585,
+   "row_scale_attempts": "x1000: ok",
+   "seconds": 103.1
+  },
+  {
+   "label": "B2 SQ p=0.0",
+   "role": "B_stage2",
+   "method": "SQ",
+   "cap": 1.0793454777329827,
+   "P_star": 1.079237553977585,
+   "p": 0.0,
+   "kind": "joint",
+   "status": "ok",
+   "modelstat": 1.0,
+   "gap": 3.61465846795801e-16,
+   "total_cost": 494691091.59623396,
+   "objective": 494691091.59623396,
+   "tiebreak": 0.0,
+   "slack_total": 0.0,
+   "unmet_demand_kg": 4.274625098332763e-11,
+   "impact": {
+    "Climate Change": 9.331810598309902e-07,
+    "Ocean Acidification": 2.0785899747705107e-07,
+    "Change in Biosphere Integrity": 1.0581918221604046e-06,
+    "Phosphorus Cycle": 1.4342231111491498e-06,
+    "Nitrogen Cycle": 8.149674353441848e-08,
+    "Atmospheric Aerosol Loading": 2.2131173043597365e-08,
+    "Freshwater Use": 0.00010761634104503392,
+    "Stratospheric Ozone Depletion": 2.5460451101785358e-08,
+    "Land-system Change": 1.2432836680950185e-07
+   },
+   "T": {
+    "Climate Change": 0.5980425494784453,
+    "Ocean Acidification": 0.20193452050923388,
+    "Change in Biosphere Integrity": 0.4062381035654267,
+    "Phosphorus Cycle": 0.20549002283755477,
+    "Nitrogen Cycle": 1.0292695934360163,
+    "Atmospheric Aerosol Loading": 0.09926484828772646,
+    "Freshwater Use": 0.31289984009432315,
+    "Stratospheric Ozone Depletion": 0.06886915753513811,
+    "Land-system Change": 1.0793454777329832
+   },
+   "binding": "Land-system Change",
+   "batches": {
+    "j1": 363,
+    "j2": 178,
+    "j3": 320
+   },
+   "open": {
+    "j1": 1,
+    "j2": 1,
+    "j3": 1
+   },
+   "lines": {
+    "j1": [
+     3,
+     2,
+     4
+    ],
+    "j2": [
+     2,
+     1,
+     3
+    ],
+    "j3": [
+     3,
+     1,
+     3
+    ]
+   },
+   "grid_kwh": {
+    "j1": 0.0,
+    "j2": 0.0,
+    "j3": 0.0
+   },
+   "wind_kwh": {
+    "j1": 26602785.0,
+    "j2": 13044891.818181818,
+    "j3": 23451490.909090906
+   },
+   "wind_share": {
+    "j1": 1.0,
+    "j2": 1.0,
+    "j3": 1.0
+   },
+   "wind_share_total": 1.0,
+   "plastic_t": {
+    "EVOH|landfill_all": 0.0,
+    "EVOH|incineration_efw_heat_electricity": 12.87064989,
+    "LDPE|landfill_all": 0.0,
+    "LDPE|incineration_efw_heat_electricity": 0.275385345483061,
+    "LDPE|mechanical_recycling_polyolefins": 2.6869540345169387,
+    "LLDPE|landfill_all": 0.0,
+    "LLDPE|incineration_efw_heat_electricity": 0.0,
+    "LLDPE|mechanical_recycling_polyolefins": 159.07709433,
+    "Other|landfill_all": 0.0,
+    "Other|incineration_efw_heat_electricity": 5.31113877,
+    "PP|landfill_all": 0.0,
+    "PP|incineration_efw_heat_electricity": 284.53044502451695,
+    "PP|mechanical_recycling_polyolefins": 18.235951635483065,
+    "TPE|landfill_all": 0.0,
+    "TPE|incineration_efw_heat_electricity": 0.0,
+    "TPE|mechanical_recycling_tpe_tubing": 268.8102270000001
+   },
+   "journeys": {
+    "landfill_all|diesel_articulated_hgv": 0,
+    "landfill_all|battery_electric_articulated_hgv": 0,
+    "incineration_efw_heat_electricity|diesel_articulated_hgv": 16,
+    "incineration_efw_heat_electricity|battery_electric_articulated_hgv": 0,
+    "mechanical_recycling_polyolefins|diesel_articulated_hgv": 9,
+    "mechanical_recycling_polyolefins|battery_electric_articulated_hgv": 0,
+    "mechanical_recycling_tpe_tubing|diesel_articulated_hgv": 14,
+    "mechanical_recycling_tpe_tubing|battery_electric_articulated_hgv": 0
+   },
+   "reuse_m3": {
+    "j1": 2450.5730700000004,
+    "j2": 1201.65842,
+    "j3": 2160.2848
+   },
+   "qREU_share": {
+    "j1": 1.0000000000000002,
+    "j2": 1.0,
+    "j3": 1.0
+   },
+   "biomass_route": {
+    "j1": "ad_gas_supply",
+    "j2": "ad_gas_supply",
+    "j3": "ad_gas_supply"
+   },
+   "costs": {
+    "SC capital (annualised)": 145776484.79931498,
+    "SC manufacturing operating": 343410217.30016404,
+    "SC product freight": 408702.2369868484,
+    "SC storage handling": 1637.9492661000002,
+    "SC site activation": 306.8355,
+    "SC embedded electricity deduction": -6453688.590285552,
+    "IS plastic management": -34609.53903245286,
+    "IS waste transport": 28407.119999999995,
+    "IS electricity": 11528848.93545,
+    "IS water": 24646.548870000002,
+    "IS biomass": 138.0,
+    "Tie-break (solver only)": 0.0
+   },
+   "row_scale_attempts": "x1000: ok",
+   "seconds": 2.0
+  },
+  {
+   "label": "A SQ p=0.0 a=min",
+   "role": "A_min",
+   "method": "SQ",
+   "alpha": 1.0793454777329827,
+   "p": 0.0,
+   "kind": "joint",
+   "status": "ok",
+   "modelstat": 1.0,
+   "gap": 3.61465846795801e-16,
+   "total_cost": 494691091.59623396,
+   "objective": 494691091.59623396,
+   "tiebreak": 0.0,
+   "slack_total": 0.0,
+   "unmet_demand_kg": 4.274625098332763e-11,
+   "impact": {
+    "Climate Change": 9.331810598309902e-07,
+    "Ocean Acidification": 2.0785899747705107e-07,
+    "Change in Biosphere Integrity": 1.0581918221604046e-06,
+    "Phosphorus Cycle": 1.4342231111491498e-06,
+    "Nitrogen Cycle": 8.149674353441848e-08,
+    "Atmospheric Aerosol Loading": 2.2131173043597365e-08,
+    "Freshwater Use": 0.00010761634104503392,
+    "Stratospheric Ozone Depletion": 2.5460451101785358e-08,
+    "Land-system Change": 1.2432836680950185e-07
+   },
+   "T": {
+    "Climate Change": 0.5980425494784453,
+    "Ocean Acidification": 0.20193452050923388,
+    "Change in Biosphere Integrity": 0.4062381035654267,
+    "Phosphorus Cycle": 0.20549002283755477,
+    "Nitrogen Cycle": 1.0292695934360163,
+    "Atmospheric Aerosol Loading": 0.09926484828772646,
+    "Freshwater Use": 0.31289984009432315,
+    "Stratospheric Ozone Depletion": 0.06886915753513811,
+    "Land-system Change": 1.0793454777329832
+   },
+   "binding": "Land-system Change",
+   "batches": {
+    "j1": 363,
+    "j2": 178,
+    "j3": 320
+   },
+   "open": {
+    "j1": 1,
+    "j2": 1,
+    "j3": 1
+   },
+   "lines": {
+    "j1": [
+     3,
+     2,
+     4
+    ],
+    "j2": [
+     2,
+     1,
+     3
+    ],
+    "j3": [
+     3,
+     1,
+     3
+    ]
+   },
+   "grid_kwh": {
+    "j1": 0.0,
+    "j2": 0.0,
+    "j3": 0.0
+   },
+   "wind_kwh": {
+    "j1": 26602785.0,
+    "j2": 13044891.818181818,
+    "j3": 23451490.909090906
+   },
+   "wind_share": {
+    "j1": 1.0,
+    "j2": 1.0,
+    "j3": 1.0
+   },
+   "wind_share_total": 1.0,
+   "plastic_t": {
+    "EVOH|landfill_all": 0.0,
+    "EVOH|incineration_efw_heat_electricity": 12.87064989,
+    "LDPE|landfill_all": 0.0,
+    "LDPE|incineration_efw_heat_electricity": 0.275385345483061,
+    "LDPE|mechanical_recycling_polyolefins": 2.6869540345169387,
+    "LLDPE|landfill_all": 0.0,
+    "LLDPE|incineration_efw_heat_electricity": 0.0,
+    "LLDPE|mechanical_recycling_polyolefins": 159.07709433,
+    "Other|landfill_all": 0.0,
+    "Other|incineration_efw_heat_electricity": 5.31113877,
+    "PP|landfill_all": 0.0,
+    "PP|incineration_efw_heat_electricity": 284.53044502451695,
+    "PP|mechanical_recycling_polyolefins": 18.235951635483065,
+    "TPE|landfill_all": 0.0,
+    "TPE|incineration_efw_heat_electricity": 0.0,
+    "TPE|mechanical_recycling_tpe_tubing": 268.8102270000001
+   },
+   "journeys": {
+    "landfill_all|diesel_articulated_hgv": 0,
+    "landfill_all|battery_electric_articulated_hgv": 0,
+    "incineration_efw_heat_electricity|diesel_articulated_hgv": 16,
+    "incineration_efw_heat_electricity|battery_electric_articulated_hgv": 0,
+    "mechanical_recycling_polyolefins|diesel_articulated_hgv": 9,
+    "mechanical_recycling_polyolefins|battery_electric_articulated_hgv": 0,
+    "mechanical_recycling_tpe_tubing|diesel_articulated_hgv": 14,
+    "mechanical_recycling_tpe_tubing|battery_electric_articulated_hgv": 0
+   },
+   "reuse_m3": {
+    "j1": 2450.5730700000004,
+    "j2": 1201.65842,
+    "j3": 2160.2848
+   },
+   "qREU_share": {
+    "j1": 1.0000000000000002,
+    "j2": 1.0,
+    "j3": 1.0
+   },
+   "biomass_route": {
+    "j1": "ad_gas_supply",
+    "j2": "ad_gas_supply",
+    "j3": "ad_gas_supply"
+   },
+   "costs": {
+    "SC capital (annualised)": 145776484.79931498,
+    "SC manufacturing operating": 343410217.30016404,
+    "SC product freight": 408702.2369868484,
+    "SC storage handling": 1637.9492661000002,
+    "SC site activation": 306.8355,
+    "SC embedded electricity deduction": -6453688.590285552,
+    "IS plastic management": -34609.53903245286,
+    "IS waste transport": 28407.119999999995,
+    "IS electricity": 11528848.93545,
+    "IS water": 24646.548870000002,
+    "IS biomass": 138.0,
+    "Tie-break (solver only)": 0.0
+   },
+   "row_scale_attempts": "x1000: ok",
+   "seconds": 2.4
+  },
+  {
+   "label": "B1 GVA p=0.0",
+   "role": "B_stage1",
+   "method": "GVA",
+   "p": 0.0,
+   "kind": "joint",
+   "status": "ok",
+   "modelstat": 1.0,
+   "gap": 0.0,
+   "total_cost": 742260910.6929884,
+   "objective": 0.437641373825322,
+   "tiebreak": 0.0,
+   "slack_total": 0.0,
+   "unmet_demand_kg": 4.274625098332763e-11,
+   "impact": {
+    "Climate Change": 7.328304804705025e-07,
+    "Ocean Acidification": 1.6138278791748966e-07,
+    "Change in Biosphere Integrity": 8.79575771256399e-07,
+    "Phosphorus Cycle": 1.4313984822677829e-06,
+    "Nitrogen Cycle": 8.114067751885725e-08,
+    "Atmospheric Aerosol Loading": 2.2155596030443565e-08,
+    "Freshwater Use": 0.00010403868866810125,
+    "Stratospheric Ozone Depletion": 2.6160771423677623e-08,
+    "Land-system Change": 1.2474936752914784e-07
+   },
+   "T": {
+    "Climate Change": 0.4376413738253225,
+    "Ocean Acidification": 0.14008241606092903,
+    "Change in Biosphere Integrity": 0.052527666244036965,
+    "Phosphorus Cycle": 0.08548214286460334,
+    "Nitrogen Cycle": 0.0007815590356183092,
+    "Atmospheric Aerosol Loading": 0.12028337376391089,
+    "Freshwater Use": 0.015532799144237271,
+    "Stratospheric Ozone Depletion": 0.0010774506614914436,
+    "Land-system Change": 0.000875434465269271
+   },
+   "binding": "Climate Change",
+   "batches": {
+    "j1": 363,
+    "j2": 242,
+    "j3": 256
+   },
+   "open": {
+    "j1": 1,
+    "j2": 1,
+    "j3": 1
+   },
+   "lines": {
+    "j1": [
+     4,
+     4,
+     4
+    ],
+    "j2": [
+     4,
+     4,
+     3
+    ],
+    "j3": [
+     4,
+     4,
+     3
+    ]
+   },
+   "grid_kwh": {
+    "j1": 0.0,
+    "j2": 0.0,
+    "j3": 0.0
+   },
+   "wind_kwh": {
+    "j1": 26602785.0,
+    "j2": 17735190.0,
+    "j3": 18761192.727272727
+   },
+   "wind_share": {
+    "j1": 1.0,
+    "j2": 1.0,
+    "j3": 1.0
+   },
+   "wind_share_total": 1.0,
+   "plastic_t": {
+    "EVOH|landfill_all": 12.870649890000001,
+    "EVOH|incineration_efw_heat_electricity": 0.0,
+    "LDPE|landfill_all": 0.0,
+    "LDPE|incineration_efw_heat_electricity": 0.0,
+    "LDPE|mechanical_recycling_polyolefins": 2.96233938,
+    "LLDPE|landfill_all": 0.0,
+    "LLDPE|incineration_efw_heat_electricity": 0.0,
+    "LLDPE|mechanical_recycling_polyolefins": 159.07709433000002,
+    "Other|landfill_all": 5.3111387699999995,
+    "Other|incineration_efw_heat_electricity": 0.0,
+    "PP|landfill_all": 0.0,
+    "PP|incineration_efw_heat_electricity": 0.0,
+    "PP|mechanical_recycling_polyolefins": 302.76639666,
+    "TPE|landfill_all": 0.0,
+    "TPE|incineration_efw_heat_electricity": 0.0,
+    "TPE|mechanical_recycling_tpe_tubing": 268.8102270000001
+   },
+   "journeys": {
+    "landfill_all|diesel_articulated_hgv": 0,
+    "landfill_all|battery_electric_articulated_hgv": 3,
+    "incineration_efw_heat_electricity|diesel_articulated_hgv": 0,
+    "incineration_efw_heat_electricity|battery_electric_articulated_hgv": 0,
+    "mechanical_recycling_polyolefins|diesel_articulated_hgv": 0,
+    "mechanical_recycling_polyolefins|battery_electric_articulated_hgv": 24,
+    "mechanical_recycling_tpe_tubing|diesel_articulated_hgv": 0,
+    "mechanical_recycling_tpe_tubing|battery_electric_articulated_hgv": 14
+   },
+   "reuse_m3": {
+    "j1": 2450.57307,
+    "j2": 1633.7153799999999,
+    "j3": 1728.2278400000002
+   },
+   "qREU_share": {
+    "j1": 1.0,
+    "j2": 0.9999999999999999,
+    "j3": 1.0000000000000002
+   },
+   "biomass_route": {
+    "j1": "ad_gas_supply",
+    "j2": "ad_external_steam",
+    "j3": "ad_external_steam"
+   },
+   "costs": {
+    "SC capital (annualised)": 259765648.9108049,
+    "SC manufacturing operating": 477039237.67208415,
+    "SC product freight": 406074.8659674512,
+    "SC storage handling": 1637.9492661000002,
+    "SC site activation": 306.8355,
+    "SC embedded electricity deduction": -6453688.590285552,
+    "IS plastic management": -90739.19466846026,
+    "IS waste transport": 38798.759999999995,
+    "IS electricity": 11528848.93545,
+    "IS water": 24646.54887,
+    "IS biomass": 138.0,
+    "Tie-break (solver only)": 0.0
+   },
+   "P_star": 0.437641373825322,
+   "row_scale_attempts": "x1000: ok",
+   "seconds": 1.4
+  },
+  {
+   "label": "B2 GVA p=0.0",
+   "role": "B_stage2",
+   "method": "GVA",
+   "cap": 1.0001,
+   "P_star": 0.437641373825322,
+   "p": 0.0,
+   "kind": "joint",
+   "status": "ok",
+   "modelstat": 1.0,
+   "gap": 0.0,
+   "total_cost": 479752294.0167342,
+   "objective": 479752294.0167342,
+   "tiebreak": 0.0,
+   "slack_total": 0.0,
+   "unmet_demand_kg": 4.274625098332763e-11,
+   "impact": {
+    "Climate Change": 7.44438791795966e-07,
+    "Ocean Acidification": 1.640903752304916e-07,
+    "Change in Biosphere Integrity": 8.890436927960284e-07,
+    "Phosphorus Cycle": 1.4298735878502096e-06,
+    "Nitrogen Cycle": 8.097801966360734e-08,
+    "Atmospheric Aerosol Loading": 2.2111578619915943e-08,
+    "Freshwater Use": 0.00010400793245094963,
+    "Stratospheric Ozone Depletion": 2.6453897855594287e-08,
+    "Land-system Change": 1.246227620881686e-07
+   },
+   "T": {
+    "Climate Change": 0.44457377831947803,
+    "Ocean Acidification": 0.14243263802323117,
+    "Change in Biosphere Integrity": 0.05309308407262039,
+    "Phosphorus Cycle": 0.08539107720813435,
+    "Nitrogen Cycle": 0.0007799922910412095,
+    "Atmospheric Aerosol Loading": 0.12004440196485217,
+    "Freshwater Use": 0.015528207293363636,
+    "Stratospheric Ozone Depletion": 0.0010895232897352493,
+    "Land-system Change": 0.0008745460057225889
+   },
+   "binding": "Climate Change",
+   "batches": {
+    "j1": 321,
+    "j2": 320,
+    "j3": 220
+   },
+   "open": {
+    "j1": 1,
+    "j2": 1,
+    "j3": 1
+   },
+   "lines": {
+    "j1": [
+     3,
+     1,
+     4
+    ],
+    "j2": [
+     3,
+     1,
+     4
+    ],
+    "j3": [
+     2,
+     1,
+     3
+    ]
+   },
+   "grid_kwh": {
+    "j1": 0.0,
+    "j2": 0.0,
+    "j3": 0.0
+   },
+   "wind_kwh": {
+    "j1": 23524776.818181816,
+    "j2": 23451490.909090906,
+    "j3": 16122899.999999998
+   },
+   "wind_share": {
+    "j1": 1.0,
+    "j2": 1.0,
+    "j3": 1.0
+   },
+   "wind_share_total": 1.0,
+   "plastic_t": {
+    "EVOH|landfill_all": 0.0,
+    "EVOH|incineration_efw_heat_electricity": 12.87064989,
+    "LDPE|landfill_all": 0.0,
+    "LDPE|incineration_efw_heat_electricity": 0.0,
+    "LDPE|mechanical_recycling_polyolefins": 2.96233938,
+    "LLDPE|landfill_all": 0.0,
+    "LLDPE|incineration_efw_heat_electricity": 0.0,
+    "LLDPE|mechanical_recycling_polyolefins": 159.07709433,
+    "Other|landfill_all": 0.0,
+    "Other|incineration_efw_heat_electricity": 5.31113877,
+    "PP|landfill_all": 0.0,
+    "PP|incineration_efw_heat_electricity": 0.0,
+    "PP|mechanical_recycling_polyolefins": 302.76639666,
+    "TPE|landfill_all": 0.0,
+    "TPE|incineration_efw_heat_electricity": 0.21844700000004,
+    "TPE|mechanical_recycling_tpe_tubing": 268.5917800000001
+   },
+   "journeys": {
+    "landfill_all|diesel_articulated_hgv": 0,
+    "landfill_all|battery_electric_articulated_hgv": 0,
+    "incineration_efw_heat_electricity|diesel_articulated_hgv": 3,
+    "incineration_efw_heat_electricity|battery_electric_articulated_hgv": 0,
+    "mechanical_recycling_polyolefins|diesel_articulated_hgv": 24,
+    "mechanical_recycling_polyolefins|battery_electric_articulated_hgv": 0,
+    "mechanical_recycling_tpe_tubing|diesel_articulated_hgv": 14,
+    "mechanical_recycling_tpe_tubing|battery_electric_articulated_hgv": 0
+   },
+   "reuse_m3": {
+    "j1": 2167.0356899999997,
+    "j2": 2160.2848,
+    "j3": 1485.1958
+   },
+   "qREU_share": {
+    "j1": 0.9999999999999998,
+    "j2": 1.0,
+    "j3": 1.0
+   },
+   "biomass_route": {
+    "j1": "ad_gas_supply",
+    "j2": "ad_gas_supply",
+    "j3": "ad_gas_supply"
+   },
+   "costs": {
+    "SC capital (annualised)": 138926331.18067625,
+    "SC manufacturing operating": 335375357.438924,
+    "SC product freight": 406909.71933762345,
+    "SC storage handling": 1637.9492661000002,
+    "SC site activation": 306.8355,
+    "SC embedded electricity deduction": -6453688.590285552,
+    "IS plastic management": -93925.6410042127,
+    "IS waste transport": 35731.64,
+    "IS electricity": 11528848.93545,
+    "IS water": 24646.548870000002,
+    "IS biomass": 138.0,
+    "Tie-break (solver only)": 0.0
+   },
+   "row_scale_attempts": "x1000: ok",
+   "seconds": 1.6
+  },
+  {
+   "label": "A GVA p=0.0 a=min",
+   "role": "A_min",
+   "method": "GVA",
+   "alpha": 0.43768513796270453,
+   "p": 0.0,
+   "kind": "joint",
+   "status": "ok",
+   "modelstat": 8.0,
+   "gap": 9.70682912102458e-10,
+   "total_cost": 479759274.2807606,
+   "objective": 479759274.2807606,
+   "tiebreak": 0.0,
+   "slack_total": 0.0,
+   "unmet_demand_kg": 4.274625098332763e-11,
+   "impact": {
+    "Climate Change": 7.329012519588261e-07,
+    "Ocean Acidification": 1.6139873966634772e-07,
+    "Change in Biosphere Integrity": 8.796697345246906e-07,
+    "Phosphorus Cycle": 1.4314270239814586e-06,
+    "Nitrogen Cycle": 8.114824265084358e-08,
+    "Atmospheric Aerosol Loading": 2.215751438503444e-08,
+    "Freshwater Use": 0.00010403994374618181,
+    "Stratospheric Ozone Depletion": 2.616260529031958e-08,
+    "Land-system Change": 1.247847853380097e-07
+   },
+   "T": {
+    "Climate Change": 0.4376836380763369,
+    "Ocean Acidification": 0.14009626239206055,
+    "Change in Biosphere Integrity": 0.05253327766644912,
+    "Phosphorus Cycle": 0.08548384735631284,
+    "Nitrogen Cycle": 0.0007816319040911932,
+    "Atmospheric Aerosol Loading": 0.12029378856665186,
+    "Freshwater Use": 0.015532986525258557,
+    "Stratospheric Ozone Depletion": 0.0010775261906413476,
+    "Land-system Change": 0.000875683011383581
+   },
+   "binding": "Climate Change",
+   "batches": {
+    "j1": 320,
+    "j2": 320,
+    "j3": 221
+   },
+   "open": {
+    "j1": 1,
+    "j2": 1,
+    "j3": 1
+   },
+   "lines": {
+    "j1": [
+     3,
+     1,
+     4
+    ],
+    "j2": [
+     3,
+     1,
+     3
+    ],
+    "j3": [
+     2,
+     1,
+     4
+    ]
+   },
+   "grid_kwh": {
+    "j1": 0.0,
+    "j2": 0.0,
+    "j3": 0.0
+   },
+   "wind_kwh": {
+    "j1": 23451490.90909091,
+    "j2": 23451490.909090906,
+    "j3": 16196185.909090906
+   },
+   "wind_share": {
+    "j1": 1.0,
+    "j2": 1.0,
+    "j3": 1.0
+   },
+   "wind_share_total": 1.0,
+   "plastic_t": {
+    "EVOH|landfill_all": 12.87064989,
+    "EVOH|incineration_efw_heat_electricity": 0.0,
+    "LDPE|landfill_all": 0.0,
+    "LDPE|incineration_efw_heat_electricity": 0.0,
+    "LDPE|mechanical_recycling_polyolefins": 2.96233938,
+    "LLDPE|landfill_all": 0.0,
+    "LLDPE|incineration_efw_heat_electricity": 0.0,
+    "LLDPE|mechanical_recycling_polyolefins": 159.07709433000002,
+    "Other|landfill_all": 5.31113877,
+    "Other|incineration_efw_heat_electricity": 0.0,
+    "PP|landfill_all": 0.0,
+    "PP|incineration_efw_heat_electricity": 0.0,
+    "PP|mechanical_recycling_polyolefins": 302.76639666,
+    "TPE|landfill_all": 0.0,
+    "TPE|incineration_efw_heat_electricity": 0.0,
+    "TPE|mechanical_recycling_tpe_tubing": 268.81022700000017
+   },
+   "journeys": {
+    "landfill_all|diesel_articulated_hgv": 2,
+    "landfill_all|battery_electric_articulated_hgv": 1,
+    "incineration_efw_heat_electricity|diesel_articulated_hgv": 0,
+    "incineration_efw_heat_electricity|battery_electric_articulated_hgv": 0,
+    "mechanical_recycling_polyolefins|diesel_articulated_hgv": 0,
+    "mechanical_recycling_polyolefins|battery_electric_articulated_hgv": 24,
+    "mechanical_recycling_tpe_tubing|diesel_articulated_hgv": 0,
+    "mechanical_recycling_tpe_tubing|battery_electric_articulated_hgv": 14
+   },
+   "reuse_m3": {
+    "j1": 2160.2848000000004,
+    "j2": 2160.2848,
+    "j3": 1491.94669
+   },
+   "qREU_share": {
+    "j1": 1.0000000000000002,
+    "j2": 1.0,
+    "j3": 1.0
+   },
+   "biomass_route": {
+    "j1": "ad_external_steam",
+    "j2": "ad_external_steam",
+    "j3": "ad_gas_supply"
+   },
+   "costs": {
+    "SC capital (annualised)": 138926331.18067625,
+    "SC manufacturing operating": 335375357.4389241,
+    "SC product freight": 407015.77702819835,
+    "SC storage handling": 1637.9492661000002,
+    "SC site activation": 306.8355,
+    "SC embedded electricity deduction": -6453688.590285552,
+    "IS plastic management": -90739.19466846026,
+    "IS waste transport": 39419.399999999994,
+    "IS electricity": 11528848.935449999,
+    "IS water": 24646.54887,
+    "IS biomass": 138.0,
+    "Tie-break (solver only)": 0.0
+   },
+   "row_scale_attempts": "x1000: ok",
+   "seconds": 1.6
+  }
+ ]
+}

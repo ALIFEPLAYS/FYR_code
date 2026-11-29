@@ -561,6 +561,27 @@
       "maximum_payload_tonnes": 20.0,
       "cost_gbp_per_vehicle_route_km": 2.86,
       "energy_consumption_kwh_per_vehicle_km": 1.8,
+      "pb_life_cycle_inventory": {
+        "basis": "Per vehicle-km component life-cycle inventory built from ecoinvent 3.12 cut-off datasets in 2a_PB-LCIA/PB_LCIA.py (no battery-electric lorry dataset exists in ecoinvent 3.12). Same functional unit and system boundary as the diesel factor (transport, freight, lorry, >32 metric ton, diesel, EURO 6, RER): vehicle manufacture with end-of-life, maintenance, road construction and maintenance, and tyre/brake/road wear are taken per vehicle-km from the diesel dataset; diesel fuel and exhaust are replaced by traction electricity; battery, battery end-of-life, electric motor and inverter are added. Vehicle lifetime is the one implied by the diesel dataset (1 / lorry units per vehicle-km).",
+        "battery_capacity_kwh": 600.0,
+        "battery_pack_specific_energy_kwh_per_kg": 0.149,
+        "battery_replacements_over_vehicle_life": 0,
+        "electric_motor_kg_per_vehicle": 250.0,
+        "inverter_kg_per_vehicle": 40.0,
+        "central_charging_electricity": "gb_grid_medium_voltage",
+        "charging_electricity_options": {
+          "gb_grid_medium_voltage": "market for electricity, medium voltage | GB (attributional supply mix; same dataset as the manufacturing grid option)",
+          "onshore_wind": "electricity production, wind, 1-3MW turbine, onshore | GB (sensitivity: contracted renewable supply)"
+        },
+        "sensitivity_payload_tonnes": 18.0,
+        "assumption_notes": "600 kWh is representative of current 40 t battery-electric tractor units (manufacturer specifications of roughly 500-620 kWh). 0.149 kWh/kg is the pack basis of the ecoinvent NMC811 battery dataset (Dai et al. 2018). The 40 t lorry dataset still contains a diesel powertrain (no glider dataset); charging infrastructure is excluded.",
+        "references": [
+          "ecoinvent 3.12 transport dataset documentation (HBEFA 3.1; Spielmann et al. 2007)",
+          "https://www.legislation.gov.uk/uksi/2023/760/pdfs/uksiem_20230760_en_001.pdf",
+          "https://theicct.org/battery-electric-trucks-emit-63-less-ghg-emissions-than-diesel/",
+          "https://theicct.org/publications/eu-tractor-trailers-analysis-aug21"
+        ]
+      },
       "reference_uk_grid_gwp_kgco2e_per_vehicle_km": 0.236,
       "commercial_availability": "Available by contract and subject to route, charging and operator capacity",
       "description": "Battery-electric articulated HGV. The cost applies a 10.4% electric-HGV premium to the diesel benchmark. Energy consumption is a rounded representative value for a 34–40 tonne articulated electric HGV at trunk-road speeds and is measured at the charging socket, including charging losses. The 0.236 kgCO2e/vehicle-km value is a reference UK-grid result based on 1.8 kWh/km and the 2026 grid-generation factor of 0.131 kgCO2e/kWh. The optimisation should use the existing LCA electricity coefficient for the assumed charging source rather than treating 0.236 as a fixed value.",

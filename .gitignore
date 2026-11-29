@@ -14,3 +14,6 @@ run_logs/
 # Licensed route-factor workbooks are supplied locally, never committed.
 master_lca_route_factor_database_ecoinvent_3_12.xlsx
 current_canonical_lca*.xlsx
+
+# Local licensed/test workbooks for PB corrections (never committed)
+local_inputs/

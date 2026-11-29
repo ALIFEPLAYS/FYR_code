@@ -31,6 +31,7 @@ import bw2calc as bc
 import bw2data as bd
 import numpy as np
 from openpyxl import load_workbook
+from openpyxl.utils import get_column_letter
 
 from hh import PB_CATEGORIES, prepare_pb_project, select_database
 
@@ -287,6 +288,82 @@ def diesel_transport_row(engine, database):
             'diesel_articulated_hgv', None, None]
 
 
+MILP_PARAMS = HERE.parent / '3_Sequential_Supply_Chain_MILP/parameters/MILP_central_params.json'
+# Reviewed ecoinvent 3.12 cut-off providers for the battery-electric HGV component inventory.
+BEV_COMPONENTS = {
+    'battery': ('market for battery, Li-ion, NMC811, rechargeable', 'GLO', 'kilogram', '48a7e74a49c740b445d3e09a6223df16'),
+    'battery_eol': ('market for used Li-ion battery', 'GLO', 'kilogram', '809a4e0018b2e9537c1e60908266285d'),
+    'motor': ('market for electric motor, vehicle', 'GLO', 'kilogram', '80b0985ab6c8cad29172920deb894635'),
+    'inverter': ('market for inverter, for electric passenger car', 'GLO', 'kilogram', 'b5f440e4d6e75de33193659581e620e9'),
+}
+BEV_CHARGING = {
+    'gb_grid_medium_voltage': ('market for electricity, medium voltage', 'GB', 'kilowatt hour', 'ac973608f4fd662588ba3e6dc46f6efe'),
+    'onshore_wind': ('electricity production, wind, 1-3MW turbine, onshore', 'GB', 'kilowatt hour', 'da3a498dbb48d99f9c8051ae0d8a6f5f'),
+}
+BEV_PATHWAY = 'component LCI per vehicle-km, charging: {}'
+
+
+def bev_transport_rows(engine, database):
+    """Battery-electric articulated HGV per vehicle-km, on the same boundary as the diesel row.
+
+    Shared stages (vehicle with end-of-life, maintenance, road, wear) are the diesel dataset's own
+    exchanges per vehicle-km; diesel fuel and exhaust are replaced by traction electricity; battery,
+    battery end-of-life, motor and inverter are added over the diesel dataset's vehicle lifetime.
+    """
+    params = json.loads(MILP_PARAMS.read_text(encoding='utf-8'))['road_transport_modes']['battery_electric_articulated_hgv']
+    lci = params['pb_life_cycle_inventory']
+    kwh_per_km = float(params['energy_consumption_kwh_per_vehicle_km'])
+    diesel = bd.get_node(database=database, code='14ef57aa246952105aa2e6c5c5e32f36')
+    average_load_t = 15.96   # dataset mean load, as in diesel_transport_row
+    shared, lorry_units = {}, 0.0
+    for exchange in diesel.technosphere():
+        name = exchange.input['name']
+        if name.startswith('market group for diesel'):
+            continue   # fuel supply replaced by electricity; exhaust is a biosphere exchange and is dropped
+        shared[exchange.input.id] = shared.get(exchange.input.id, 0.0) + average_load_t * exchange['amount']
+        if name == 'market for lorry, 40 metric ton':
+            lorry_units += average_load_t * exchange['amount']
+    expected = {'market for lorry, 40 metric ton', 'market for maintenance, lorry 40 metric ton', 'market for road',
+                'market for road maintenance', 'market for brake wear emissions, lorry',
+                'market for road wear emissions, lorry', 'market for tyre wear emissions, lorry'}
+    found = {bd.get_node(id=i)['name'] for i in shared}
+    if found != expected or lorry_units <= 0:
+        raise ValueError(f'Diesel lorry exchanges changed: {sorted(found ^ expected)}')
+    lifetime_km = 1.0 / lorry_units
+
+    def node(spec):
+        name, location, unit, code = spec
+        act = bd.get_node(database=database, code=code)
+        if (act['name'], act['location'], act['unit']) != (name, location, unit):
+            raise ValueError(f'Activity mapping changed: {code}')
+        return act
+    battery_kg = (float(lci['battery_capacity_kwh']) / float(lci['battery_pack_specific_energy_kwh_per_kg'])
+                  * (1 + int(lci['battery_replacements_over_vehicle_life'])))
+    eol = node(BEV_COMPONENTS['battery_eol'])
+    eol_sign = math.copysign(1.0, eol.rp_exchange()['amount'])
+    vehicle = dict(shared)
+    for key, kg in (('battery', battery_kg), ('motor', float(lci['electric_motor_kg_per_vehicle'])),
+                    ('inverter', float(lci['inverter_kg_per_vehicle']))):
+        act = node(BEV_COMPONENTS[key])
+        vehicle[act.id] = vehicle.get(act.id, 0.0) + kg / lifetime_km
+    vehicle[eol.id] = vehicle.get(eol.id, 0.0) + eol_sign * battery_kg / lifetime_km
+    rows = []
+    for option in (lci['central_charging_electricity'],
+                   *[o for o in lci['charging_electricity_options'] if o != lci['central_charging_electricity']]):
+        electricity = node(BEV_CHARGING[option])
+        demand = dict(vehicle)
+        demand[electricity.id] = demand.get(electricity.id, 0.0) + kwh_per_km
+        scores = engine.calculate(demand)
+        doubled = engine.calculate({a: 2 * q for a, q in demand.items()})
+        for indicator, one, two in zip(PB_CATEGORIES, scores, doubled):
+            close(two, 2 * one, f'BEV two-unit scaling: {indicator}', rel_tol=1e-5)
+        rows.append(['Battery-electric articulated HGV', BEV_PATHWAY.format(option), 'vehicle-km', *scores.tolist(),
+                     f'Vehicle, battery, maintenance, road and wear (as diesel row) + {kwh_per_km:g} kWh {electricity["name"]} '
+                     f'[{electricity["location"]}]; lifetime {lifetime_km:,.0f} vehicle-km; battery {battery_kg:,.0f} kg',
+                     'waste transport', 'battery_electric_articulated_hgv', None, None])
+    return rows
+
+
 def supplemental_rows(engine, database, methods):
     rows = []
     for label, name, location, unit, code in SUPPLEMENTAL_ACTIVITIES:
@@ -373,6 +450,29 @@ await (await SpreadsheetFile.exportXlsx(wb)).save(process.argv[3]);
 '''
 
 
+def repoint_fixed_choice_bev(workbook, sheets):
+    """Point the 'Fixed choice impacts' battery-electric line at the central BEV vehicle-km row."""
+    if 'Fixed choice impacts' not in workbook.sheetnames:
+        return
+    rows = next(spec['rows'] for spec in sheets if spec['name'] == 'PB impacts')
+    central = next(i for i, r in enumerate(rows) if r[0] == 'Battery-electric articulated HGV') + 2   # header + 1-based
+    diesel = next(i for i, r in enumerate(rows) if r[0] == 'Diesel articulated HGV') + 2
+    ws = workbook['Fixed choice impacts']
+    for row in ws.iter_rows():
+        if row[0].value == 'Battery-electric articulated HGV':
+            r = row[0].row
+            ws.cell(r, 2).value = f'=B{next(c.row for c in ws["A"] if c.value == "Diesel articulated HGV")}'
+            ws.cell(r, 3).value = 'vehicle-km'
+            for col in range(4, 13):
+                letter = get_column_letter(col)
+                ws.cell(r, col).value = f"=$B{r}*('PB impacts'!{letter}{central})"
+        if row[0].value == 'Diesel articulated HGV':
+            r = row[0].row
+            for col in range(4, 13):
+                letter = get_column_letter(col)
+                ws.cell(r, col).value = f"=$B{r}*('PB impacts'!{letter}{diesel})"
+
+
 def export_workbook(output, sheets):
     runtime = Path.home() / '.cache/codex-runtimes/codex-primary-runtime/dependencies/node'
     node = runtime / 'bin/node.exe'
@@ -397,10 +497,19 @@ def export_workbook(output, sheets):
     else:
         from openpyxl import Workbook
         from hh import add_table
-        workbook = Workbook()
-        workbook.remove(workbook.active)
-        for spec in sheets:
+        if output.exists():
+            # Keep hand-built presentation sheets (e.g. 'Fixed choice impacts'); regenerate only ours.
+            workbook = load_workbook(output)
+            for spec in sheets:
+                if spec['name'] in workbook.sheetnames:
+                    del workbook[spec['name']]
+        else:
+            workbook = Workbook()
+            workbook.remove(workbook.active)
+        for index, spec in enumerate(sheets):
             add_table(workbook, spec['name'], spec['headers'], spec['rows'])
+            workbook.move_sheet(spec['name'], offset=index - workbook.sheetnames.index(spec['name']))
+        repoint_fixed_choice_bev(workbook, sheets)
         workbook.save(pending)
     check = load_workbook(pending, read_only=True, data_only=True)
     try:
@@ -458,9 +567,11 @@ def main():
             print(f'Calculated {index}/{len(routes)}: {route["material_or_service"]} / {route["pathway"]}', flush=True)
         rows.extend(supplemental_rows(engine, database, methods))
         rows.append(diesel_transport_row(engine, database))
+        rows.extend(bev_transport_rows(engine, database))
         notes = [
             ['Basis', 'Master routes are followed by additional activity and direct-release factors. Results are per ONE unit in column C, including kg, m3, kWh and MJ as applicable.'],
             ['Diesel waste transport', 'ecoinvent 3.12 cut-off RER provider 14ef57aa246952105aa2e6c5c5e32f36. Dataset mean load 15.96 t converts 15.96 tkm to one average vehicle-km. Apply once per travelled km, including return legs. Uses average European operating conditions for both legs. Includes fuel, exhaust, wear, vehicle and road infrastructure.'],
+            ['Battery-electric waste transport', 'Component life-cycle inventory per vehicle-km on the diesel row boundary: diesel-dataset vehicle (40 t lorry incl. end-of-life), maintenance, road and wear exchanges x 15.96 t, plus NMC811 battery, used Li-ion battery treatment, electric motor and inverter over the diesel-dataset vehicle lifetime, plus traction electricity at the socket. Central charging: GB medium-voltage grid; onshore-wind row is a sensitivity. Parameters: road_transport_modes.battery_electric_articulated_hgv.pb_life_cycle_inventory in MILP_central_params.json. Apply once per travelled km, including return legs.'],
             ['Additional activities', 'One native unit of the named provider. Waste treatment uses its reference production sign. Chemical quantities use active mass. Cooling, compression and polymer activities are conditional proxies.'],
             ['Direct releases', 'One kg emitted to the stated compartment. A zero can indicate an absent or zero method factor. Use post-treatment releases and account for emissions already in the treatment inventory.'],
             ['Unresolved supplies', 'HEPES, TRIS base/HCl, polysorbate 80, media, inoculum, Protein A and HIC resins, and diafiltration membranes require supplier inventories or justified proxies.'],
@@ -475,7 +586,7 @@ def main():
             ['Novel entities', 'Not implemented by pbaesa. No numerical result is invented; the nine implemented PB indicators are shown.'],
             ['Validation', f'{len(routes)} routes: source GWP/fossil stage totals reconciled; demand factors cross-checked; PB stage sums and elementary-flow sums verified; two-unit scaling verified.'],
             ['Numerical tolerances', 'Source-factor checks: relative 2e-7. Independent PB stage-sum and scaling checks: relative 1e-5 for sparse-solver precision. Absolute floor: 1e-25.'],
-            ['Source workbook', str(source)],
+            ['Source workbook', source.relative_to(HERE.parent).as_posix() if source.is_relative_to(HERE.parent) else source.name],
             ['Source SHA256', hashlib.sha256(source.read_bytes()).hexdigest()],
             ['Brightway project', pb_project],
             ['pbaesa version', provenance['pbaesa_version']],

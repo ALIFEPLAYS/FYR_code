@@ -42,7 +42,7 @@ INPUT_FILES = {
     'itemised_costs': REPO_ROOT / '1_SuperPro_Results/data/processed/itemised_costs_20261110.csv',
 }
 # Reporting inputs are deliberately separate from the optimisation inputs.
-PB_FACTOR_FILE = REPO_ROOT / '2a_PB-LCIA/PB_LCIA_perkg.xlsx'
+PB_FACTOR_FILE = Path(os.environ.get('IS_PB_FACTOR_FILE', str(REPO_ROOT / '2a_PB-LCIA/PB_LCIA_perkg.xlsx')))
 PB_BUDGET_FILE = REPO_ROOT / '2a_PB-LCIA/FYR_Economic_Allocation.xlsx'
 SUPERPRO_REPORT_DIR = REPO_ROOT / '1_SuperPro_Results/rawSP_reports'
 
@@ -60,7 +60,10 @@ def single_row(frame, mask, label):
     return rows.iloc[0]
 
 
-def load_joint_inputs(wind_premium=0.0):
+BEV_PB_PATHWAY = 'component LCI per vehicle-km, charging: {}'   # rows written by 2a_PB-LCIA/PB_LCIA.py
+
+
+def load_joint_inputs(wind_premium=0.0, bev_charging=None, bev_payload_t=None):
     """Read physical quantities, eligibility and prices, without impact factors.
 
     There is no upstream solution CSV dependency and no imported site/batch
@@ -171,6 +174,16 @@ def load_joint_inputs(wind_premium=0.0):
     # affect the relative cost of manufacturing at each site.
     modes = list(params['road_transport_modes'])
     payload = {l: float(params['road_transport_modes'][l]['maximum_payload_tonnes']) for l in modes}
+    # Battery-electric HGV PB scoring: component life-cycle inventory per vehicle-km with the
+    # charging electricity named in the parameters (central: GB medium-voltage grid).
+    bev_lci = params['road_transport_modes'].get('battery_electric_articulated_hgv', {}).get('pb_life_cycle_inventory', {})
+    bev_charging = bev_charging or bev_lci.get('central_charging_electricity')
+    # 'legacy_wind_kwh_proxy' reproduces PB v2 (1.8 kWh/vkm x onshore-wind factor only); replication use only.
+    require(bev_charging == 'legacy_wind_kwh_proxy' or bev_charging in bev_lci.get('charging_electricity_options', {}),
+            f'Unknown battery-electric HGV charging electricity: {bev_charging}.')
+    if bev_payload_t is not None:  # sensitivity only; the central parameter file keeps 20 t
+        require(float(bev_payload_t) > 0, 'Battery-electric HGV payload must be positive.')
+        payload['battery_electric_articulated_hgv'] = float(bev_payload_t)
     transport_cost = {l: float(params['road_transport_modes'][l]['cost_gbp_per_vehicle_route_km']) for l in modes}
     require(all(value > 0 for value in payload.values()), 'Vehicle payloads must be positive.')
     distance = {}
@@ -209,6 +222,7 @@ def load_joint_inputs(wind_premium=0.0):
         wind_premium=float(wind_premium), grid_tiebreak_gbp_per_kwh=grid_tiebreak_gbp_per_kwh,
         bev_kwh_per_vehicle_km=float(params['road_transport_modes'].get(
             'battery_electric_articulated_hgv', {}).get('energy_consumption_kwh_per_vehicle_km', math.nan)),
+        bev_charging=bev_charging, bev_pb_pathway=BEV_PB_PATHWAY.format(bev_charging),
         wastewater=wastewater, utility_water=utility_water, recovery=eta,
         biomass=biomass, biomass_routes=['ad_gas_supply', 'ad_external_steam'],
         biomass_collection=float(params['external_biomass_ad_collection']['annual_collection_cost_gbp_per_active_site_year']),
@@ -1438,7 +1452,7 @@ def calculate_planetary_boundary_impacts(model, data, batch_inventory=None, *, a
                 totals[indicator] += quantity * float(factor[indicator])
             return
         quantity = pyo.value(quantity)
-        require(math.isfinite(quantity) and quantity >= -1e-7,
+        require(math.isfinite(quantity) and quantity >= -1e-5,  # CPLEX feasibility noise on continuous flows
                 f'Invalid solved PB quantity for {site}/{component}: {quantity}.')
         contributions.append({'site': site, 'component': component,
                               'optimisation_flow': flow, 'pathway': pathway,
@@ -1497,10 +1511,9 @@ def calculate_planetary_boundary_impacts(model, data, batch_inventory=None, *, a
             add(j, route + ('_AD_proxy' if route == 'ad_external_steam' else ''),
                 'residual_biomass', 'ad_biomethane_digestate', quantity, 'kg')
         # Plastic-waste transport: round-trip vehicle-km, 2 * d_jr * n_jrl.
-        # Diesel uses the PB workbook's per-vehicle-km HGV factor. No PB factor
-        # exists for a battery-electric HGV; it is scored as its traction
-        # electricity (kWh/vehicle-km from the parameters) at the onshore-wind
-        # factor, the same proxy as the workbook's 'Fixed choice impacts' sheet.
+        # Both modes use per-vehicle-km life-cycle factors from the PB workbook on the
+        # same boundary (vehicle, maintenance, road, wear, energy supply). The BEV row
+        # is the component inventory built in PB_LCIA.py; ecoinvent 3.12 has no BEV lorry.
         for r in block.ROUTES:
             for l in data.modes:
                 vkm = 2.0 * data.distance[j, r] * block.n[j, r, l]
@@ -1508,12 +1521,16 @@ def calculate_planetary_boundary_impacts(model, data, batch_inventory=None, *, a
                     add(j, f'transport_{r}_{l}', 'diesel_articulated_hgv',
                         'transport, freight, lorry, >32 metric ton, diesel, EURO 6', vkm,
                         'vehicle-km', supplemental=True)
-                elif l == 'battery_electric_articulated_hgv':
+                elif l == 'battery_electric_articulated_hgv' and data.bev_charging == 'legacy_wind_kwh_proxy':
                     require(math.isfinite(data.bev_kwh_per_vehicle_km) and data.bev_kwh_per_vehicle_km > 0,
                             'Missing battery-electric HGV energy use.')
                     add(j, f'transport_{r}_{l}_wind_kwh_proxy', 'manufacturing__electricity',
                         'electricity_renewable_onshore_wind', data.bev_kwh_per_vehicle_km * vkm,
                         'kilowatt hour')
+                elif l == 'battery_electric_articulated_hgv':
+                    # Component life-cycle factor per vehicle-km, same boundary and unit as diesel.
+                    add(j, f'transport_{r}_{l}', 'battery_electric_articulated_hgv',
+                        data.bev_pb_pathway, vkm, 'vehicle-km', supplemental=True)
                 else:
                     raise ValueError(f'No PB transport factor mapping for vehicle mode {l}.')
 
@@ -1532,8 +1549,8 @@ def calculate_planetary_boundary_impacts(model, data, batch_inventory=None, *, a
          'Reporting only: no PB objective terms, constraints or changes to the solved decisions.'),
         'Raw impacts cover annual activity in the displayed method units; fractions are ratios (1 = 100%).',
         'Network budgets are the four fixed alternative allocation scenarios saved in the workbook.',
-        'Scope: supplied PB route inventories plus plastic-waste transport (round trips; diesel HGV factor, '
-        'battery-electric HGV as onshore-wind traction kWh proxy); excludes the SUT fabrication proxy.',
+        'Scope: supplied PB route inventories plus plastic-waste transport (round trips; diesel and battery-electric '
+        f'HGV life-cycle factors per vehicle-km, BEV charging: {data.bev_charging}); excludes the SUT fabrication proxy.',
         'Embedded plastic/biomass credits are retained; avoided utility-water supply is counted once.',
         'Nine workbook indicators are reported; novel entities are not covered by the supplied method.',
         'Supplemental site quantities equal solved site batches times joint_planetary_boundary_batch_inventory.csv '
