@@ -16,3 +16,5 @@ Physical electricity demand comes from SuperPro. LCA supplies electricity enviro
 Update the relevant notes and the [change log](Change_log.md) when model inputs, methods or results change.
 
 See [Progress.md](Progress.md) for the validation performed on this layout.
+
+The [GitHub archive index](../06_Archive/README.md) links to the earlier branch snapshots.
