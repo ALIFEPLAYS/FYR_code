@@ -102,6 +102,14 @@
       "Other": 0.0,
       "Silicone": 0.0
     },
+    "recycling_residue_treatment": {
+      "enabled": true,
+      "activity_name": "market group for waste plastic, mixture",
+      "reference_product": "waste plastic, mixture",
+      "preferred_locations": ["RER"],
+      "description": "Untreated residue per kg incoming waste = 1 - R x r_in, where r_in is the waste-for-recycling input per kg recycled output of the ecoinvent 3.12 recycling activity (PP 1.2056, LDPE packaging 1.1810, mixed plastic 1.1408 kg/kg). The residue is treated with the same residue pathway the recycling activities use for their own losses. Recycler gate fee (per tonne route input) is assumed to cover residue disposal; the market group includes onward transport.",
+      "source": "4_Joint_MILP/with_PB/PB Analysis/v3_corrections/README.md (section 2)"
+    },
     "efw_electricity_kwh_per_kg": 0.6,
     "efw_heat_mj_per_kg": 0.4176,
     "autoclave_kwh_per_kg": 0.8,

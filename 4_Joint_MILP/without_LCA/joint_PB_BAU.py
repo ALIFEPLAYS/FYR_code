@@ -8,8 +8,8 @@ import pyomo.environ as pyo
 import testjoint_PB as joint
 
 
-def build_bau_model():
-    model, data = joint.build_joint_model()
+def build_bau_model(data=None):
+    model, data = joint.build_joint_model(data)
     block = model.is_block
     bau_transport = ("landfill_all", "diesel_articulated_hgv")
     for (_, _, route, mode), flow in block.x.items():

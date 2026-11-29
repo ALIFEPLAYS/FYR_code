@@ -16,4 +16,6 @@ The full calculation requires the configured local `bw_ecoinvent_3_12_cutoff` Br
 
 The functional unit is one 1,000 L single-use mAb batch. Positive factors are burdens and negative values are credits. The stage breakdown must not be added to net factors again. The inherited foreground validation identifies three unmapped SUT rows; complete inventory coverage is not established.
 
+Mechanical-recycling routes include a `recycling_residue_treatment` stage, controlled by `plastics.recycling_residue_treatment`, which treats the share of incoming waste not covered by the ecoinvent recycling dataset (1 − R × r_in). Set `--set plastics.recycling_residue_treatment.enabled=false` to reproduce the earlier master. Method and sources are in `4_Joint_MILP/with_PB/PB Analysis/v3_corrections/README.md`.
+
 Use `--settings`, `--superpro-workbook`, `--manufacturing-workbook` or `--set dotted.path=value` for explicit input changes. The sequential and joint models read this output by default; `IS_LCA_ROUTE_FACTOR_FILE` selects another permitted local workbook.
