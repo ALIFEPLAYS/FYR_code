@@ -15,7 +15,7 @@ CATS = ['Climate Change', 'Ocean Acidification', 'Change in Biosphere Integrity'
         'Atmospheric Aerosol Loading', 'Freshwater Use', 'Stratospheric Ozone Depletion', 'Land-system Change', 'Nitrogen Cycle']
 M = [('Planetary Boundaries', c) for c in CATS]
 REC = {'PP': ('8bd7b6b3', 0.8), 'LDPE': (None, 0.8), 'LLDPE': (None, 0.8), 'TPE': (None, 0.7)}
-st = pd.read_excel(REPO / '2_LCA/outputs/master_lca_route_factor_database_ecoinvent_3_12.xlsx', sheet_name='lca_stage_breakdown')
+st = pd.read_excel(REPO / '02_LCA/outputs/master_lca_route_factor_database_ecoinvent_3_12.xlsx', sheet_name='lca_stage_breakdown')
 g = st[(st.impact_category == 'gwp') & (st.pathway == 'mechanical_recycling_main_residual_incineration')]
 out = {}
 first = None
@@ -44,7 +44,7 @@ for amt, n, l in mix_tree:
 print('   treatment shares (2 levels):', {k: round(v, 4) for k, v in agg.items()})
 mg_pb = scores({mg: mg_sign})   # per kg residue treated (positive physical waste)
 # UK EfW sensitivity: per kg = EfW route (TPE) minus its virgin production (from PB workbook stage arithmetic)
-pb = pd.read_excel(REPO / '2a_PB-LCIA/PB_LCIA_perkg.xlsx', sheet_name='PB impacts').set_index(['Optimisation flow', 'Environmental pathway'])
+pb = pd.read_excel(REPO / '04_Planetary_Boundaries/PB_LCIA_perkg.xlsx', sheet_name='PB impacts').set_index(['Optimisation flow', 'Environmental pathway'])
 pu = bd.get_node(database=DB, code='c894ccbacdc341ba12f7b0fa220fa4fe')
 efw_uk = pb.loc[('sut_plastic__TPE', 'incineration_efw_heat_electricity'), CATS].to_numpy(float) - scores({pu: 1.0})
 print('residue factor per kg: market group RER', ' '.join(f'{x:.3e}' for x in mg_pb))
@@ -66,7 +66,7 @@ out['market_group'] = dict(name=mg['name'], location=mg['location'], code=mg['co
 out['uk_efw_per_kg'] = efw_uk.tolist()
 out['cats'] = CATS
 # network effect on the v2 cost-only design (t/yr recycled)
-co = next(r for r in json.loads((REPO / '4_Joint_MILP/with_PB/PB Analysis/v2/runs_v2.json').read_text())['runs'] if r['label'] == 'cost-only p=0.0')
+co = next(r for r in json.loads((REPO / '05_Joint_MILP/with_PB/PB Analysis/v2/runs_v2.json').read_text())['runs'] if r['label'] == 'cost-only p=0.0')
 rec_t = {p: sum(v for k, v in co['plastic_t'].items() if k.startswith(p + '|mechanical')) for p in ['LDPE', 'LLDPE', 'PP', 'TPE']}
 add_mg = sum(1000 * rec_t[p] * np.array(out[p]['residue_pb_market_group']) for p in rec_t)
 add_uk = sum(1000 * rec_t[p] * np.array(out[p]['residue_pb_uk_efw']) for p in rec_t)

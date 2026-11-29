@@ -24,12 +24,12 @@ import pb_analysis_v2 as v2  # noqa: E402
 
 joint = v2.joint
 # Shareable PB coefficient workbooks (characterised per-unit results; committed).
-PB_RESIDUE = REPO / '2a_PB-LCIA/PB_LCIA_perkg.xlsx'                           # corrected routes + BEV rows
+PB_RESIDUE = REPO / '04_Planetary_Boundaries/PB_LCIA_perkg.xlsx'                           # corrected routes + BEV rows
 PB_ORIG_ROUTES = HERE / 'inputs/PB_LCIA_perkg__original_routes_with_bev.xlsx'  # pre-residue routes + BEV rows
 # Licensed master route-factor workbooks (ecoinvent-derived; never committed). Regenerate them with
-# 2_LCA/run_lca_pipeline.py as described in README.md; the paths can be overridden with environment variables.
+# 02_LCA/run_lca_pipeline.py as described in README.md; the paths can be overridden with environment variables.
 MASTER_RESIDUE = Path(os.environ.get('PB_V3_MASTER_RESIDUE',
-                                     REPO / '2_LCA/outputs/master_lca_route_factor_database_ecoinvent_3_12.xlsx'))
+                                     REPO / '02_LCA/outputs/master_lca_route_factor_database_ecoinvent_3_12.xlsx'))
 MASTER_ORIG = Path(os.environ.get('PB_V3_MASTER_ORIGINAL',
                                   REPO / 'local_inputs/master_lca_route_factor_database_ecoinvent_3_12__original.xlsx'))
 
