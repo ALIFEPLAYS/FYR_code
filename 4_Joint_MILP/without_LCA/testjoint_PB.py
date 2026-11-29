@@ -60,11 +60,12 @@ def single_row(frame, mask, label):
     return rows.iloc[0]
 
 
-def load_joint_inputs():
+def load_joint_inputs(wind_premium=0.0):
     """Read physical quantities, eligibility and prices, without impact factors.
 
     There is no upstream solution CSV dependency and no imported site/batch
     pattern. The route workbook supplies physical per-batch inventories only.
+    wind_premium p sets the wind price to (1 + p) x grid price (p = 0: parity).
     """
     # Input validation and site mapping: read source tables and match site IDs
     # to Oxford, Cambridge and Slough. Site openings are decided by the model.
@@ -180,8 +181,12 @@ def load_joint_inputs():
         recycling = entry['mechanical_recycling_main_residual_incineration']
         distance[j, 'mechanical_recycling_polyolefins'] = float(recycling['polyolefins']['distance_km'])
         distance[j, 'mechanical_recycling_tpe_tubing'] = float(recycling['tpe_tubing']['distance_km'])
-    renewable = params['industrial_renewable_electricity_cost']
-    electricity_cost = {'grid': grid_cost, 'wind': float(renewable.get('central_value', renewable.get('value')))}
+    # Wind price is a parameter relative to grid: price_wind = (1 + p) x price_grid.
+    require(math.isfinite(wind_premium) and wind_premium > -1, 'Wind premium must be > -1.')
+    electricity_cost = {'grid': grid_cost, 'wind': (1.0 + float(wind_premium)) * grid_cost}
+    # Negligible tie-break penalty on grid electricity (as in testjoint.py) so wind is
+    # selected when grid and wind are equally priced. Not a real cost; excluded from reported costs.
+    grid_tiebreak_gbp_per_kwh = 1e-4
     wwt = params['onsite_wastewater_treatment_facility']
 
     # Replace the embedded manufacturing electricity bill with the optimised
@@ -201,6 +206,9 @@ def load_joint_inputs():
         polymer_kg=polymer_kg, recovery_yield=yields, residual_fraction=residual,
         route_cost=net_route_cost, payload=payload, transport_cost=transport_cost,
         distance=distance, electricity=electricity, electricity_cost=electricity_cost,
+        wind_premium=float(wind_premium), grid_tiebreak_gbp_per_kwh=grid_tiebreak_gbp_per_kwh,
+        bev_kwh_per_vehicle_km=float(params['road_transport_modes'].get(
+            'battery_electric_articulated_hgv', {}).get('energy_consumption_kwh_per_vehicle_km', math.nan)),
         wastewater=wastewater, utility_water=utility_water, recovery=eta,
         biomass=biomass, biomass_routes=['ad_gas_supply', 'ad_external_steam'],
         biomass_collection=float(params['external_biomass_ad_collection']['annual_collection_cost_gbp_per_active_site_year']),
@@ -1259,7 +1267,11 @@ def build_joint_model(data=None, supply_data=None):
     model.total_cost_gbp = pyo.Expression(expr=model.supply_cost_gbp + model.is_cost_gbp)
     model.shortage_penalty_gbp = pyo.Expression(expr=
         data.usd_to_gbp * 1e12 * sum(model.Slack[key] for key in model.Slack))
-    model.joint_objective = pyo.Objective(expr=model.total_cost_gbp + model.shortage_penalty_gbp, sense=pyo.minimize)
+    # Solver-only tie-break (see grid_tiebreak_gbp_per_kwh); kept out of total_cost_gbp.
+    model.tiebreak_penalty_gbp = pyo.Expression(expr=
+        data.grid_tiebreak_gbp_per_kwh * sum(is_block.E[j, 'grid'] for j in data.sites))
+    model.joint_objective = pyo.Objective(expr=model.total_cost_gbp + model.shortage_penalty_gbp
+        + model.tiebreak_penalty_gbp, sense=pyo.minimize)
     return model, data
 
 
@@ -1357,7 +1369,8 @@ def solve_joint_model(model, output_dir=RESULT_DIR, gams_executable=None):
     return statuses
 
 
-def calculate_planetary_boundary_impacts(model, data, batch_inventory=None, *, as_expressions=False):
+def calculate_planetary_boundary_impacts(model, data, batch_inventory=None, *, as_expressions=False,
+                                         verify_source_sha=True):
     """Score annual activity, or return the same totals as linear Pyomo expressions.
 
     Raw totals retain the PB method units. Fractions divide each total by
@@ -1369,7 +1382,9 @@ def calculate_planetary_boundary_impacts(model, data, batch_inventory=None, *, a
     factors = pd.read_excel(PB_FACTOR_FILE, sheet_name='PB impacts')
     notes = pd.read_excel(PB_FACTOR_FILE, sheet_name='Method notes').set_index('Item')['Details']
     # A different inventory could change quantities, credits and route scope.
-    require(notes.get('Source SHA256') == hashlib.sha256(INPUT_FILES['lca'].read_bytes()).hexdigest(),
+    # verify_source_sha=False is only for callers that reconcile the per-batch
+    # quantities against the factor workbook themselves (see PB Analysis/v2).
+    require(not verify_source_sha or notes.get('Source SHA256') == hashlib.sha256(INPUT_FILES['lca'].read_bytes()).hexdigest(),
             'PB coefficients do not match the physical route workbook. Regenerate PB_LCIA_perkg.xlsx.')
     inventory = pd.read_excel(INPUT_FILES['lca'], sheet_name='route_factor_matrix')
     budgets = pd.read_excel(PB_BUDGET_FILE, sheet_name='PB budgets', header=6,
@@ -1481,6 +1496,26 @@ def calculate_planetary_boundary_impacts(model, data, batch_inventory=None, *, a
                 steam_proxy_kg += pyo.value(quantity)
             add(j, route + ('_AD_proxy' if route == 'ad_external_steam' else ''),
                 'residual_biomass', 'ad_biomethane_digestate', quantity, 'kg')
+        # Plastic-waste transport: round-trip vehicle-km, 2 * d_jr * n_jrl.
+        # Diesel uses the PB workbook's per-vehicle-km HGV factor. No PB factor
+        # exists for a battery-electric HGV; it is scored as its traction
+        # electricity (kWh/vehicle-km from the parameters) at the onshore-wind
+        # factor, the same proxy as the workbook's 'Fixed choice impacts' sheet.
+        for r in block.ROUTES:
+            for l in data.modes:
+                vkm = 2.0 * data.distance[j, r] * block.n[j, r, l]
+                if l == 'diesel_articulated_hgv':
+                    add(j, f'transport_{r}_{l}', 'diesel_articulated_hgv',
+                        'transport, freight, lorry, >32 metric ton, diesel, EURO 6', vkm,
+                        'vehicle-km', supplemental=True)
+                elif l == 'battery_electric_articulated_hgv':
+                    require(math.isfinite(data.bev_kwh_per_vehicle_km) and data.bev_kwh_per_vehicle_km > 0,
+                            'Missing battery-electric HGV energy use.')
+                    add(j, f'transport_{r}_{l}_wind_kwh_proxy', 'manufacturing__electricity',
+                        'electricity_renewable_onshore_wind', data.bev_kwh_per_vehicle_km * vkm,
+                        'kilowatt hour')
+                else:
+                    raise ValueError(f'No PB transport factor mapping for vehicle mode {l}.')
 
     if as_expressions:
         return totals
@@ -1497,7 +1532,8 @@ def calculate_planetary_boundary_impacts(model, data, batch_inventory=None, *, a
          'Reporting only: no PB objective terms, constraints or changes to the solved decisions.'),
         'Raw impacts cover annual activity in the displayed method units; fractions are ratios (1 = 100%).',
         'Network budgets are the four fixed alternative allocation scenarios saved in the workbook.',
-        'Scope: supplied PB route inventories; excludes transport and the SUT fabrication proxy (no PB coefficients).',
+        'Scope: supplied PB route inventories plus plastic-waste transport (round trips; diesel HGV factor, '
+        'battery-electric HGV as onshore-wind traction kWh proxy); excludes the SUT fabrication proxy.',
         'Embedded plastic/biomass credits are retained; avoided utility-water supply is counted once.',
         'Nine workbook indicators are reported; novel entities are not covered by the supplied method.',
         'Supplemental site quantities equal solved site batches times joint_planetary_boundary_batch_inventory.csv '
@@ -1517,7 +1553,8 @@ def calculate_planetary_boundary_impacts(model, data, batch_inventory=None, *, a
 def write_planetary_boundary_results(model, data, output_dir, pb_quantity_inputs=None):
     """Print raw impacts and SOS fractions, and save their auditable breakdown."""
     inventory = extract_batch_inventory(SUPERPRO_REPORT_DIR, pb_quantity_inputs)
-    summary, detail, scope_notes = calculate_planetary_boundary_impacts(model, data, inventory)
+    summary, detail, scope_notes = calculate_planetary_boundary_impacts(
+        model, data, inventory, verify_source_sha=getattr(data, 'verify_source_sha', True))
     inventory.to_csv(output_dir / 'joint_planetary_boundary_batch_inventory.csv', index=False)
     summary.to_csv(output_dir / 'joint_planetary_boundary_impacts.csv', index=False)
     detail.to_csv(output_dir / 'joint_planetary_boundary_contributions.csv', index=False)
@@ -1565,7 +1602,8 @@ def write_joint_results(model, data, output_dir=RESULT_DIR, pb_quantity_inputs=N
     costs = {name: pyo.value(getattr(model, name)) for name in [
         'supply_original_cost_gbp', 'embedded_electricity_deduction_gbp', 'supply_cost_gbp',
         'is_plastics_cost', 'is_transport_cost', 'is_electricity_cost',
-        'is_water_cost', 'is_biomass_cost', 'is_cost_gbp', 'total_cost_gbp', 'shortage_penalty_gbp']}
+        'is_water_cost', 'is_biomass_cost', 'is_cost_gbp', 'total_cost_gbp', 'shortage_penalty_gbp',
+        'tiebreak_penalty_gbp']}
     pd.DataFrame([{'metric': key, 'GBP_per_year': value} for key, value in costs.items()]).to_csv(
         output_dir / 'joint_cost_summary.csv', index=False)
     # Attribute costs within the single joint solve. Electricity is assigned
