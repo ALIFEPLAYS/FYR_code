@@ -25,7 +25,7 @@ import pyomo.environ as pyo
 CODE_DIR = Path(__file__).resolve().parent
 PROJECT_ROOT = CODE_DIR.parent
 REPO_ROOT = PROJECT_ROOT.parent
-SEQUENTIAL_DIR = REPO_ROOT / '3_Sequential_Supply_Chain_MILP'
+SEQUENTIAL_DIR = REPO_ROOT / '03_Sequential_Modelling'
 PARAMETER_DIR = SEQUENTIAL_DIR / 'parameters'
 RESULT_DIR = CODE_DIR / 'results'
 GAMS_SOLVER = os.environ.get('IS_GAMS_SOLVER', 'cplex').strip().lower()
@@ -33,9 +33,9 @@ MIP_REL_GAP = 1e-9
 INPUT_FILES = {
     'eligibility': SEQUENTIAL_DIR / 'MILP/inputs/polymer_route_eligibility_20260722.xlsx',
     'lca': Path(os.environ.get('IS_LCA_ROUTE_FACTOR_FILE', str(
-        REPO_ROOT / '2_LCA/outputs/master_lca_route_factor_database_ecoinvent_3_12.xlsx'))),
+        REPO_ROOT / '02_LCA/outputs/master_lca_route_factor_database_ecoinvent_3_12.xlsx'))),
     'params': PARAMETER_DIR / 'MILP_central_params.json',
-    'itemised_costs': REPO_ROOT / '1_SuperPro_Results/data/processed/itemised_costs_20261110.csv',
+    'itemised_costs': REPO_ROOT / '01_SuperPro/data/processed/itemised_costs_20261110.csv',
 }
 
 

@@ -3027,7 +3027,7 @@ def write_outputs(analysis: LocalBoundaryAnalysis, result_dir: Path, master_path
 
 
 def find_lca_settings() -> Optional[Path]:
-    lca_parameters = PROJECT_ROOT.parent.parent / '2_LCA' / 'parameters'
+    lca_parameters = PROJECT_ROOT.parent.parent / '02_LCA' / 'parameters'
     candidates = [
         lca_parameters / "lca_parameters.json",
         SCRIPT_DIR / "sensitivity_parameters.json",

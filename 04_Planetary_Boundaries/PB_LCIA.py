@@ -2,7 +2,7 @@
 
 Run: python PB_LCIA.py
 Requires the same Python/Brightway/pbaesa environment as hh.py. The default
-source is ../2_LCA/outputs/master_lca_route_factor_database_ecoinvent_3_12.xlsx.
+source is ../02_LCA/outputs/master_lca_route_factor_database_ecoinvent_3_12.xlsx.
 Output: PB_LCIA_perkg.xlsx beside this script (native route units are retained).
 
 The master export omits activity demand quantities. Recover each single-activity
@@ -36,7 +36,7 @@ from hh import PB_CATEGORIES, prepare_pb_project, select_database
 
 
 HERE = Path(__file__).resolve().parent
-DEFAULT_SOURCE = HERE.parent / '2_LCA/outputs/master_lca_route_factor_database_ecoinvent_3_12.xlsx'
+DEFAULT_SOURCE = HERE.parent / '02_LCA/outputs/master_lca_route_factor_database_ecoinvent_3_12.xlsx'
 ROUTE_FIELDS = ('source_module', 'stream_category', 'optimisation_flow',
                 'material_or_service', 'pathway', 'optimisation_quantity_unit')
 STAGE_FIELDS = ROUTE_FIELDS + ('life_cycle_stage', 'eol_sink', 'database', 'code')
