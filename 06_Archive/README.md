@@ -15,3 +15,5 @@ These annotated tags preserve the old branch tips and all commits reachable from
 The eight-folder layout is on the default branch, `main`. The branch `codex/eight-folder-layout` preserves a separate preview based on PB corrections, and `pb-v3-hgv-recycling` is still used by [pull request #1](https://github.com/ALIFEPLAYS/FYR_code/pull/1). The six older topic branches still exist. Use the snapshot links to review an older implementation without merging it into the current source tree.
 
 The on-branch archive keeps the [legacy PB-LCIA implementation](PB_LCIA_legacy/), [original source manifest](SOURCE_MANIFEST.json). Older PB analysis scripts, fixtures and result workbooks used by the collaboration workflows stay together under [05_Joint_MILP](../05_Joint_MILP/with_PB/PB%20Analysis/). The tags preserve their original locations.
+
+The [joint MILP with LCA](Joint_MILP_with_LCA/README.md) retains the carbon-valuation model, allocation checker and results manual. It shares the existing upstream model and LCA inputs.

@@ -5,11 +5,11 @@
 Run from the project root with its virtual environment and existing input workbooks, including the local ecoinvent 3.12 route-factor workbook.
 
 ```sh
-.venv/bin/python -B 4_Joint_MILP/with_LCA/run_joint_milp.py
-.venv/bin/python -B 4_Joint_MILP/with_LCA/check_allocations.py
+.venv/bin/python -B 06_Archive/Joint_MILP_with_LCA/run_joint_milp.py
+.venv/bin/python -B 06_Archive/Joint_MILP_with_LCA/check_allocations.py
 ```
 
-The first command solves the original two stages and the fully integrated model in memory. It writes comparison, site, manufacturing line, polymer, route and validation files under `4_Joint_MILP/with_LCA/results`. The second command independently enumerates the annual batch allocations and writes `allocation_check.json`. Run both commands when inputs change.
+The first command solves the original two stages and the fully integrated model in memory. It writes comparison, site, manufacturing line, polymer, route and validation files under `06_Archive/Joint_MILP_with_LCA/results`. The second command independently enumerates the annual batch allocations and writes `allocation_check.json`. Run both commands when inputs change.
 
 ## Construction
 

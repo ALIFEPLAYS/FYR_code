@@ -7,10 +7,10 @@ The upstream and IS implementations are shared from section 3, foreground inputs
 From the repository root, with the shared environment and permitted route-factor workbook available:
 
 ```sh
-.venv/bin/python -B 4_Joint_MILP/with_LCA/run_joint_milp.py
-.venv/bin/python -B 4_Joint_MILP/with_LCA/check_allocations.py
+.venv/bin/python -B 06_Archive/Joint_MILP_with_LCA/run_joint_milp.py
+.venv/bin/python -B 06_Archive/Joint_MILP_with_LCA/check_allocations.py
 ```
 
-Run the checker after a successful solve with the same inputs. Results are written to `4_Joint_MILP/with_LCA/results/` and stay local. `IS_LCA_ROUTE_FACTOR_FILE` can select another permitted route workbook.
+Run the checker after a successful solve with the same inputs. Results are written to `06_Archive/Joint_MILP_with_LCA/results/` and stay local. `IS_LCA_ROUTE_FACTOR_FILE` can select another permitted route workbook.
 
 [Model details](MODEL_DETAILS.md) cover the equations and accounting. The [results manual](RESULTS_MANUAL.md) describes the previously verified local results; its linked generated files appear after a successful run.
