@@ -166,7 +166,7 @@ def validate_scientific_settings(settings: dict[str, Any]) -> None:
 
 
 def load_settings(project_root: Path, settings_path: Path | None = None) -> dict[str, Any]:
-    path = Path(settings_path) if settings_path else Path(project_root).parent / "parameters" / "lca_parameters.json"
+    path = Path(settings_path) if settings_path else Path(project_root) / "lca_parameters.json"
     with path.open("r", encoding="utf-8") as handle:
         settings = json.load(handle)
     validate_scientific_settings(settings)

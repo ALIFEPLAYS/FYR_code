@@ -35,3 +35,9 @@ The benchmark reruns Cian's two-stage *code* with the current workbooks and pric
 Validation checks optimal termination, constraint residuals, variable bounds, integer decisions, common site totals, product deliveries, zero shortfall, objective reconciliation and the solver's global bound. The fixed two-stage plan must reproduce its separately computed objective to the penny in the joint equations. `is_breakdown.csv` independently reconciles the IS cost, GWP and water components. The validation JSON identifies the inputs by SHA-256.
 
 The second script uses the upstream model to establish each site's maximum. For every possible batch split it solves the original IS matrix with that split imposed. With fixed production, assigned lines, customer demand and one storage node, only factory-to-storage freight varies on the upstream side. The checker recovers the per-batch freight rates from the original upstream solve and compares the exhaustive minimum with the full joint solution. These are numerical checks of the model, not evidence of actual plant or recycler performance.
+
+## Collaboration PB cases and power scenarios
+
+`Collaboration` holds the linked Git worktree on `pb-v3-hgv-recycling`. Its original internal structure and data pins are retained. See the [PB v2 handoff](../07_MD/PB_Reviews/PB_analysis_v2_handoff.md) for the four preserved run families (BAU, cost-only, Method A and Method B) and the [PB v4 review](../07_MD/PB_Reviews/PB_v4_HGV_recycling_TPE.md) for corrected scenarios. Results and run scripts are under `Collaboration/4_Joint_MILP/with_PB/PB Analysis`. The original v2 collaboration checkout is under `06_Archive/Collaboration_v2`.
+
+`electricity_scenarios` holds the prospective electricity-price inputs and configuration. The mainline central MILPs share the tariffs in `03_Sequential_Modelling/parameters/MILP_central_params.json`. Physical demand and electricity inventory sources remain in the upstream modules.

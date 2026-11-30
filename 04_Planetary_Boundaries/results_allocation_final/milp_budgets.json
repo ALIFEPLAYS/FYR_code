@@ -1,0 +1,101 @@
+{
+ "description": "Annual PB budgets for the saved UK mAb network (4,003.65 kg/yr bulk drug substance), native PBAESA control-variable units, 2022. Use as fixed parameters: never as decision variables.",
+ "default_method": "total_gva",
+ "value_basis": "cost",
+ "status": "exploratory fixed-budget scenario",
+ "reference": {
+  "annual_mass_kg": 4003.65,
+  "product_gate": "Bulk mAb drug substance",
+  "numerator": "Partial characterised two-stage inventory",
+  "input_origin": "sector_average",
+  "population_case": "hartmann_reference",
+  "output_value_note": "SuperPro full unit production cost (USD2019 92.10/g), GDP-deflated. Zero-margin output-value proxy. REFERENCE."
+ },
+ "formula": "budget_c = SOS_c x AF x (V_net / x_GB,Chemicals nec)",
+ "units": {
+  "Climate Change": "Energy imbalance at top-of-atmosphere [W/m\u00b2]",
+  "Change in Biosphere Integrity": "Biodiversity Intactness Index [%]",
+  "Ocean Acidification": "Aragonite saturation state [\u03a9\u2090\u1d63\u2090]",
+  "Stratospheric Ozone Depletion": "Stratospheric ozone concentration [DU]",
+  "Phosphorus Cycle": "P-flow from freshwater systems into the ocean [Tg P/year]",
+  "Nitrogen Cycle": "Industrial and intentional biological fixation of N [Tg N/year]",
+  "Freshwater Use": "Consumptive bluewater use [km\u00b3/year]",
+  "Atmospheric Aerosol Loading": "Aerosol optical depth (AOD) [-]",
+  "Land-system Change": "Land available for anthropogenic occupation [millon km\u00b2]"
+ },
+ "global_sos": {
+  "Climate Change": 1.0,
+  "Change in Biosphere Integrity": 10.0,
+  "Ocean Acidification": 0.688,
+  "Stratospheric Ozone Depletion": 14.5,
+  "Phosphorus Cycle": 10.0,
+  "Nitrogen Cycle": 62.0,
+  "Freshwater Use": 4000.0,
+  "Atmospheric Aerosol Loading": 0.11,
+  "Land-system Change": 85.1
+ },
+ "methods": {
+  "total_gva": {
+   "label": "Total GVA (Hartmann Eq. 7)",
+   "role": "primary",
+   "geography": "equal per capita",
+   "value_perspective": "total GVA, Eq. 7",
+   "sector_factor": 0.00019729321876321525,
+   "network_share": 0.0084565781461587,
+   "sos_fraction": 1.6684255221783138e-06,
+   "budgets": {
+    "Climate Change": 1.6684255221783138e-06,
+    "Change in Biosphere Integrity": 1.668425522178314e-05,
+    "Ocean Acidification": 1.14787675925868e-06,
+    "Stratospheric Ozone Depletion": 2.419217007158555e-05,
+    "Phosphorus Cycle": 1.668425522178314e-05,
+    "Nitrogen Cycle": 0.00010344238237505545,
+    "Freshwater Use": 0.006673702088713256,
+    "Atmospheric Aerosol Loading": 1.8352680743961453e-07,
+    "Land-system Change": 0.0001419830119373745
+   }
+  }
+ },
+ "sensitivity_sos_fractions": {
+  "total_gva": {
+   "cost|sector_average": 1.6684255221783138e-06,
+   "cost|network_costs": 1.4035166703189436e-06,
+   "cost|network_costs_high_income_suppliers": 1.1601462582798898e-06,
+   "cost|network_costs_all_purchases_imported": 1.750877704326927e-06,
+   "cost|domestic_only": 1.1710292632977205e-06,
+   "cost|full_supply_chain": 1.857272187621159e-06,
+   "cost_no_inflation|sector_average": 1.4934802411552012e-06,
+   "cost_no_inflation|network_costs": 1.2563488075371557e-06,
+   "cost_no_inflation|network_costs_high_income_suppliers": 1.0384973680629035e-06,
+   "cost_no_inflation|network_costs_all_purchases_imported": 1.5672867750652732e-06,
+   "cost_no_inflation|domestic_only": 1.0482392191329482e-06,
+   "cost_no_inflation|full_supply_chain": 1.6625251039301983e-06,
+   "cost_plus_margin_SIC21.1|sector_average": 1.9538503842369177e-06,
+   "cost_plus_margin_SIC21.1|network_costs": 1.6436224147454074e-06,
+   "cost_plus_margin_SIC21.1|network_costs_high_income_suppliers": 1.3586175603162016e-06,
+   "cost_plus_margin_SIC21.1|network_costs_all_purchases_imported": 2.050408022339881e-06,
+   "cost_plus_margin_SIC21.1|domestic_only": 1.3713623686717932e-06,
+   "cost_plus_margin_SIC21.1|full_supply_chain": 2.1750038759166795e-06,
+   "cost_ppi_C211|sector_average": 1.5281478419248205e-06,
+   "cost_ppi_C211|network_costs": 1.285511964629476e-06,
+   "cost_ppi_C211|network_costs_high_income_suppliers": 1.0626036208034535e-06,
+   "cost_ppi_C211|network_costs_all_purchases_imported": 1.6036676194261198e-06,
+   "cost_ppi_C211|domestic_only": 1.0725716058351988e-06,
+   "cost_ppi_C211|full_supply_chain": 1.7011166801588473e-06,
+   "cost_ppi_C212|sector_average": 1.456788733865674e-06,
+   "cost_ppi_C212|network_costs": 1.2254830952500737e-06,
+   "cost_ppi_C212|network_costs_high_income_suppliers": 1.012983783952168e-06,
+   "cost_ppi_C212|network_costs_all_purchases_imported": 1.5287820044312768e-06,
+   "cost_ppi_C212|domestic_only": 1.0224862992816384e-06,
+   "cost_ppi_C212|full_supply_chain": 1.6216805381375548e-06,
+   "cost_plus_margin_SIC21|sector_average": 2.10216232536272e-06,
+   "cost_plus_margin_SIC21|network_costs": 1.768385719436198e-06,
+   "cost_plus_margin_SIC21|network_costs_high_income_suppliers": 1.4617468527347677e-06,
+   "cost_plus_margin_SIC21|network_costs_all_purchases_imported": 2.206049414509175e-06,
+   "cost_plus_margin_SIC21|domestic_only": 1.4754590879116472e-06,
+   "cost_plus_margin_SIC21|full_supply_chain": 2.3401030305888167e-06
+  }
+ },
+ "sensitivity_note": "Each sensitivity is the global SOS vector times the listed fraction (key = value_basis|input_origin). Run MILP sensitivities by rescaling, not by letting the solver choose a variant.",
+ "archived_methods": "ability to pay and total FCE variants: archive/allocation_multimethod_20261124/"
+}

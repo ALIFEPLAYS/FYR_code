@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-19",
+  "compatibility_links_checked": 18,
+  "python_files_parsed": 77,
+  "imports_checked": [
+    "LCA.lca_pipeline.config",
+    "LCA.lca_pipeline.input_data",
+    "mAb_SupplyChain_model.mAb_SupplyChain_v1",
+    "MILP.code.run_master_MILP",
+    "Joint_MILP.run_joint_milp",
+    "PB.core",
+    "PB.network",
+    "PB.improvements"
+  ],
+  "default_input_paths": {
+    "superpro_workbook": "01_SuperPro/data/processed/SP_master_dataset.xlsx",
+    "manufacturing_workbook": "01_SuperPro/data/processed/manufacturing_footprint_inputs_and_costs_20260703.xlsx"
+  },
+  "scientific_parameters_unchanged_except_input_paths": true,
+  "moved_artifacts_hash_preserved": 29,
+  "helpers_updated_for_new_locations": [
+    "07_PB/exports/fyr_economic_allocation_20261116/verify_saved.py",
+    "07_PB/exports/pb_comparison_20261116/prepare_data.py",
+    "07_PB/exports/pb_comparison_20261116/validate.py",
+    "07_PB/tools/inspect_improvement.py",
+    "07_PB/tools/inspect_snapshot.py"
+  ],
+  "model_sources_identical_to_HEAD": [
+    "03_mAb_Supply_Chain/mAb_SupplyChain_v1.py",
+    "04_Industrial_Symbiosis_MILP/code/run_master_MILP.py",
+    "05_Joint_MILP/run_joint_milp.py"
+  ],
+  "full_lca_or_milp_executed": false
+}

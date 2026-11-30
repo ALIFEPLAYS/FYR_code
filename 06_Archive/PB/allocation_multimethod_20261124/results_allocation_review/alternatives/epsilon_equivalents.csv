@@ -1,0 +1,83 @@
+method_id,category,epsilon_on_reference_utilisation
+A_published,Climate Change,2.109253113109181
+A_published,Change in Biosphere Integrity,2.109253113109181
+A_published,Ocean Acidification,2.109253113109181
+A_published,Stratospheric Ozone Depletion,2.109253113109181
+A_published,Phosphorus Cycle,2.109253113109181
+A_published,Nitrogen Cycle,2.109253113109181
+A_published,Freshwater Use,2.109253113109181
+A_published,Atmospheric Aerosol Loading,2.109253113109181
+A_published,Land-system Change,2.109253113109181
+A_eq7,Climate Change,1.0
+A_eq7,Change in Biosphere Integrity,1.0
+A_eq7,Ocean Acidification,1.0
+A_eq7,Stratospheric Ozone Depletion,1.0
+A_eq7,Phosphorus Cycle,1.0
+A_eq7,Nitrogen Cycle,1.0
+A_eq7,Freshwater Use,1.0
+A_eq7,Atmospheric Aerosol Loading,1.0
+A_eq7,Land-system Change,1.0
+A_eq7_price200,Climate Change,2.1715993460011407
+A_eq7_price200,Change in Biosphere Integrity,2.1715993460011407
+A_eq7_price200,Ocean Acidification,2.1715993460011407
+A_eq7_price200,Stratospheric Ozone Depletion,2.1715993460011407
+A_eq7_price200,Phosphorus Cycle,2.1715993460011407
+A_eq7_price200,Nitrogen Cycle,2.1715993460011407
+A_eq7_price200,Freshwater Use,2.1715993460011407
+A_eq7_price200,Atmospheric Aerosol Loading,2.1715993460011407
+A_eq7_price200,Land-system Change,2.1715993460011407
+B_alt,Climate Change,3.017296491186591
+B_alt,Change in Biosphere Integrity,3.017296491186591
+B_alt,Ocean Acidification,3.017296491186591
+B_alt,Stratospheric Ozone Depletion,3.017296491186591
+B_alt,Phosphorus Cycle,3.017296491186591
+B_alt,Nitrogen Cycle,3.017296491186591
+B_alt,Freshwater Use,3.017296491186591
+B_alt,Atmospheric Aerosol Loading,3.017296491186591
+B_alt,Land-system Change,3.017296491186591
+GVA1_valuechain,Climate Change,1.0
+GVA1_valuechain,Change in Biosphere Integrity,1.0
+GVA1_valuechain,Ocean Acidification,1.0
+GVA1_valuechain,Stratospheric Ozone Depletion,1.0
+GVA1_valuechain,Phosphorus Cycle,1.0
+GVA1_valuechain,Nitrogen Cycle,1.0
+GVA1_valuechain,Freshwater Use,1.0
+GVA1_valuechain,Atmospheric Aerosol Loading,1.0
+GVA1_valuechain,Land-system Change,1.0
+GVA2_direct_low,Climate Change,0.40325265555242384
+GVA2_direct_low,Change in Biosphere Integrity,0.40325265555242384
+GVA2_direct_low,Ocean Acidification,0.40325265555242384
+GVA2_direct_low,Stratospheric Ozone Depletion,0.40325265555242384
+GVA2_direct_low,Phosphorus Cycle,0.40325265555242384
+GVA2_direct_low,Nitrogen Cycle,0.40325265555242384
+GVA2_direct_low,Freshwater Use,0.40325265555242384
+GVA2_direct_low,Atmospheric Aerosol Loading,0.40325265555242384
+GVA2_direct_low,Land-system Change,0.40325265555242384
+GVA2_direct_high,Climate Change,1.8749080816205113
+GVA2_direct_high,Change in Biosphere Integrity,1.8749080816205113
+GVA2_direct_high,Ocean Acidification,1.8749080816205113
+GVA2_direct_high,Stratospheric Ozone Depletion,1.8749080816205113
+GVA2_direct_high,Phosphorus Cycle,1.8749080816205113
+GVA2_direct_high,Nitrogen Cycle,1.8749080816205113
+GVA2_direct_high,Freshwater Use,1.8749080816205113
+GVA2_direct_high,Atmospheric Aerosol Loading,1.8749080816205113
+GVA2_direct_high,Land-system Change,1.8749080816205113
+AtP_gva,Climate Change,0.43843378459679033
+AtP_gva,Change in Biosphere Integrity,0.43843378459679033
+AtP_gva,Ocean Acidification,0.43843378459679033
+AtP_gva,Stratospheric Ozone Depletion,0.43843378459679033
+AtP_gva,Phosphorus Cycle,0.43843378459679033
+AtP_gva,Nitrogen Cycle,0.43843378459679033
+AtP_gva,Freshwater Use,0.43843378459679033
+AtP_gva,Atmospheric Aerosol Loading,0.43843378459679033
+AtP_gva,Land-system Change,0.43843378459679033
+AtP_fce,Climate Change,2.2237555686715567
+AtP_fce,Change in Biosphere Integrity,2.2237555686715567
+AtP_fce,Ocean Acidification,2.2237555686715567
+AtP_fce,Stratospheric Ozone Depletion,2.2237555686715567
+AtP_fce,Phosphorus Cycle,2.2237555686715567
+AtP_fce,Nitrogen Cycle,2.2237555686715567
+AtP_fce,Freshwater Use,2.2237555686715567
+AtP_fce,Atmospheric Aerosol Loading,2.2237555686715567
+AtP_fce,Land-system Change,2.2237555686715567
+GF_climate,Climate Change,1.0909747885345018

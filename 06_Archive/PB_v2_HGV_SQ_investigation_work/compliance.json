@@ -1,0 +1,74 @@
+{
+ "bound": {
+  "Land-system Change": {
+   "fixed": 1.7283801831878337e-08,
+   "electricity": 8.166030054423408e-08,
+   "plastics": 2.3396309003489427e-08,
+   "water": 4.5855560903622324e-11,
+   "biomass": -5.969049259970732e-12,
+   "total": 1.2238029789124553e-07,
+   "T": 1.0624301301920456,
+   "best_routes": {
+    "EVOH": "incineration_efw_heat_electricity",
+    "LDPE": "mechanical_recycling_polyolefins",
+    "LLDPE": "mechanical_recycling_polyolefins",
+    "Other": "incineration_efw_heat_electricity",
+    "PP": "mechanical_recycling_polyolefins",
+    "TPE": "mechanical_recycling_tpe_tubing"
+   },
+   "per_batch": 1.4213739592479156e-10
+  },
+  "Nitrogen Cycle": {
+   "fixed": 9.930181381914398e-09,
+   "electricity": 3.69998448849024e-08,
+   "plastics": 3.356354662179852e-08,
+   "water": 2.3041288216220714e-11,
+   "biomass": -6.409702688016339e-12,
+   "total": 8.051020447414352e-08,
+   "T": 1.0168100077614104,
+   "best_routes": {
+    "EVOH": "incineration_efw_heat_electricity",
+    "LDPE": "mechanical_recycling_polyolefins",
+    "LLDPE": "mechanical_recycling_polyolefins",
+    "Other": "incineration_efw_heat_electricity",
+    "PP": "mechanical_recycling_polyolefins",
+    "TPE": "mechanical_recycling_tpe_tubing"
+   },
+   "per_batch": 9.350778684569515e-11
+  }
+ },
+ "excess_B2": {
+  "Land-system Change": 7.235707876173285e-09,
+  "Nitrogen Cycle": 1.3700351152496847e-09
+ },
+ "E_wind": 63099167.72727272,
+ "Iw": {
+  "Land-system Change": 8.166030054423408e-08,
+  "Nitrogen Cycle": 3.69998448849024e-08
+ },
+ "totals": {
+  "Land-system Change": {
+   "B2 SQ p=0": 1.2242473952489355e-07,
+   "B2 SQ p=0.05": 1.224258415634442e-07,
+   "BAU": 1.8849533138996585e-07,
+   "cost-only p=0": 1.2446547863745917e-07
+  },
+  "Nitrogen Cycle": {
+   "B2 SQ p=0": 8.054923659792712e-08,
+   "B2 SQ p=0.05": 8.055357677967914e-08,
+   "BAU": 2.1071960890584944e-07,
+   "cost-only p=0": 8.094636500087748e-08
+  }
+ },
+ "BSQ": {
+  "Climate Change": 1.5603924164984826e-06,
+  "Ocean Acidification": 1.0293386032627435e-06,
+  "Change in Biosphere Integrity": 2.6048563343201747e-06,
+  "Phosphorus Cycle": 6.9795267643761605e-06,
+  "Nitrogen Cycle": 7.917920148267744e-08,
+  "Atmospheric Aerosol Loading": 2.2295075688460975e-07,
+  "Freshwater Use": 0.000343932230053672,
+  "Stratospheric Ozone Depletion": 3.6969308110878675e-07,
+  "Land-system Change": 1.1518903164872027e-07
+ }
+}

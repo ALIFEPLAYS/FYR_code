@@ -1,0 +1,3 @@
+extreme,method,value_basis,input_origin,weight_case,inventory_case,budget_W_m2,impact_W_m2,climate_pct
+min,total_gva,cost_plus_margin_SIC21,full_supply_chain,hartmann_reference,reference,2.3401030305888167e-06,6.595564987572855e-07,28.18493417323287
+max,total_gva,cost_ppi_C212,network_costs_high_income_suppliers,worldbank_hartmann,reference,1.0063070558186528e-06,6.595564987572855e-07,65.54227111333547

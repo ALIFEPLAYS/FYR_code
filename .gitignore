@@ -44,10 +44,27 @@ SuperPro_Reports_Data_Extraction/plastic_composition/superpro_output_waste_lca_d
 /03_mAb_Supply_Chain/*.pdf
 /01_SuperPro/data/interim/superpro_brightway_overall_inventory_review.xlsx
 # Retain a visible logs folder in fresh checkouts without uploading logs.
-/10_Run_Logs/*
-!/10_Run_Logs/README.md
-
-# Re-include the log directory itself so its placeholder can be tracked.
 !/10_Run_Logs/
 /10_Run_Logs/*
 !/10_Run_Logs/README.md
+
+# Compatibility link to PB spreadsheet exports.
+/outputs
+
+# Canonical locations of local outputs, licensed inputs and nested checkouts.
+/03_Sequential_Modelling/Supply_Chain/results/
+/03_Sequential_Modelling/Industrial_Symbiosis/results/
+/02_LCA/Electricity/outputs/
+/02_LCA/Electricity/input_data/current_canonical_lca*.xlsx
+/05_Joint_MILP/Collaboration/
+/06_Archive/Collaboration_v2/
+/06_Archive/PB/lcia_ahmed_20261124/results/
+/06_Archive/PB/lcia_ahmed_20261124/results_v2/
+/06_Archive/PB/lcia_ahmed_20261124/exports/
+/06_Archive/PB/lcia_ahmed_20261124/.runtime/
+/06_Archive/PB/lcia_ahmed_20261124/review/
+/06_Archive/Run_Logs/*
+!/06_Archive/Run_Logs/README.md
+/08_Reports/Research_Papers/*.pdf
+/11_Collaboration_pb_v3
+/11_Collaboration

@@ -1,0 +1,492 @@
+{
+ "wind_GB_kWh": {
+  "LSC": {
+   "total": 1.2941581418002043e-15,
+   "flows": [
+    [
+     "Occupation, traffic area, road network",
+     "('natural resource', 'land')",
+     0.48353700510208625
+    ],
+    [
+     "Occupation, industrial area",
+     "('natural resource', 'land')",
+     0.23303809412700402
+    ],
+    [
+     "Occupation, traffic area, rail/road embankment",
+     "('natural resource', 'land')",
+     0.10606750114860508
+    ],
+    [
+     "Occupation, dump site",
+     "('natural resource', 'land')",
+     0.09652921796851663
+    ],
+    [
+     "Occupation, mineral extraction site",
+     "('natural resource', 'land')",
+     0.03300643515146856
+    ],
+    [
+     "Occupation, lake, artificial",
+     "('natural resource', 'land')",
+     0.02791012139592026
+    ],
+    [
+     "Occupation, river, artificial",
+     "('natural resource', 'land')",
+     0.008716306356395285
+    ],
+    [
+     "Occupation, traffic area, rail network",
+     "('natural resource', 'land')",
+     0.004089039658864426
+    ]
+   ],
+   "processes": [
+    [
+     "road construction",
+     "RoW",
+     0.5626395981611167
+    ],
+    [
+     "wind turbine network connection construction, 2MW, onshore",
+     "RoW",
+     0.1624836273310682
+    ],
+    [
+     "wind turbine construction, 2MW, onshore",
+     "GLO",
+     0.0378887664758904
+    ],
+    [
+     "treatment of non-sulfidic tailing, off-site",
+     "GLO",
+     0.03304016722304929
+    ],
+    [
+     "hard coal mine operation and hard coal preparation",
+     "CN",
+     0.03029837795783082
+    ],
+    [
+     "sand quarry operation, extraction from river bed",
+     "RoW",
+     0.012700172606365306
+    ],
+    [
+     "electricity production, hydro, reservoir, tropical region",
+     "CO",
+     0.010124946036765088
+    ],
+    [
+     "railway track construction",
+     "RoW",
+     0.007711229205377797
+    ],
+    [
+     "process-specific burdens, inert material landfill",
+     "RoW",
+     0.005934945133489763
+    ],
+    [
+     "wind turbine network connection construction, 2MW, onshore",
+     "CA-QC",
+     0.005910887825864302
+    ],
+    [
+     "electricity production, hydro, reservoir, non-alpine region",
+     "CA-QC",
+     0.005687381676442451
+    ],
+    [
+     "treatment of nickel smelter slag, residual material landfill",
+     "RoW",
+     0.005649221161550569
+    ]
+   ],
+   "first_tier": [
+    [
+     "market for wind turbine, 2MW, onshore",
+     "GLO",
+     1.08893778470985e-08,
+     0.8272448051907069
+    ],
+    [
+     "market for wind turbine network connection, 2MW, onshore",
+     "GLO",
+     1.08893778470985e-08,
+     0.17215245080563532
+    ],
+    [
+     "market for lubricating oil",
+     "RER",
+     3.43015402183601e-05,
+     0.0005839202637587487
+    ],
+    [
+     "market for waste mineral oil",
+     "Europe without Switzerland",
+     -3.43015402183601e-05,
+     1.8757246822491435e-05
+    ],
+    [
+     "market for transport, freight, lorry, 7.5-16 metric ton, diesel, EURO 3",
+     "RER",
+     1.49408972870067e-12,
+     1.1540716942734084e-11
+    ]
+   ]
+  },
+  "N": {
+   "total": 5.8637611626294e-16,
+   "flows": [
+    [
+     "N",
+     "('soil',)",
+     1.0000000000000002
+    ]
+   ],
+   "processes": [
+    [
+     "nutrient supply from urea",
+     "RoW",
+     0.3876445737188429
+    ],
+    [
+     "nutrient supply from NPK (15-15-15) fertiliser",
+     "RoW",
+     0.1036214155602393
+    ],
+    [
+     "nutrient supply from NPK (15-15-15) fertiliser",
+     "CN",
+     0.06480882064052472
+    ],
+    [
+     "nutrient supply from monoammonium phosphate",
+     "RoW",
+     0.05667865424939049
+    ],
+    [
+     "nutrient supply from urea",
+     "CN",
+     0.04352678194373713
+    ],
+    [
+     "nutrient supply from ammonium nitrate",
+     "RoW",
+     0.042682796773677846
+    ],
+    [
+     "nutrient supply from ammonium sulfate",
+     "RoW",
+     0.033714548784701974
+    ],
+    [
+     "nutrient supply from urea ammonium nitrate mix",
+     "RoW",
+     0.033219226006729094
+    ],
+    [
+     "nutrient supply from urea",
+     "RNA",
+     0.022321994840682525
+    ],
+    [
+     "nutrient supply from ammonia, anhydrous, liquid",
+     "RoW",
+     0.020303905430236996
+    ],
+    [
+     "nutrient supply from calcium ammonium nitrate",
+     "RoW",
+     0.01977930860297976
+    ],
+    [
+     "nutrient supply from ammonium nitrate",
+     "RER",
+     0.019687701125887955
+    ]
+   ],
+   "first_tier": [
+    [
+     "market for wind turbine, 2MW, onshore",
+     "GLO",
+     1.08893778470985e-08,
+     0.9526466940616066
+    ],
+    [
+     "market for wind turbine network connection, 2MW, onshore",
+     "GLO",
+     1.08893778470985e-08,
+     0.03812292376841818
+    ],
+    [
+     "market for lubricating oil",
+     "RER",
+     3.43015402183601e-05,
+     0.009207079861682076
+    ],
+    [
+     "market for waste mineral oil",
+     "Europe without Switzerland",
+     -3.43015402183601e-05,
+     2.326177616240696e-05
+    ],
+    [
+     "market for transport, freight, lorry, 7.5-16 metric ton, diesel, EURO 3",
+     "RER",
+     1.49408972870067e-12,
+     8.173636185957741e-12
+    ]
+   ]
+  }
+ },
+ "grid_GB_MV_kWh": {
+  "LSC": {
+   "total": 2.0071957782511864e-15,
+   "flows": [
+    [
+     "Occupation, traffic area, rail/road embankment",
+     "('natural resource', 'land')",
+     0.28539855807526016
+    ],
+    [
+     "Occupation, lake, artificial",
+     "('natural resource', 'land')",
+     0.19321139522528125
+    ],
+    [
+     "Occupation, dump site",
+     "('natural resource', 'land')",
+     0.15868198478409362
+    ],
+    [
+     "Occupation, traffic area, road network",
+     "('natural resource', 'land')",
+     0.11450881794749355
+    ],
+    [
+     "Occupation, industrial area",
+     "('natural resource', 'land')",
+     0.09212676910545375
+    ],
+    [
+     "Occupation, river, artificial",
+     "('natural resource', 'land')",
+     0.06484045631065331
+    ],
+    [
+     "Occupation, mineral extraction site",
+     "('natural resource', 'land')",
+     0.054472240355400624
+    ],
+    [
+     "Occupation, traffic area, rail network",
+     "('natural resource', 'land')",
+     0.010327404185046383
+    ]
+   ],
+   "processes": [
+    [
+     "electricity production, hydro, pumped storage",
+     "GB",
+     0.14017825583480703
+    ],
+    [
+     "road construction",
+     "RoW",
+     0.1067570942641324
+    ],
+    [
+     "softwood forestry, mixed species, sustainable forest management",
+     "CH",
+     0.0746619468850652
+    ],
+    [
+     "electricity production, hydro, run-of-river",
+     "GB",
+     0.05384211501547753
+    ],
+    [
+     "treatment of non-sulfidic tailing, off-site",
+     "GLO",
+     0.047252353995072896
+    ],
+    [
+     "hardwood forestry, beech, sustainable forest management",
+     "DE",
+     0.042486017742123676
+    ],
+    [
+     "hard coal mine operation and hard coal preparation",
+     "RNA",
+     0.03758555406997447
+    ],
+    [
+     "softwood forestry, spruce, sustainable forest management",
+     "DE",
+     0.03378778066722591
+    ],
+    [
+     "hardwood forestry, beech, sustainable forest management",
+     "DE",
+     0.023783871547183866
+    ],
+    [
+     "electricity production, hydro, reservoir, alpine region",
+     "NO",
+     0.021820256372901484
+    ],
+    [
+     "hard coal mine operation and hard coal preparation",
+     "CN",
+     0.02176365097936623
+    ],
+    [
+     "railway track construction",
+     "RoW",
+     0.019480935528323473
+    ]
+   ],
+   "first_tier": [
+    [
+     "electricity voltage transformation from high to medium voltage",
+     "GB",
+     0.9761980227759972,
+     0.9433254039789144
+    ],
+    [
+     "market for transmission network, electricity, medium voltage",
+     "GLO",
+     1.86277676887616e-08,
+     0.05205039921278266
+    ],
+    [
+     "market for electricity, medium voltage",
+     "GB",
+     0.00463086844193126,
+     0.004630925419445567
+    ],
+    [
+     "market for sulfur hexafluoride, liquid",
+     "RER",
+     5.4e-08,
+     2.0613197805746223e-06
+    ],
+    [
+     "electricity, from municipal waste incineration to generic market for electricity, medium voltage",
+     "GB",
+     0.0238019772240026,
+     0.0
+    ]
+   ]
+  },
+  "N": {
+   "total": 2.1187979298689028e-15,
+   "flows": [
+    [
+     "N",
+     "('soil',)",
+     1.0000000000000002
+    ]
+   ],
+   "processes": [
+    [
+     "nutrient supply from urea",
+     "RoW",
+     0.3731198193324303
+    ],
+    [
+     "nutrient supply from NPK (15-15-15) fertiliser",
+     "RoW",
+     0.0998987277727284
+    ],
+    [
+     "nutrient supply from NPK (15-15-15) fertiliser",
+     "CN",
+     0.062362886335757636
+    ],
+    [
+     "nutrient supply from monoammonium phosphate",
+     "RoW",
+     0.054992176745278946
+    ],
+    [
+     "nutrient supply from urea",
+     "CN",
+     0.04188404800657283
+    ],
+    [
+     "nutrient supply from ammonium nitrate",
+     "RoW",
+     0.04112471785422655
+    ],
+    [
+     "nutrient supply from ammonium sulfate",
+     "RoW",
+     0.03262006158504109
+    ],
+    [
+     "nutrient supply from urea ammonium nitrate mix",
+     "RoW",
+     0.03198415667061986
+    ],
+    [
+     "nutrient supply from urea",
+     "RER",
+     0.027157483011201935
+    ],
+    [
+     "nutrient supply from ammonium nitrate",
+     "RER",
+     0.026865596934636533
+    ],
+    [
+     "nutrient supply from calcium ammonium nitrate",
+     "RER",
+     0.02494345807969448
+    ],
+    [
+     "nutrient supply from urea",
+     "RNA",
+     0.021486904191697204
+    ]
+   ],
+   "first_tier": [
+    [
+     "electricity voltage transformation from high to medium voltage",
+     "GB",
+     0.9761980227759972,
+     0.7872340683630635
+    ],
+    [
+     "market for transmission network, electricity, medium voltage",
+     "GLO",
+     1.86277676887616e-08,
+     0.20813273236951244
+    ],
+    [
+     "market for electricity, medium voltage",
+     "GB",
+     0.00463086844193126,
+     0.00463086837144289
+    ],
+    [
+     "market for sulfur hexafluoride, liquid",
+     "RER",
+     5.4e-08,
+     2.3332092917586246e-06
+    ],
+    [
+     "electricity, from municipal waste incineration to generic market for electricity, medium voltage",
+     "GB",
+     0.0238019772240026,
+     0.0
+    ]
+   ]
+  }
+ }
+}

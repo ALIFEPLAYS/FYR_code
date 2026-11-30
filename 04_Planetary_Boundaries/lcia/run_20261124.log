@@ -1,0 +1,67 @@
+Validating activity 1/28: market group for heat, district or industrial, natural gas
+Validating activity 2/28: market for inorganic phosphorus fertiliser, as P2O5
+Validating activity 3/28: polyethylene production, low density, granulate
+Validating activity 4/28: treatment of waste polyethylene, municipal incineration
+Validating activity 5/28: treatment of waste plastic, mixture, sanitary landfill
+Validating activity 6/28: treatment of waste polypropylene, municipal incineration
+Validating activity 7/28: polypropylene production, granulate
+Validating activity 8/28: market for natural gas, high pressure
+Validating activity 9/28: treatment of waste polypropylene, recycling
+Validating activity 10/28: market for cooling energy
+Validating activity 11/28: treatment of waste plastic, mixed, recycling
+Validating activity 12/28: treatment of wastewater, average, wastewater treatment
+Validating activity 13/28: treatment of biowaste by anaerobic digestion
+Validating activity 14/28: market for heat, from steam, in chemical industry
+Validating activity 15/28: market for ammonium nitrate
+Validating activity 16/28: ethylene vinyl acetate copolymer production
+Validating activity 17/28: polyethylene production, linear low density, granulate
+Validating activity 18/28: market for electricity, medium voltage
+Validating activity 19/28: treatment of waste polyethylene, sanitary landfill
+Validating activity 20/28: treatment of waste polyethylene, low density, packaging, recycling
+Validating activity 21/28: market for cooling energy, at -15 °C
+Validating activity 22/28: polyurethane production, flexible foam, TDI-based, low density
+Validating activity 23/28: market for tap water
+Validating activity 24/28: electricity production, wind, 1-3MW turbine, onshore
+Validating activity 25/28: market for inorganic potassium fertiliser, as K2O
+Validating activity 26/28: treatment of waste plastic, mixture, municipal incineration
+Validating activity 27/28: treatment of waste polypropylene, sanitary landfill
+Validating activity 28/28: market for water, ultrapure
+Preparing verified PB methods in the copied project
+Copying Brightway project to bw_ecoinvent_3_12_cutoff__lldpe_pb
+Registering PB methods and nitrogen inventory in the copied project
+Calculated 1/34: wfi / baseline_supply
+Calculated 2/34: chilled_water / baseline_supply
+Calculated 3/34: cooling_water / baseline_supply
+Calculated 4/34: electricity / electricity_grid_uk_bau
+Calculated 5/34: electricity / electricity_renewable_onshore_wind
+Calculated 6/34: steam / baseline_supply
+Calculated 7/34: utility_water / fresh_utility_water_supply
+Calculated 8/34: EVOH / incineration_all
+Calculated 9/34: EVOH / incineration_efw_heat_electricity
+Calculated 10/34: EVOH / landfill_all
+Calculated 11/34: EVOH / mechanical_recycling_main_residual_incineration
+Calculated 12/34: LDPE / incineration_all
+Calculated 13/34: LDPE / incineration_efw_heat_electricity
+Calculated 14/34: LDPE / landfill_all
+Calculated 15/34: LDPE / mechanical_recycling_main_residual_incineration
+Calculated 16/34: LLDPE / incineration_all
+Calculated 17/34: LLDPE / incineration_efw_heat_electricity
+Calculated 18/34: LLDPE / landfill_all
+Calculated 19/34: LLDPE / mechanical_recycling_main_residual_incineration
+Calculated 20/34: Other / incineration_all
+Calculated 21/34: Other / incineration_efw_heat_electricity
+Calculated 22/34: Other / landfill_all
+Calculated 23/34: Other / mechanical_recycling_main_residual_incineration
+Calculated 24/34: PP / incineration_all
+Calculated 25/34: PP / incineration_efw_heat_electricity
+Calculated 26/34: PP / landfill_all
+Calculated 27/34: PP / mechanical_recycling_main_residual_incineration
+Calculated 28/34: TPE / incineration_all
+Calculated 29/34: TPE / incineration_efw_heat_electricity
+Calculated 30/34: TPE / landfill_all
+Calculated 31/34: TPE / mechanical_recycling_main_residual_incineration
+Calculated 32/34: plant_wastewater / treatment_and_discharge
+Calculated 33/34: plant_wastewater / treatment_for_utility_reuse
+Calculated 34/34: residual_biomass / ad_biomethane_digestate
+Saved and verified 34 routes x 9 PB indicators: /Users/a/FYR/New Code/FYR(Code)/07_PB/lcia/PB_LCIA_perkg.xlsx
+exit 0

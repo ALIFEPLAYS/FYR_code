@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "inputs": {
+    "07_PB/review/exploratory_readiness_20261116/impact_comparison.json": "8dd07bb1106713192ff0e9ab6ddb652f39c2a00bdd756b76867c39a26c1b8acb",
+    "07_PB/review/exploratory_readiness_20261116/validation.json": "327f9d78e385a3ad28c08ad2871e3099d5ae2bd1cd3e55e74b96ebfab356d5c0",
+    "07_PB/review/exploratory_readiness_20261116/implementation_manifest.json": "3a9b85bb8c3a0a216f4653377a0d04f53a8b39e314d5ad7b65c11e188e979aac",
+    "07_PB/review/exploratory_readiness_20261116/assessment_summary.json": "c1575d2ac50afa2736c05750924661b668729bbb8741fb0ce94450f18e72fb64",
+    "07_PB/review/preconstraint_audit_20261114/allocation_review.json": "661ed81b64d86cdd983f33175fcd2698619593406954f0ab1532247264f8d3ca",
+    "07_PB/results_v2/sector_budgets.csv": "fb01da97999148124dcd579b15fa0320fec6e351c6b7c1231be4e52072512526",
+    "07_PB/data/economic_allocation.json": "4f2c20350d9728fda29e6ad951d548568a64a0a78458e4587f9f13b59439e242",
+    "05_Joint_MILP/results/site_decisions.csv": "d1597f803fd24f568be42c57bb1b4eaa75181c8bb793df91cd8cda4156a8dc0d",
+    "05_Joint_MILP/results/polymer_routing.csv": "5c4ed2d6222cb7c9e3e87f48b943a53172a23e5df4c9637af5ebee33a8389ff1",
+    "07_PB/review/exploratory_readiness_20261116/decision_coefficients.json": "0cc6de86b79d68610f89006ad8f0702ee2863d0a55b9e8deff618bde53c5ee3e",
+    "07_PB/results/network_results.csv": "61b0d87015db0385283f5ede1d237b1b1bcda04c1fc99621112945fd6f99044c",
+    "07_PB/results_v2/network_results.csv": "43d7291b5639ebdeee3ffa73dfb8275a36b74b59a61766a3fccea574fd57c361",
+    "07_PB/tools/finalise_assessment.py": "81348cbfb8db76e09837d4f1cd5a0da2c77e808b311466a03636002b5796f2b3"
+  },
+  "latest_source_selector": {
+    "material_scenario": "legacy_foam",
+    "electricity_scenario": "batch_scaled",
+    "accounting": "attributed"
+  },
+  "current_reference_rows": 18,
+  "allocation_scenarios": 12,
+  "comparison_rows": 216,
+  "all_scenario_rows": 3888,
+  "verified_entitlement_available": false,
+  "full_lci_recalculated": false,
+  "milp_modified": false,
+  "budget_formula": "global_sos * sector_factor * one network_sector_share",
+  "percentage_formula": "100 * annual_impact / allocated_budget",
+  "signed_deviation_formula": "percent_used - 100; positive=above, negative=below",
+  "unit_interpretation": "Footprints of one year of activity in original PBAESA control-variable units; do not append /year to state variables or convert these directly to kgCO2e.",
+  "source_evidence_status": "Archived audit evidence reused; source economic assumptions not promoted to verified entitlement",
+  "limitations": "INCOMPLETE characterised subtotal; conditional partial fabrication; unverified electricity replication and TPE inventory; missing logistics/cold chain, materials, heat conversion, reuse increments and elementary-flow CFs",
+  "checks": [
+    "nine indicators complete in every saved scenario",
+    "no duplicate indicator/scenario rows",
+    "impact and budget units match",
+    "sector_budget equals global SOS times sector factor",
+    "positive finite budgets and shares"
+  ],
+  "outputs": {
+    "all_scenario_budget_comparisons.csv": "52dcff7cffb273758e8b5cfac7f80296a34e8180220e2891e5e44e07a73e8e04",
+    "annual_impacts.csv": "2a02c39fc43edd1ec200dc13bb49bdcb5b10493d8fabdfd6196409d85c8daf01",
+    "climate_reconciliation.csv": "ae6db866f665abaabaf670ffc4d3f6683cd4bb25658b015823bc0e964a540f96",
+    "indicator_coverage.csv": "636f2db4e8615f1b53e5513e86636f3a03c306c74e8ba71fd0010c5530ca2a08",
+    "pb_utilisation.svg": "655717087716ac4e4a707c5f3bb67e75c4b8e4c0f2ad27bdd481573aa01c967b",
+    "reference_budget_comparison.csv": "8852d28360322d220f973b22f56752eef3a7b5a4ae4cca5e4146159153025bd4",
+    "reference_hotspots.csv": "2ed270ab9f744ed5dcca71d97a35062ad13706f04089f1fcc6f9bcfea6bc258f",
+    "verified_entitlement_status.csv": "76c06e7f073faf77cb08d9882980265af7f1c2a6d7ad94c427ce8f429478caf1"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "date": "2026-11-19",
+  "moves": [
+    {
+      "from": "outputs",
+      "to": "07_PB/exports",
+      "files_preserved": 32,
+      "hashes": {
+        "fyr_economic_allocation_20261116/FYR_Economic_Allocation.xlsx.inspect.ndjson": "c5f9ebe0cedc44f797b8f927b3d293e951b61ec3863c8b4e32cd20fc6fb82882",
+        "fyr_economic_allocation_20261116/inputs.png": "707dda714802278365343e72bebf7652abc41e525ec96b9168b55d7e9f2e1ff1",
+        "fyr_economic_allocation_20261116/verify_saved.py": "da43fb45a186388a3064b0fdaed9efd0e8674e9eab5e560d0f9a92948fc615d9",
+        "fyr_economic_allocation_20261116/FYR_Economic_Allocation.xlsx": "d315c6a2363c80f20b2d87e9f60ff16a2e984948a5c5d917dddc5f059e6de12e",
+        "fyr_economic_allocation_20261116/budgets.png": "53ca8c1801eecc54da662d8d310d8a08a2b609ac314bc32720860ff1076a8c87",
+        "fyr_economic_allocation_20261116/.~lock.FYR_Economic_Allocation.xlsx#": "f6b39a7d1e6c3f73ce78a6f50733388286f32d8c49ac916be7b065f28e94e36f",
+        "fyr_economic_allocation_20261116/native_validation.json": "8e30e14f320699b529b8f9d6d564389464de0bdd46d092bc3d303507f4885878",
+        "fyr_economic_allocation_20261116/build.mjs": "25c2ac29c41f2c04a05cb8a956272358d8b775ad370438aaf267ec1b4a54369c",
+        "fyr_economic_allocation_20261116/saved_file_validation.json": "9a52316e6823bf16a71bb6dce8e0d32c2557aeb2d9f76e3249c2cb1e3e9fe48a",
+        "fyr_economic_allocation_20261116/sources_assumptions.png": "de42850ac5a017e443e094efba9de258e3f237451875ecebd6454b87440937c4",
+        "fyr_economic_allocation_20261116/verification.json": "2bb8b7b31fc69a8c2c573d68db8cb70e253b1f6cfd32f99c751e8181e4be8746",
+        "fyr_economic_allocation_20261116/calculations.png": "beb95e93ecc8042ea6fd830ec940fb8d51634d8b9bc2e4bd36d65c6c5814bbd3",
+        "pb_comparison_20261116/preview_Summary.png": "4908769dece682af133addef20a239bf90500315d3d59808b4ff17e43d855962",
+        "pb_comparison_20261116/authoring_checks.json": "8efccc240a6c7820c99939bb2480d34a648c933ac29d5f140149e6823cdd36d7",
+        "pb_comparison_20261116/preview_Route_comparison.png": "6e85af0f9f3de89e2d73e1cbbdce14cd3903316078df58a54711245b733b6d2a",
+        "pb_comparison_20261116/prepare_data.py": "184f4cef7395359c773b3a3be4a1e8f01af99e3a38d69818c601e60cf8a2fe0d",
+        "pb_comparison_20261116/preview_Assumptions.png": "385b0dbaf422d03d48f2de1f12e4fbd06ca13eb4767b177bd758e681ad028847",
+        "pb_comparison_20261116/preview_Network_impacts.png": "d6ddb02001852d2306dd6e83dde4db12c0449f4734b18bc43149e4b13383d8cc",
+        "pb_comparison_20261116/data.json": "43f03ad690cf39f6deac59d0e10377d79e5bf2aa3554d7411c02d0ddff0de90e",
+        "pb_comparison_20261116/preview_Friend_method_notes.png": "6223b627700eda255fb525210b0a14ff510f2078e1a7ec8a2053ebdfced9c336",
+        "pb_comparison_20261116/validate.py": "b030992f1718565348fcc929d188adb71dea47ba1613e8e1093b4f5db78c19dc",
+        "pb_comparison_20261116/build.mjs": "a282626b16eef05be5014b3dd31f0e9b0adb42a5ccf06b2f6d11e685dcddeaae",
+        "pb_comparison_20261116/validation.json": "2cb1cd4b21887973fc86abf66877c4de0644340ee2d38641bf763e0e20f1fa67",
+        "pb_comparison_20261116/FYR_PB_Comparison.xlsx": "0e12bc64c6f99a36f3b9df3484d399859a1a2d6a2cc35853d25f4eca1ab2221b",
+        "pb_comparison_20261116/template_preview.png": "d304af92600188a761dd822b011afb2a21c65b787a86299909119587e2536ae9",
+        "pb_comparison_20261116/preview_Friend_PB_impacts.png": "d8236a84b1e5235cd5f77e944164f33cdcf4725fcb6aa3e43a1bbf5e69259e39",
+        "pb_comparison_20261116/preview_Environmental_flows.png": "c4526c2a4d85e5d443fd3f0b2bf55b3b92e9a190ca6281eea721806811350b5f",
+        "pb_comparison_20261116/inspect_template.mjs": "4530de3d6ad26f53e8374898e7bb7dac1e4ee655608d7a90adf0149f67f68243",
+        "pb_comparison_20261116/preview_PB_impacts.png": "bbe6da3ecc3d329ba18c53fee61e3857d9a0c8c6690c974863796e10526a7c62",
+        "pb_comparison_20261116/preview_Unresolved_flows.png": "c4526c2a4d85e5d443fd3f0b2bf55b3b92e9a190ca6281eea721806811350b5f",
+        "pb_comparison_20261116/FYR_PB_Comparison.xlsx.inspect.ndjson": "16c5d4eea3134804d296d5dcb411c611ecfc1a126cf901fcaa23980f04425963",
+        "pb_comparison_20261116/build.log": "d13afde8fd83293e1bf90bda203c1aa7c91778d03922002149fceb0bfe9b14bb"
+      },
+      "legacy_symlink": "07_PB/exports"
+    },
+    {
+      "from": "07_PB/inspect_snapshot.py",
+      "to": "07_PB/tools/inspect_snapshot.py",
+      "files_preserved": 1,
+      "hashes": {
+        ".": "1905b25650b086d9f0fc02596dc615e35451d34d14c9f5585ef1c1180e3c8607"
+      },
+      "legacy_symlink": "tools/inspect_snapshot.py"
+    },
+    {
+      "from": "07_PB/inspect_improvement.py",
+      "to": "07_PB/tools/inspect_improvement.py",
+      "files_preserved": 1,
+      "hashes": {
+        ".": "4996134ee32e056a43c8340f7e82212af02348dbc3f63a4146ddcb1489019174"
+      },
+      "legacy_symlink": "tools/inspect_improvement.py"
+    }
+  ],
+  "removed_regenerable_clutter": [
+    ".DS_Store",
+    "__pycache__",
+    "02_LCA/lca_pipeline/__pycache__",
+    "03_mAb_Supply_Chain/__pycache__",
+    "04_Industrial_Symbiosis_MILP/code/__pycache__",
+    "05_Joint_MILP/__pycache__",
+    "06_Electricity/code/__pycache__",
+    "07_PB/__pycache__",
+    "07_PB/tests/__pycache__"
+  ],
+  "preservation": "Move hashes checked before and immediately after. No research data, prior results, source workbooks or model equations removed. Diagnostic imports updated separately."
+}

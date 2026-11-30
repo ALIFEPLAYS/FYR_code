@@ -1,0 +1,21 @@
+{
+  "status": "infeasible",
+  "message": "GAMS found the model infeasible: no solution satisfies the active constraints.",
+  "elapsed_s": 0.7919440269470215,
+  "label": "original_hard_one",
+  "kind": "joint",
+  "mode": "cap",
+  "category": null,
+  "p": 0.0,
+  "budgets": {
+    "Climate Change": 1.5603924164984826e-06,
+    "Ocean Acidification": 1.0293386032627435e-06,
+    "Change in Biosphere Integrity": 2.6048563343201747e-06,
+    "Phosphorus Cycle": 6.9795267643761605e-06,
+    "Nitrogen Cycle": 7.917920148267744e-08,
+    "Atmospheric Aerosol Loading": 2.2295075688460975e-07,
+    "Freshwater Use": 0.000343932230053672,
+    "Stratospheric Ozone Depletion": 3.6969308110878675e-07,
+    "Land-system Change": 1.1518903164872027e-07
+  }
+}

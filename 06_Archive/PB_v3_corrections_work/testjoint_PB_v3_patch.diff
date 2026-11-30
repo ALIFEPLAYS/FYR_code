@@ -1,0 +1,31 @@
+173a174,175
+>     if os.environ.get('V3_BEV_PAYLOAD_T'):  # SCRATCH v3 experiment
+>         payload['battery_electric_articulated_hgv'] = float(os.environ['V3_BEV_PAYLOAD_T'])
+201a204,208
+>     if os.environ.get('V3_CHILLER_KWH_PER_BATCH'):  # SCRATCH v3 experiment: on-site electric chiller
+>         electricity += float(os.environ['V3_CHILLER_KWH_PER_BATCH'])
+>         chw = itemised.loc[itemised['cost_group'].astype(str).eq('utility')
+>                            & itemised['item_name'].astype(str).eq('Chilled Water')]
+>         embedded_power += float(pd.to_numeric(chw['cost_per_batch_usd'], errors='raise').sum())
+1382a1390,1402
+>     if os.environ.get('V3_FACTOR_JSON'):  # SCRATCH v3 experiment: {"flow||pathway": {indicator: value}}
+>         _ov = json.loads(Path(os.environ['V3_FACTOR_JSON']).read_text())
+>         for _k, _v in _ov.items():
+>             _f, _p = _k.split('||')
+>             _m = (factors['Optimisation flow'] == _f) & (factors['Environmental pathway'] == _p)
+>             if _m.sum() == 1:
+>                 for _c, _x in _v.items():
+>                     factors.loc[_m, _c] = _x
+>             else:
+>                 require(_m.sum() == 0, f'Ambiguous override {_k}')
+>                 factors = pd.concat([factors, pd.DataFrame([{'Material or service': _f, 'Environmental pathway': _p,
+>                                      'Per-unit basis': 'vehicle-km', **_v, 'Source module': 'waste transport',
+>                                      'Optimisation flow': _f}])], ignore_index=True)
+1441c1461
+<         require(math.isfinite(quantity) and quantity >= -1e-7,
+---
+>         require(math.isfinite(quantity) and quantity >= -1e-5,  # SCRATCH v3: solver-noise tolerance (was -1e-7)
+1510a1531,1533
+>                 elif l == 'battery_electric_articulated_hgv' and os.environ.get('V3_BEV_PATHWAY'):
+>                     add(j, f'transport_{r}_{l}', 'battery_electric_articulated_hgv',
+>                         os.environ['V3_BEV_PATHWAY'], vkm, 'vehicle-km', supplemental=True)

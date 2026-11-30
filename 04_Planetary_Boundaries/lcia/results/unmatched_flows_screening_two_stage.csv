@@ -1,0 +1,473 @@
+name,compartment,unit,annual_amount,same_name_cf_rows,worst_category,potential_share_of_total
+Isobutane,air,kilogram,74.13872964768649,1,Ocean Acidification,8.474413510253696e-05
+Ethyl benzene,water,kilogram,23.45960555850017,5,Ocean Acidification,2.9359676972683553e-05
+Styrene,water,kilogram,6.305949593092182,4,Ocean Acidification,8.044727417369164e-06
+Propylene oxide,water,kilogram,2.2696149292837777,3,Atmospheric Aerosol Loading,2.111928919627968e-06
+Dichloromethane,water,kilogram,2.82729211605326e-05,4,Stratospheric Ozone Depletion,3.7201384796140673e-07
+o-Xylene,water,kilogram,0.014982429356564252,5,Ocean Acidification,1.8751734334535013e-08
+Butadiene,water,kilogram,0.008409372683806619,3,Ocean Acidification,1.032818216018565e-08
+Methylchloride,water,kilogram,4.953717133904434e-07,2,Stratospheric Ozone Depletion,8.114911943645479e-09
+Formic acid,water,kilogram,0.0026374346169530404,4,Atmospheric Aerosol Loading,2.4541936031980483e-09
+Methyl acetate,water,kilogram,0.0010960374962722702,3,Atmospheric Aerosol Loading,1.0198881120792173e-09
+Ethyl acetate,water,kilogram,0.001061769549519813,3,Atmospheric Aerosol Loading,9.880009990588496e-10
+Propionic acid,water,kilogram,0.00027734586777559023,4,Atmospheric Aerosol Loading,2.5807671219338683e-10
+Isobutanol,water,kilogram,0.00019916553955397578,4,Atmospheric Aerosol Loading,1.8532811771293972e-10
+Methyl acrylate,water,kilogram,0.00019409798771701634,3,Atmospheric Aerosol Loading,1.8061264411514937e-10
+"Hydrocarbons, unspecified",air,kilogram,3.056290044360582e-05,7,Ocean Acidification,5.199886062343893e-11
+Chlorpyrifos methyl,air / non-urban air or from high stacks,kilogram,8.528659400478583e-07,1,Phosphorus Cycle,2.2686993156845196e-11
+Trichloroethylene,water,kilogram,5.1894690024211355e-06,1,Atmospheric Aerosol Loading,4.8289203257861356e-12
+"Hydrocarbons, aromatic",water,kilogram,1.175588958762673e-06,5,Ocean Acidification,2.00011404447522e-12
+Monochloroethane,water,kilogram,1.734192241687932e-06,3,Atmospheric Aerosol Loading,1.6137057877791496e-12
+Chlorpyrifos methyl,soil / forestry,kilogram,4.175070692838727e-09,1,Phosphorus Cycle,1.1106059673629592e-13
+Ethephon,soil / forestry,kilogram,1.1527888369978811e-10,4,Phosphorus Cycle,1.8932860696270856e-14
+Chlorpyrifos methyl,water / surface water,kilogram,1.439679545884094e-10,1,Phosphorus Cycle,3.829675740561245e-15
+Glufosinate,air / non-urban air or from high stacks,kilogram,1.3263951505188214e-11,1,Phosphorus Cycle,6.282221168396829e-16
+Fluazifop-P-butyl,water / surface water,kilogram,4.666394123306045e-10,5,Ocean Acidification,4.499596229562344e-16
+Acetamiprid,water / surface water,kilogram,1.8426340355473887e-11,5,Atmospheric Aerosol Loading,1.7146133724064652e-17
+Cypermethrin,water / surface water,kilogram,1.2912988770861237e-11,5,Atmospheric Aerosol Loading,1.2015833202427452e-17
+Glufosinate,soil / forestry,kilogram,3.167889167551605e-14,1,Phosphorus Cycle,1.5004111240713787e-18
+Fludioxonil,water / surface water,kilogram,5.848908419921825e-13,5,Atmospheric Aerosol Loading,5.442543878659846e-19
+Glufosinate,water / surface water,kilogram,1.0923755532589617e-15,1,Phosphorus Cycle,5.173831359258477e-20
+Thifensulfuron,soil / forestry,kilogram,2.230802939168279e-11,0,Climate Change,0.0
+Deltamethrin,water / surface water,kilogram,1.0138053791853734e-11,4,Climate Change,0.0
+Sulfosulfuron,air / non-urban air or from high stacks,kilogram,3.64734165220009e-11,1,Climate Change,0.0
+Quinmerac,water / surface water,kilogram,9.228008106765877e-12,1,Climate Change,0.0
+Isoxaflutole,air / non-urban air or from high stacks,kilogram,1.9367007370271463e-11,1,Climate Change,0.0
+Silicon dioxide,natural resource / in ground,kilogram,4079.200746844144,1,Climate Change,0.0
+Fenpropidin,soil / forestry,kilogram,3.765090780354515e-11,1,Climate Change,0.0
+Indoxacarb,water / surface water,kilogram,1.2710574582005175e-11,3,Climate Change,0.0
+Phenoxy compounds,water / surface water,kilogram,1.3375039723859287e-11,0,Climate Change,0.0
+Chlormequat chloride,soil / forestry,kilogram,3.90750471132691e-11,0,Climate Change,0.0
+Metalaxyl-M,water / surface water,kilogram,1.9050681753290146e-12,5,Climate Change,0.0
+Flurochloridone,water / surface water,kilogram,1.974123623740699e-12,1,Climate Change,0.0
+Isoproturon,soil / forestry,kilogram,3.7706589130281554e-11,1,Climate Change,0.0
+Asulam,soil / forestry,kilogram,1.4426114553726583e-11,1,Climate Change,0.0
+Cyproconazole,water / surface water,kilogram,1.5346136874940615e-11,5,Climate Change,0.0
+Mesotrione,water / surface water,kilogram,2.7674239533983095e-11,4,Climate Change,0.0
+Diflufenican,soil / forestry,kilogram,5.464654955190042e-11,3,Climate Change,0.0
+Tepraloxydim,water / surface water,kilogram,1.581333124483447e-11,0,Climate Change,0.0
+Fenpropimorph,soil / forestry,kilogram,1.5134007339344387e-11,1,Climate Change,0.0
+Picoxystrobin,water / surface water,kilogram,8.33709879956018e-12,2,Climate Change,0.0
+Cinidon-ethyl,air / non-urban air or from high stacks,kilogram,6.8917844608742004e-12,1,Climate Change,0.0
+Cupric hydroxide,water / surface water,kilogram,3.6137754595163866e-13,1,Climate Change,0.0
+Amisulbrom,water / surface water,kilogram,1.8165774028755127e-13,0,Climate Change,0.0
+Chloridazon,soil / forestry,kilogram,1.6332118064304541e-12,1,Climate Change,0.0
+Pyroxsulam,soil / forestry,kilogram,4.796475016691685e-12,0,Climate Change,0.0
+Benthiavalicarb,water / surface water,kilogram,3.0621268429177757e-13,0,Climate Change,0.0
+Manganese II,natural resource / in water,kilogram,0.0,12,Climate Change,0.0
+Chlorantraniliprole,water / surface water,kilogram,3.589791403923987e-13,5,Climate Change,0.0
+Pinoxaden,soil / forestry,kilogram,8.244579412339647e-12,0,Climate Change,0.0
+Phenmedipham,soil / forestry,kilogram,3.4141254627554485e-12,1,Climate Change,0.0
+Nicosulfuron,water / surface water,kilogram,6.084048043003336e-12,5,Climate Change,0.0
+Foramsulfuron,water / surface water,kilogram,3.491370177373621e-12,1,Climate Change,0.0
+Iodosulfuron-methyl-sodium,soil / forestry,kilogram,3.887505330230827e-12,1,Climate Change,0.0
+Ioxynil,air / non-urban air or from high stacks,kilogram,7.427812808545798e-12,1,Climate Change,0.0
+Fluroxypyr,soil / forestry,kilogram,2.958710168159762e-11,3,Climate Change,0.0
+Linuron,air / non-urban air or from high stacks,kilogram,4.6723980968512836e-12,1,Climate Change,0.0
+Copper oxide,water / surface water,kilogram,5.597371261999652e-13,1,Climate Change,0.0
+Chlorotoluron,water / surface water,kilogram,1.3373937612009434e-11,1,Climate Change,0.0
+Ethofumesate,soil / forestry,kilogram,4.986537520359432e-12,1,Climate Change,0.0
+Zoxamide,water / surface water,kilogram,6.621717708116476e-13,1,Climate Change,0.0
+Bixafen,soil / forestry,kilogram,1.7711620118674314e-11,0,Climate Change,0.0
+Benalaxyl-M,water / surface water,kilogram,7.676504486631156e-13,0,Climate Change,0.0
+Picloram,water / surface water,kilogram,5.6578888472616186e-12,1,Climate Change,0.0
+Thiram,water / surface water,kilogram,1.6601566328676965e-11,6,Climate Change,0.0
+Rimsulfuron,soil / forestry,kilogram,7.72680573182261e-12,1,Climate Change,0.0
+Pirimicarb,water / surface water,kilogram,1.0870084219668993e-11,1,Climate Change,0.0
+Spiroxamine,soil / forestry,kilogram,2.4073987700252234e-11,1,Climate Change,0.0
+Novaluron,soil / forestry,kilogram,2.2941614598625443e-12,1,Climate Change,0.0
+Spirotetramat,soil / forestry,kilogram,3.568695686799606e-12,1,Climate Change,0.0
+Spinosad,water / surface water,kilogram,1.9382238778586225e-11,1,Climate Change,0.0
+Paclobutrazol,water / surface water,kilogram,1.566772808407889e-10,0,Climate Change,0.0
+Foramsulfuron,soil / forestry,kilogram,1.0124973105365358e-10,1,Climate Change,0.0
+Pyraflufen-ethyl,air / non-urban air or from high stacks,kilogram,1.2273216155103994e-11,3,Climate Change,0.0
+Maleic hydrazide,water / surface water,kilogram,1.306177782373213e-11,1,Climate Change,0.0
+Mesosulfuron,air / non-urban air or from high stacks,kilogram,2.2820284795298966e-10,0,Climate Change,0.0
+Copper oxide,soil / forestry,kilogram,1.623237706392708e-11,1,Climate Change,0.0
+Chlorotoluron,soil / forestry,kilogram,3.8784419979119844e-10,1,Climate Change,0.0
+Etofenprox,water / surface water,kilogram,1.255493461162512e-10,0,Climate Change,0.0
+Zoxamide,soil / forestry,kilogram,1.9202980846258493e-11,1,Climate Change,0.0
+Mandipropamid,water / surface water,kilogram,2.163902650568329e-11,1,Climate Change,0.0
+Benalaxyl-M,soil / forestry,kilogram,2.226186217406947e-11,0,Climate Change,0.0
+Fenoxaprop-P,air / non-urban air or from high stacks,kilogram,4.066089943471937e-10,0,Climate Change,0.0
+Dodecanol,air / non-urban air or from high stacks,kilogram,2.315701219298515e-11,1,Climate Change,0.0
+Cycloxydim,water / surface water,kilogram,1.5479550030684274e-10,1,Climate Change,0.0
+Cymoxanil,water / surface water,kilogram,2.327286028430939e-11,1,Climate Change,0.0
+Amidosulfuron,air / non-urban air or from high stacks,kilogram,2.5543408502185754e-10,1,Climate Change,0.0
+Picloram,soil / forestry,kilogram,1.640787745627502e-10,1,Climate Change,0.0
+Metribuzin,water / surface water,kilogram,2.683492473401538e-11,3,Climate Change,0.0
+Pronamide,water / surface water,kilogram,1.9113824691302054e-10,1,Climate Change,0.0
+Benzovindiflupyr,air / non-urban air or from high stacks,kilogram,3.883206122097039e-10,4,Climate Change,0.0
+Flupyrsulfuron-methyl sodium,air / non-urban air or from high stacks,kilogram,8.066848793011499e-10,0,Climate Change,0.0
+Laminarin,air / non-urban air or from high stacks,kilogram,7.404753207717137e-10,0,Climate Change,0.0
+Pirimicarb,soil / forestry,kilogram,3.1523245291595834e-10,1,Climate Change,0.0
+Triflusulfuron-methyl,soil / agricultural,kilogram,2.9008885591588756e-10,0,Climate Change,0.0
+Tribenuron,air / non-urban air or from high stacks,kilogram,8.942893922787153e-10,1,Climate Change,0.0
+Imazamox,water / surface water,kilogram,1.2166594685613719e-10,3,Climate Change,0.0
+Bromide,natural resource / in water,kilogram,0.0,1,Climate Change,0.0
+Sodium I,natural resource / in water,kilogram,0.0,12,Climate Change,0.0
+Cupric hydroxide,soil / forestry,kilogram,1.0479948589312048e-11,1,Climate Change,0.0
+Trinexapac-ethyl,soil / forestry,kilogram,6.593619862589461e-11,1,Climate Change,0.0
+Haloxyfop-P,water / surface water,kilogram,2.1279022191166503e-11,0,Climate Change,0.0
+Quizalofop-P,water / surface water,kilogram,2.2295741788790498e-11,1,Climate Change,0.0
+Cyazofamid,water / surface water,kilogram,3.2903491132751764e-12,1,Climate Change,0.0
+Propaquizafop,soil / forestry,kilogram,3.451868335238105e-11,0,Climate Change,0.0
+Metamitron,soil / forestry,kilogram,3.107796641634996e-11,1,Climate Change,0.0
+Thiencarbazone-methyl,water / surface water,kilogram,1.4080079462672911e-12,1,Climate Change,0.0
+Triflusulfuron-methyl,air / non-urban air or from high stacks,kilogram,3.22456922467244e-11,0,Climate Change,0.0
+Mecoprop-P,water / surface water,kilogram,3.720159936961438e-11,1,Climate Change,0.0
+Thiencarbazone-methyl,soil / forestry,kilogram,4.0832228612724884e-11,1,Climate Change,0.0
+Fluopicolide,water / surface water,kilogram,5.0190275810767984e-12,0,Climate Change,0.0
+Chloride,natural resource / in water,kilogram,0.0,8,Climate Change,0.0
+Terbuthylazin,water / surface water,kilogram,1.1741334246595303e-10,1,Climate Change,0.0
+Pyridate,water / surface water,kilogram,3.653028338308828e-11,0,Climate Change,0.0
+Amisulbrom,soil / forestry,kilogram,5.268074675871472e-12,0,Climate Change,0.0
+Azoxystrobin,water / surface water,kilogram,5.1763276849281614e-11,5,Climate Change,0.0
+Pymetrozine,water / surface water,kilogram,4.461221862895105e-11,1,Climate Change,0.0
+Dimethomorph,water / surface water,kilogram,6.891274174864206e-12,1,Climate Change,0.0
+Pencycuron,water / surface water,kilogram,7.708734003115438e-12,0,Climate Change,0.0
+Flufenacet,water / surface water,kilogram,2.636583313804775e-11,2,Climate Change,0.0
+Benthiavalicarb,soil / forestry,kilogram,8.880167920174899e-12,0,Climate Change,0.0
+Prochloraz,air / non-urban air or from high stacks,kilogram,1.7823018863978602e-10,1,Climate Change,0.0
+Fenamidone,water / surface water,kilogram,9.232314922470189e-12,0,Climate Change,0.0
+Bifenthrin,water / surface water,kilogram,6.78136513927748e-11,5,Climate Change,0.0
+Ametoctradin,soil / forestry,kilogram,1.699378873881937e-13,0,Climate Change,0.0
+Metrafenone,soil / forestry,kilogram,1.6720452070302191e-12,0,Climate Change,0.0
+Tembotrione,water / surface water,kilogram,1.4059113097372177e-12,2,Climate Change,0.0
+Desmedipham,soil / forestry,kilogram,1.347791475163188e-12,1,Climate Change,0.0
+Vinylacetylene,air,kilogram,0.0,0,Climate Change,0.0
+Isopropylamine,water,kilogram,0.0,3,Climate Change,0.0
+Prochloraz,water / surface water,kilogram,1.467845403479773e-14,1,Climate Change,0.0
+Clothianidin,air / non-urban air or from high stacks,kilogram,1.1588943437299657e-14,1,Climate Change,0.0
+Cinidon-ethyl,soil / forestry,kilogram,1.645995814067677e-14,1,Climate Change,0.0
+Mesosulfuron,water / surface water,kilogram,1.879403884825773e-14,0,Climate Change,0.0
+Ioxynil,soil / forestry,kilogram,1.774017907437345e-14,1,Climate Change,0.0
+Fenoxaprop-P,water / surface water,kilogram,3.348698326097161e-14,0,Climate Change,0.0
+Amidosulfuron,water / surface water,kilogram,2.1036713632129115e-14,1,Climate Change,0.0
+Butyraldehyde,air,kilogram,0.0,0,Climate Change,0.0
+Linuron,soil / forestry,kilogram,1.714421123906606e-14,1,Climate Change,0.0
+2-Ethylhexanol,water,kilogram,0.0,0,Climate Change,0.0
+Thiophanate-methyl,water / surface water,kilogram,3.065911758081387e-14,5,Climate Change,0.0
+Benzovindiflupyr,water / surface water,kilogram,3.1980812984624323e-14,4,Climate Change,0.0
+Flupyrsulfuron-methyl sodium,water / surface water,kilogram,6.643592001633865e-14,0,Climate Change,0.0
+Chloroprene,air,kilogram,0.0,0,Climate Change,0.0
+Tribenuron,water / surface water,kilogram,7.365074494856728e-14,1,Climate Change,0.0
+Dodecanol,water / surface water,kilogram,2.9299635427688893e-15,1,Climate Change,0.0
+Teflubenzuron,water / surface water,kilogram,2.9885629079933284e-15,4,Climate Change,0.0
+Chloroprene,water,kilogram,0.0,0,Climate Change,0.0
+Laminarin,water / surface water,kilogram,7.693698541442134e-14,0,Climate Change,0.0
+Sulfosulfuron,soil / forestry,kilogram,8.711109648672003e-14,1,Climate Change,0.0
+Prohexadione calcium,water / surface water,kilogram,7.768657777818202e-14,1,Climate Change,0.0
+Florasulam,water / surface water,kilogram,9.262346299774784e-14,1,Climate Change,0.0
+Metrafenone,water / surface water,kilogram,5.765673206665372e-14,0,Climate Change,0.0
+Triflusulfuron-methyl,water / surface water,kilogram,4.079917882133275e-15,0,Climate Change,0.0
+2-Ethyl hexyl acrylate,water,kilogram,0.0,0,Climate Change,0.0
+Flusilazole,soil / forestry,kilogram,3.759695460798221e-15,1,Climate Change,0.0
+Sulcotrione,soil / agricultural,kilogram,1.1638124044195435e-16,0,Climate Change,0.0
+Sulcotrione,water / surface water,kilogram,1.065267689521928e-21,0,Climate Change,0.0
+Methiocarb,water / surface water,kilogram,1.6774904649711125e-21,1,Climate Change,0.0
+Pyrimethanil,soil / forestry,kilogram,1.704428303235085e-20,1,Climate Change,0.0
+Mineral oil,water,kilogram,0.0,1,Climate Change,0.0
+Sulcotrione,soil / forestry,kilogram,3.089276309653994e-20,0,Climate Change,0.0
+Methiocarb,soil / forestry,kilogram,4.8647223584486685e-20,1,Climate Change,0.0
+Clothianidin,water / surface water,kilogram,9.544273589894815e-19,1,Climate Change,0.0
+Pyrimethanil,air / non-urban air or from high stacks,kilogram,7.136441390313409e-18,1,Climate Change,0.0
+Sulcotrione,air / non-urban air or from high stacks,kilogram,1.2934799415890086e-17,0,Climate Change,0.0
+Methiocarb,air / non-urban air or from high stacks,kilogram,2.0368592368013524e-17,1,Climate Change,0.0
+Clothianidin,soil / forestry,kilogram,2.7678393560279467e-17,1,Climate Change,0.0
+Flusilazole,water / surface water,kilogram,1.2964468156592626e-16,1,Climate Change,0.0
+Clodinafop-propargyl,soil / forestry,kilogram,4.123308734822081e-15,3,Climate Change,0.0
+"1,4-Dichloro-2-butene",water,kilogram,0.0,0,Climate Change,0.0
+"3,4-Dichloro-1-butene",water,kilogram,0.0,0,Climate Change,0.0
+Cinidon-ethyl,water / surface water,kilogram,5.675847754691337e-16,1,Climate Change,0.0
+Ioxynil,water / surface water,kilogram,6.117302977853962e-16,1,Climate Change,0.0
+2-Ethyl-2-hexenal,water,kilogram,0.0,0,Climate Change,0.0
+2-Ethylhexanal,water,kilogram,0.0,0,Climate Change,0.0
+Linuron,water / surface water,kilogram,5.911797302381983e-16,1,Climate Change,0.0
+Sulfosulfuron,water / surface water,kilogram,3.003831008598825e-15,1,Climate Change,0.0
+Polydimethylsiloxane,water,kilogram,-1.12427761333881e-12,0,Climate Change,0.0
+Butyraldehyde,water,kilogram,0.0,0,Climate Change,0.0
+Isoxaflutole,water / surface water,kilogram,3.0518071819045744e-15,1,Climate Change,0.0
+Kresoxim-methyl,water / surface water,kilogram,5.840281002920967e-14,1,Climate Change,0.0
+Bromoxynil,soil / forestry,kilogram,6.436835529034825e-14,4,Climate Change,0.0
+Lenacil,water / surface water,kilogram,4.1245348317940416e-14,1,Climate Change,0.0
+Calcium II,natural resource / in water,kilogram,0.0,12,Climate Change,0.0
+Fluquinconazole,soil / forestry,kilogram,1.6790284732583352e-12,3,Climate Change,0.0
+Chlormequat chloride,water / surface water,kilogram,1.3474153888750548e-12,0,Climate Change,0.0
+Isoproturon,water / surface water,kilogram,1.3002272182515595e-12,1,Climate Change,0.0
+Flupyrsulfuron-methyl sodium,soil / forestry,kilogram,1.9266417814646134e-12,0,Climate Change,0.0
+Asulam,water / surface water,kilogram,4.97452216496286e-13,1,Climate Change,0.0
+Novaluron,water / surface water,kilogram,7.910901724438966e-14,1,Climate Change,0.0
+Tribenuron,soil / forestry,kilogram,2.1358715707619688e-12,1,Climate Change,0.0
+Dodecanol,soil / forestry,kilogram,8.496894369409685e-14,1,Climate Change,0.0
+Trinexapac-ethyl,water / surface water,kilogram,2.2736619728085067e-12,1,Climate Change,0.0
+Potassium I,natural resource / in water,kilogram,0.0,12,Climate Change,0.0
+Laminarin,soil / forestry,kilogram,2.2311725528741056e-12,0,Climate Change,0.0
+Prohexadione calcium,soil / forestry,kilogram,2.2529108027611353e-12,1,Climate Change,0.0
+Fenpropidin,water / surface water,kilogram,1.298307186091393e-12,1,Climate Change,0.0
+Florasulam,soil / forestry,kilogram,2.6860804886108875e-12,1,Climate Change,0.0
+Flusilazole,air / non-urban air or from high stacks,kilogram,1.0246486468153517e-12,1,Climate Change,0.0
+Propaquizafop,water / surface water,kilogram,1.1902994561295656e-12,0,Climate Change,0.0
+Phenoxy compounds,soil / forestry,kilogram,3.8787614531680387e-10,0,Climate Change,0.0
+Metamitron,water / surface water,kilogram,1.0716539967524238e-12,1,Climate Change,0.0
+Spirotetramat,water / surface water,kilogram,1.2305846605630255e-13,1,Climate Change,0.0
+Kresoxim-methyl,soil / forestry,kilogram,1.693681414214531e-12,1,Climate Change,0.0
+Lenacil,soil / forestry,kilogram,1.1961151279224087e-12,1,Climate Change,0.0
+Cyprodinil,soil / forestry,kilogram,2.1323810460906855e-12,1,Climate Change,0.0
+Tritosulfuron,soil / forestry,kilogram,2.7533591887997195e-12,0,Climate Change,0.0
+Fluoxastrobin,soil / forestry,kilogram,3.228197815681418e-12,0,Climate Change,0.0
+Amidosulfuron,soil / forestry,kilogram,6.100646850252317e-13,1,Climate Change,0.0
+Fenoxaprop-P,soil / forestry,kilogram,9.711225124970231e-13,0,Climate Change,0.0
+Cyprodinil,water / surface water,kilogram,7.353038139130354e-14,1,Climate Change,0.0
+Phenmedipham,water / surface water,kilogram,1.177284655374007e-13,1,Climate Change,0.0
+Tritosulfuron,water / surface water,kilogram,9.494341870344173e-14,0,Climate Change,0.0
+Fluoxastrobin,water / surface water,kilogram,1.1131716799237487e-13,0,Climate Change,0.0
+Desmedipham,water / surface water,kilogram,4.6475567124561097e-14,1,Climate Change,0.0
+Ametoctradin,water / surface water,kilogram,5.8599270855377786e-15,0,Climate Change,0.0
+Bromide,water,kilogram,0.0,1,Climate Change,0.0
+Copper oxychloride,water / surface water,kilogram,3.3603761210087854e-14,4,Climate Change,0.0
+Isoxaflutole,soil / forestry,kilogram,8.850240742547682e-14,1,Climate Change,0.0
+Chloridazon,water / surface water,kilogram,5.6317646977428923e-14,1,Climate Change,0.0
+Pyroxsulam,water / surface water,kilogram,1.6539569169337444e-13,0,Climate Change,0.0
+Sodium hexafluorophosphate,water,kilogram,0.0,0,Climate Change,0.0
+Pinoxaden,water / surface water,kilogram,2.8429583462188143e-13,0,Climate Change,0.0
+Triflusulfuron-methyl,soil / forestry,kilogram,1.183176181988046e-13,0,Climate Change,0.0
+Thifensulfuron,water / surface water,kilogram,7.692424013933985e-13,0,Climate Change,0.0
+Fluxapyroxad,water / surface water,kilogram,3.3437030453475633e-13,5,Climate Change,0.0
+Iodosulfuron-methyl-sodium,water / surface water,kilogram,1.3405190602917987e-13,1,Climate Change,0.0
+Ethofumesate,water / surface water,kilogram,1.719495794257225e-13,1,Climate Change,0.0
+Prochloraz,soil / forestry,kilogram,4.2567516064471456e-13,1,Climate Change,0.0
+Bixafen,water / surface water,kilogram,6.107454978808973e-13,0,Climate Change,0.0
+Epoxiconazole,water / surface water,kilogram,5.834468415692743e-13,5,Climate Change,0.0
+Fenpropimorph,water / surface water,kilogram,5.218623324841229e-13,1,Climate Change,0.0
+Rimsulfuron,water / surface water,kilogram,2.664415592275574e-13,1,Climate Change,0.0
+Mesosulfuron,soil / forestry,kilogram,5.450271142481317e-13,0,Climate Change,0.0
+Spiroxamine,water / surface water,kilogram,8.301374871942813e-13,1,Climate Change,0.0
+Pyraflufen-ethyl,soil / forestry,kilogram,4.5033538876774504e-14,3,Climate Change,0.0
+Lenacil,air / non-urban air or from high stacks,kilogram,3.259832550760842e-10,1,Climate Change,0.0
+Metrafenone,air / non-urban air or from high stacks,kilogram,7.000853249100153e-10,0,Climate Change,0.0
+Diquat,water / surface water,kilogram,3.817402675730698e-11,1,Climate Change,0.0
+Benalaxyl-M,air / non-urban air or from high stacks,kilogram,6.067136975915365e-09,0,Climate Change,0.0
+Benalaxyl-M,soil / agricultural,kilogram,5.4581204763367866e-08,0,Climate Change,0.0
+Tepraloxydim,soil / agricultural,kilogram,5.940418530877739e-07,0,Climate Change,0.0
+Pencycuron,air / non-urban air or from high stacks,kilogram,6.092609943899893e-08,0,Climate Change,0.0
+Methyl isobutyl ketone,water,kilogram,3.281987990627168e-06,0,Climate Change,0.0
+Cycloxydim,air / non-urban air or from high stacks,kilogram,6.778591062030651e-07,1,Climate Change,0.0
+Fenamidone,air / non-urban air or from high stacks,kilogram,7.296774606074406e-08,0,Climate Change,0.0
+Maleic hydrazide,air / non-urban air or from high stacks,kilogram,1.0323395481967554e-07,1,Climate Change,0.0
+Terbuthylazin,air / non-urban air or from high stacks,kilogram,9.319851260296705e-07,1,Climate Change,0.0
+Etofenprox,air / non-urban air or from high stacks,kilogram,7.437478867494509e-07,0,Climate Change,0.0
+Paclobutrazol,air / non-urban air or from high stacks,kilogram,9.281481548601488e-07,0,Climate Change,0.0
+Lithium hexafluorophosphate,water,kilogram,3.035018556707359e-06,0,Climate Change,0.0
+"Chlorinated solvents, unspecified",water,kilogram,1.6144138417452904e-06,2,Climate Change,0.0
+Mandipropamid,air / non-urban air or from high stacks,kilogram,1.710243659741666e-07,1,Climate Change,0.0
+Butatriene,air,kilogram,3.557567820859111e-06,0,Climate Change,0.0
+Metconazole,air / non-urban air or from high stacks,kilogram,1.202367677155071e-06,3,Climate Change,0.0
+Cymoxanil,air / non-urban air or from high stacks,kilogram,1.839374070597288e-07,1,Climate Change,0.0
+Thiacloprid,air / non-urban air or from high stacks,kilogram,1.6817964926433903e-06,0,Climate Change,0.0
+Phosphorus pentafluoride,air,kilogram,5.08410292257824e-06,0,Climate Change,0.0
+Boscalid,air / non-urban air or from high stacks,kilogram,1.883935763721993e-06,1,Climate Change,0.0
+Pronamide,air / non-urban air or from high stacks,kilogram,1.910387066970716e-06,1,Climate Change,0.0
+Dimethenamid-P,air / non-urban air or from high stacks,kilogram,2.9008613419138663e-06,3,Climate Change,0.0
+Diquat,air / non-urban air or from high stacks,kilogram,3.0170899122098096e-07,1,Climate Change,0.0
+Fluopyram,air / non-urban air or from high stacks,kilogram,2.2942475532421786e-06,3,Climate Change,0.0
+Haloxyfop-P,soil / agricultural,kilogram,2.4451555482486914e-06,0,Climate Change,0.0
+Fluopicolide,soil / agricultural,kilogram,3.568610717702489e-07,0,Climate Change,0.0
+Dimethomorph,air / non-urban air or from high stacks,kilogram,5.446528923186472e-08,1,Climate Change,0.0
+Pyridate,air / non-urban air or from high stacks,kilogram,3.651125804296871e-07,0,Climate Change,0.0
+Napropamide,soil / forestry,kilogram,3.0700579459246014e-07,1,Climate Change,0.0
+Amisulbrom,soil / agricultural,kilogram,1.2916162497123102e-08,0,Climate Change,0.0
+Chlorotoluron,air / non-urban air or from high stacks,kilogram,1.6239036294355175e-07,1,Climate Change,0.0
+Picoxystrobin,air / non-urban air or from high stacks,kilogram,4.961087278193425e-08,2,Climate Change,0.0
+Chlormequat chloride,soil / agricultural,kilogram,1.4720607452459252e-07,0,Climate Change,0.0
+Picloram,air / non-urban air or from high stacks,kilogram,5.654942303775776e-08,1,Climate Change,0.0
+Mecoprop-P,air / non-urban air or from high stacks,kilogram,8.68657400425131e-08,1,Climate Change,0.0
+Kaolin,soil / forestry,kilogram,6.763425076897763e-08,1,Climate Change,0.0
+Aclonifen,soil / forestry,kilogram,1.0456777822447104e-07,1,Climate Change,0.0
+Sulfur,soil / forestry,kilogram,7.412894554314969e-08,8,Climate Change,0.0
+Bentazone,soil / forestry,kilogram,1.118408948884169e-07,4,Climate Change,0.0
+Metaldehyde,soil / forestry,kilogram,8.869968482846361e-08,1,Climate Change,0.0
+Flurochloridone,air / non-urban air or from high stacks,kilogram,1.2527943782703751e-08,1,Climate Change,0.0
+Quinmerac,air / non-urban air or from high stacks,kilogram,9.222535792610471e-08,1,Climate Change,0.0
+Fluopicolide,air / non-urban air or from high stacks,kilogram,3.966796079841888e-08,0,Climate Change,0.0
+Pethoxamid,soil / forestry,kilogram,1.3339051729285894e-07,0,Climate Change,0.0
+Hexachloroethane,water,kilogram,1.847988804719505e-07,0,Climate Change,0.0
+Spinosad,air / non-urban air or from high stacks,kilogram,1.1951693468452403e-07,1,Climate Change,0.0
+Dimethachlor,soil / forestry,kilogram,1.387304949526474e-07,1,Climate Change,0.0
+Benthiavalicarb,soil / agricultural,kilogram,2.177222403195159e-08,0,Climate Change,0.0
+Phenoxy compounds,soil / agricultural,kilogram,3.441227439715068e-07,0,Climate Change,0.0
+Cyazofamid,air / non-urban air or from high stacks,kilogram,2.60053247656143e-08,1,Climate Change,0.0
+Haloxyfop-P,air / non-urban air or from high stacks,kilogram,2.126784881824057e-07,0,Climate Change,0.0
+Quizalofop-P,air / non-urban air or from high stacks,kilogram,2.2277191215393056e-07,1,Climate Change,0.0
+Pymetrozine,air / non-urban air or from high stacks,kilogram,2.6478508336654174e-07,1,Climate Change,0.0
+Ferrocyanide,water,kilogram,6.653912958928885e-07,0,Climate Change,0.0
+Aclonifen,air / non-urban air or from high stacks,kilogram,3.7754431730222737e-06,1,Climate Change,0.0
+Pencycuron,soil / agricultural,kilogram,5.481036262196802e-07,0,Climate Change,0.0
+Pyridate,soil / agricultural,kilogram,4.197698930842649e-06,0,Climate Change,0.0
+Bisphenol A,water,kilogram,1.1105858073061592,0,Climate Change,0.0
+Isophoronenitrile,water,kilogram,0.0008029507909544309,0,Climate Change,0.0
+Phthalic anhydride,water,kilogram,0.001975860609172229,0,Climate Change,0.0
+Butyric acid,water,kilogram,5.546728044796361e-05,0,Climate Change,0.0
+"1,1,2-Trichloroethane",air,kilogram,0.0007138919518091797,0,Climate Change,0.0
+Acrylate,air,kilogram,0.0009073764949946006,1,Climate Change,0.0
+Succinic acid,water,kilogram,0.00011886265367831748,0,Climate Change,0.0
+Dichloroethylene,air,kilogram,0.0014705786913582336,0,Climate Change,0.0
+Methyl methacrylate,water,kilogram,0.004122623316165401,0,Climate Change,0.0
+Acrylate,water,kilogram,0.006214467230138661,1,Climate Change,0.0
+"1,4-Diisopropylbenzene",air,kilogram,0.012869535289124559,0,Climate Change,0.0
+Cyclopropene,water,kilogram,0.013509972735923794,0,Climate Change,0.0
+Sodium hydroxide,water,kilogram,0.038650971220686246,2,Climate Change,0.0
+Isophorone,water,kilogram,0.00071050426819977,0,Climate Change,0.0
+Acetone cyanohydrin,water,kilogram,0.04106908604110657,0,Climate Change,0.0
+Lithium carbonate,water,kilogram,0.016516713144886543,0,Climate Change,0.0
+Methacrylamide sulfate,water,kilogram,0.08903238217597474,0,Climate Change,0.0
+Ammonium bisulfate,water,kilogram,0.09424423578238682,0,Climate Change,0.0
+Acetone cyanohydrin,air,kilogram,0.14517448110256267,0,Climate Change,0.0
+Hydrogen cyanide,air,kilogram,0.4094505191730248,0,Climate Change,0.0
+tert-Butanol,water / surface water,kilogram,0.5540729138274684,0,Climate Change,0.0
+"Carbon, organic, increase in soil or biomass stock",natural resource / in ground,kilogram,12.238389058488423,0,Climate Change,0.0
+"1,4-Diethylbenzene",water,kilogram,2.6580722931321175,0,Climate Change,0.0
+N,soil,kilogram,76.19305350274482,0,Climate Change,0.0
+tert-Butanol,air / urban air close to ground,kilogram,32.01310152861831,0,Climate Change,0.0
+Isophorondiamine,water,kilogram,0.0007822646487131601,0,Climate Change,0.0
+Pethoxamid,soil / agricultural,kilogram,0.00019931970408004505,0,Climate Change,0.0
+Fenamidone,soil / agricultural,kilogram,6.564327214964043e-07,0,Climate Change,0.0
+Thiacloprid,soil / agricultural,kilogram,1.512765226923202e-05,0,Climate Change,0.0
+Vinylidene fluoride,air,kilogram,3.1043979968724645e-05,0,Climate Change,0.0
+Propamocarb,air / non-urban air or from high stacks,kilogram,7.791176644238067e-07,1,Climate Change,0.0
+Etofenprox,soil / agricultural,kilogram,6.689964028907085e-06,0,Climate Change,0.0
+Mepiquat chloride,air / non-urban air or from high stacks,kilogram,6.965888217170508e-06,1,Climate Change,0.0
+Phenyl isocyanate,water,kilogram,1.4373467773572597e-05,0,Climate Change,0.0
+Paclobutrazol,soil / agricultural,kilogram,8.348632838703448e-06,0,Climate Change,0.0
+Prosulfocarb,air / non-urban air or from high stacks,kilogram,1.2224262616161428e-06,0,Climate Change,0.0
+Hexamethylene diisocyanate,water,kilogram,2.056832895806603e-05,0,Climate Change,0.0
+Clomazone,air / non-urban air or from high stacks,kilogram,1.085842888853071e-05,1,Climate Change,0.0
+Metazachlor,air / non-urban air or from high stacks,kilogram,1.3634558044349237e-05,1,Climate Change,0.0
+Kaolin,air / non-urban air or from high stacks,kilogram,1.3829699410382704e-05,1,Climate Change,0.0
+Sulfur,air / non-urban air or from high stacks,kilogram,1.5142921071103431e-05,8,Climate Change,0.0
+Pentachlorophenol,water,kilogram,0.00011432381281420083,4,Climate Change,0.0
+Butyl acrylate,water,kilogram,5.5399662897347985e-05,0,Climate Change,0.0
+Metaldehyde,air / non-urban air or from high stacks,kilogram,1.7880210234071405e-05,1,Climate Change,0.0
+Pethoxamid,air / non-urban air or from high stacks,kilogram,2.2161966573326904e-05,0,Climate Change,0.0
+Dimethachlor,air / non-urban air or from high stacks,kilogram,3.035843622797728e-05,1,Climate Change,0.0
+Isophorondiisocyanate,water,kilogram,8.774512419625595e-05,0,Climate Change,0.0
+Vinylidene chloride,air,kilogram,0.00034692048865461955,0,Climate Change,0.0
+Hexamethylenediamine,water,kilogram,0.00015033407416003091,0,Climate Change,0.0
+Napropamide,air / non-urban air or from high stacks,kilogram,6.639518909640066e-05,1,Climate Change,0.0
+"1,1,2-Trichloroethane",water,kilogram,0.00045888019738356896,0,Climate Change,0.0
+"1-Chloro-1,1-difluoroethane",air,kilogram,0.0004961891738243349,0,Climate Change,0.0
+Prosulfocarb,soil / agricultural,kilogram,1.0997198597824672e-05,0,Climate Change,0.0
+Pendimethalin,soil / forestry,kilogram,6.453164481667112e-08,4,Climate Change,0.0
+Metazachlor,soil / forestry,kilogram,3.956081978651229e-08,1,Climate Change,0.0
+Tepraloxydim,soil / forestry,kilogram,4.5858661029278297e-10,0,Climate Change,0.0
+Tepraloxydim,air / non-urban air or from high stacks,kilogram,5.7520308947692034e-08,0,Climate Change,0.0
+Pyridate,soil / forestry,kilogram,1.0593781893016115e-09,0,Climate Change,0.0
+Pinoxaden,air / non-urban air or from high stacks,kilogram,3.45200530344219e-09,0,Climate Change,0.0
+Prosulfocarb,water / surface water,kilogram,1.5460668953916324e-10,0,Climate Change,0.0
+Ethofumesate,air / non-urban air or from high stacks,kilogram,1.3590060864769693e-09,1,Climate Change,0.0
+Clomazone,water / surface water,kilogram,1.1622037031699014e-09,1,Climate Change,0.0
+Dicamba,soil / forestry,kilogram,1.297788585072671e-09,4,Climate Change,0.0
+Mepiquat chloride,water / surface water,kilogram,1.1753401780477694e-09,1,Climate Change,0.0
+Iodosulfuron-methyl-sodium,air / non-urban air or from high stacks,kilogram,1.6276984514981856e-09,1,Climate Change,0.0
+Pymetrozine,soil / forestry,kilogram,1.2937542748698013e-09,1,Climate Change,0.0
+Metazachlor,water / surface water,kilogram,1.364166211148426e-09,1,Climate Change,0.0
+Dimethomorph,soil / forestry,kilogram,1.998469452127582e-10,1,Climate Change,0.0
+Fenoxaprop-P,soil / agricultural,kilogram,3.658476347168092e-09,0,Climate Change,0.0
+Dodecanol,soil / agricultural,kilogram,2.0832520829918843e-10,1,Climate Change,0.0
+Pencycuron,soil / forestry,kilogram,2.2355327933655465e-10,0,Climate Change,0.0
+Thifensulfuron,air / non-urban air or from high stacks,kilogram,5.579060236985124e-09,0,Climate Change,0.0
+Propaquizafop,air / non-urban air or from high stacks,kilogram,3.1553206255591278e-09,0,Climate Change,0.0
+Flufenacet,soil / forestry,kilogram,7.646091793508025e-10,2,Climate Change,0.0
+Benzo(a)pyrene,water,kilogram,2.7635229422128515e-09,4,Climate Change,0.0
+Fenamidone,soil / forestry,kilogram,2.6773713590598953e-10,0,Climate Change,0.0
+Flupyrsulfuron-methyl sodium,soil / agricultural,kilogram,7.3979939871978845e-09,0,Climate Change,0.0
+Laminarin,soil / agricultural,kilogram,6.661969832442409e-09,0,Climate Change,0.0
+Terbuthylazin,soil / forestry,kilogram,3.404986943661055e-09,1,Climate Change,0.0
+Bixafen,air / non-urban air or from high stacks,kilogram,7.415855028018636e-09,0,Climate Change,0.0
+Cycloxydim,soil / forestry,kilogram,4.489069454542036e-09,1,Climate Change,0.0
+Kaolin,water / surface water,kilogram,2.332215553460455e-09,1,Climate Change,0.0
+Fluopicolide,soil / forestry,kilogram,1.455517995417678e-10,0,Climate Change,0.0
+Mesosulfuron,soil / agricultural,kilogram,2.0532618255890285e-09,0,Climate Change,0.0
+Mecoprop-P,soil / forestry,kilogram,1.0788464494734352e-09,1,Climate Change,0.0
+Flurochloridone,soil / forestry,kilogram,5.724958586884999e-11,1,Climate Change,0.0
+Quinmerac,soil / forestry,kilogram,2.6761223268369845e-10,1,Climate Change,0.0
+Deltamethrin,soil / forestry,kilogram,2.9400356202061147e-10,4,Climate Change,0.0
+Thiacloprid,water / surface water,kilogram,2.8386771513983827e-10,0,Climate Change,0.0
+Desmedipham,air / non-urban air or from high stacks,kilogram,3.6737429416123136e-10,1,Climate Change,0.0
+Prohexadione calcium,air / non-urban air or from high stacks,kilogram,9.432937106914832e-10,1,Climate Change,0.0
+Boscalid,water / surface water,kilogram,3.1671026403460436e-10,1,Climate Change,0.0
+Florasulam,air / non-urban air or from high stacks,kilogram,1.1246618852929602e-09,1,Climate Change,0.0
+Ametoctradin,air / non-urban air or from high stacks,kilogram,4.63140243859703e-11,0,Climate Change,0.0
+Kresoxim-methyl,air / non-urban air or from high stacks,kilogram,6.90306315260188e-10,1,Climate Change,0.0
+Chloridazon,air / non-urban air or from high stacks,kilogram,4.451073919873629e-10,1,Climate Change,0.0
+Difenoconazole,water / surface water,kilogram,4.173081994280481e-10,5,Climate Change,0.0
+Cyprodinil,air / non-urban air or from high stacks,kilogram,8.928279392394654e-10,1,Climate Change,0.0
+Phenmedipham,air / non-urban air or from high stacks,kilogram,9.306325868683509e-10,1,Climate Change,0.0
+Tritosulfuron,air / non-urban air or from high stacks,kilogram,1.1528314569927894e-09,0,Climate Change,0.0
+Fluoxastrobin,air / non-urban air or from high stacks,kilogram,1.3516464206154314e-09,0,Climate Change,0.0
+Spinosad,soil / forestry,kilogram,5.620849195835335e-10,1,Climate Change,0.0
+Pyroxsulam,air / non-urban air or from high stacks,kilogram,2.008108192598238e-09,0,Climate Change,0.0
+Haloxyfop-P,soil / forestry,kilogram,6.170916586047788e-10,0,Climate Change,0.0
+Quizalofop-P,soil / forestry,kilogram,6.465764841776463e-10,1,Climate Change,0.0
+Cyazofamid,soil / forestry,kilogram,9.542011790124494e-11,1,Climate Change,0.0
+"Herbicides, unspecified",soil / forestry,kilogram,6.978370809597888e-10,4,Climate Change,0.0
+Chlorothalonil,water / surface water,kilogram,1.028269589193027e-10,5,Climate Change,0.0
+Propamocarb,water / surface water,kilogram,9.857862126341778e-11,1,Climate Change,0.0
+Clopyralid,soil / forestry,kilogram,7.031246194551008e-10,3,Climate Change,0.0
+Imazamox,soil / forestry,kilogram,3.5283124699390676e-09,3,Climate Change,0.0
+Fenpropimorph,air / non-urban air or from high stacks,kilogram,6.0752936223561185e-09,1,Climate Change,0.0
+Aclonifen,water / surface water,kilogram,3.605785550556668e-09,1,Climate Change,0.0
+Pirimicarb,air / non-urban air or from high stacks,kilogram,2.2887077274787007e-08,1,Climate Change,0.0
+Trinexapac-ethyl,air / non-urban air or from high stacks,kilogram,2.7607485606549377e-08,1,Climate Change,0.0
+Thiacloprid,soil / forestry,kilogram,8.232163894914665e-09,0,Climate Change,0.0
+Boscalid,soil / forestry,kilogram,9.184597425378869e-09,1,Climate Change,0.0
+Pinoxaden,soil / agricultural,kilogram,3.105951832705128e-08,0,Climate Change,0.0
+Cupric hydroxide,air / non-urban air or from high stacks,kilogram,2.8693247064654108e-09,1,Climate Change,0.0
+Amisulbrom,air / non-urban air or from high stacks,kilogram,1.4357347326713562e-09,0,Climate Change,0.0
+Napropamide,water / surface water,kilogram,1.0586406714073266e-08,1,Climate Change,0.0
+Fluopyram,soil / forestry,kilogram,1.123122078078026e-08,3,Climate Change,0.0
+Tembotrione,air / non-urban air or from high stacks,kilogram,1.7070996844261138e-08,2,Climate Change,0.0
+Thifensulfuron,soil / agricultural,kilogram,5.018846275243757e-08,0,Climate Change,0.0
+Propaquizafop,soil / agricultural,kilogram,2.836217620608233e-08,0,Climate Change,0.0
+Benthiavalicarb,air / non-urban air or from high stacks,kilogram,2.420156705993442e-09,0,Climate Change,0.0
+Thiencarbazone-methyl,air / non-urban air or from high stacks,kilogram,8.935328652449945e-09,1,Climate Change,0.0
+"Acidity, unspecified",water,kilogram,6.43726727579739e-08,1,Climate Change,0.0
+Propamocarb,soil / forestry,kilogram,2.85878000341498e-09,1,Climate Change,0.0
+Phenoxy compounds,air / non-urban air or from high stacks,kilogram,3.828044533127756e-08,0,Climate Change,0.0
+Bixafen,soil / agricultural,kilogram,6.672437252925223e-08,0,Climate Change,0.0
+Dimethenamid-P,soil / forestry,kilogram,4.323936326081784e-08,3,Climate Change,0.0
+Copper oxide,air / non-urban air or from high stacks,kilogram,4.423890970551809e-09,1,Climate Change,0.0
+Prosulfocarb,soil / forestry,kilogram,4.483594234735701e-09,0,Climate Change,0.0
+Clomazone,soil / forestry,kilogram,3.370390736315432e-08,1,Climate Change,0.0
+Mepiquat chloride,soil / forestry,kilogram,3.408486624710401e-08,1,Climate Change,0.0
+Foramsulfuron,air / non-urban air or from high stacks,kilogram,4.2381988098361335e-08,1,Climate Change,0.0
+Zoxamide,air / non-urban air or from high stacks,kilogram,5.233484716878704e-09,1,Climate Change,0.0
+Diquat,soil / forestry,kilogram,1.1070467290456908e-09,1,Climate Change,0.0
+Spirotetramat,air / non-urban air or from high stacks,kilogram,9.725944787745606e-10,1,Climate Change,0.0
+Maleic hydrazide,soil / forestry,kilogram,3.787915323953991e-10,1,Climate Change,0.0
+Mandipropamid,soil / forestry,kilogram,6.275317332128648e-10,1,Climate Change,0.0
+Rimsulfuron,air / non-urban air or from high stacks,kilogram,3.235213414882965e-09,1,Climate Change,0.0
+Mancozeb,water / surface water,kilogram,4.0318640300774107e-10,6,Climate Change,0.0
+Ametoctradin,soil / agricultural,kilogram,4.1665041659837686e-10,0,Climate Change,0.0
+Metaldehyde,water / surface water,kilogram,3.0586095712756903e-09,1,Climate Change,0.0
+Metrafenone,soil / agricultural,kilogram,6.299038106520515e-09,0,Climate Change,0.0
+Spiroxamine,air / non-urban air or from high stacks,kilogram,1.0079778265327157e-08,1,Climate Change,0.0
+Pethoxamid,water / surface water,kilogram,4.599672903495952e-09,0,Climate Change,0.0
+Etofenprox,soil / forestry,kilogram,3.640930958433796e-09,0,Climate Change,0.0
+Tritosulfuron,soil / agricultural,kilogram,1.0372634765383562e-08,0,Climate Change,0.0
+Fluoxastrobin,soil / agricultural,kilogram,1.2161478425769393e-08,0,Climate Change,0.0
+Novaluron,air / non-urban air or from high stacks,kilogram,6.252393075265348e-10,1,Climate Change,0.0
+Fenpropidin,air / non-urban air or from high stacks,kilogram,1.5550907442770206e-08,1,Climate Change,0.0
+Metamitron,air / non-urban air or from high stacks,kilogram,8.501117499088125e-09,1,Climate Change,0.0
+Paclobutrazol,soil / forestry,kilogram,4.543641184382918e-09,0,Climate Change,0.0
+Cymoxanil,soil / forestry,kilogram,6.749129678003042e-10,1,Climate Change,0.0
+Dimethachlor,water / surface water,kilogram,4.783810343308734e-09,1,Climate Change,0.0
+Pyroxsulam,soil / agricultural,kilogram,1.8068011514461065e-08,0,Climate Change,0.0
+Asulam,air / non-urban air or from high stacks,kilogram,4.9836609606195395e-09,1,Climate Change,0.0
+MCPB,soil / forestry,kilogram,7.450439339082768e-09,4,Climate Change,0.0
+Metribuzin,soil / forestry,kilogram,7.782128169006322e-10,3,Climate Change,0.0
+Chlormequat chloride,air / non-urban air or from high stacks,kilogram,1.6360721609412082e-08,0,Climate Change,0.0
+Pronamide,soil / forestry,kilogram,5.543008837408848e-09,1,Climate Change,0.0
+Isoproturon,air / non-urban air or from high stacks,kilogram,1.5787748920021824e-08,1,Climate Change,0.0
+Metconazole,soil / forestry,kilogram,5.886009853444525e-09,3,Climate Change,0.0
+Pyrimethanil,water / surface water,kilogram,5.877338920406509e-22,1,Climate Change,0.0

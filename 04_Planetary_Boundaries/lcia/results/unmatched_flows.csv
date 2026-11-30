@@ -1,0 +1,473 @@
+code,name,categories,unit,in_cf_table,max_abs_per_unit_activity,has_Nitrogen Cycle,has_Climate Change,has_Ocean Acidification,has_Change in Biosphere Integrity,has_Phosphorus Cycle,has_Atmospheric Aerosol Loading,has_Freshwater Use,has_Stratospheric Ozone Depletion,has_Land-system Change
+8459e05b-786c-4438-b630-bf2a8fa9320f,Silicon dioxide,natural resource / in ground,kilogram,False,0.003083245181248817,False,False,False,False,False,False,False,False,False
+e3d8f591-eebc-5352-a8da-6679ad35eb94,Isobutane,air,kilogram,False,0.0006230206916248121,False,False,False,False,False,False,False,False,False
+a25c6394-6503-51c2-9370-9acb6b167ad1,tert-Butanol,air / urban air close to ground,kilogram,False,0.000269020318397592,False,False,False,False,False,False,False,False,False
+N_supply,N,soil,kilogram,False,0.0002100398111915969,True,False,False,False,False,False,False,False,False
+3dd549fd-825c-4ceb-a5f9-2988d322dc5d,Ethyl benzene,water,kilogram,False,0.00018803231729949604,False,False,False,False,False,False,False,False,False
+e4f58170-4339-44d0-bec7-bdf6445b45ee,Styrene,water,kilogram,False,3.733914501532768e-05,False,False,False,False,False,False,False,False,False
+377e0c47-28cc-4280-b790-0b4601340748,"1,4-Diethylbenzene",water,kilogram,False,2.1272755652492523e-05,False,False,False,False,False,False,False,False,False
+48fececf-9b55-408d-9782-72057c79effe,Propylene oxide,water,kilogram,False,1.8951060453183372e-05,False,False,False,False,False,False,False,False,False
+9c77a9ae-fcb2-48ed-ae10-4dda59dd6c61,"Carbon, organic, increase in soil or biomass stock",natural resource / in ground,kilogram,False,1.8051384600653507e-05,False,False,False,False,False,False,False,False,False
+580cbc23-1567-5b00-a6e0-df2e01c7d857,tert-Butanol,water / surface water,kilogram,False,4.656120918496694e-06,False,False,False,False,False,False,False,False,False
+80c486c9-883c-4623-b3b7-31e16c87a0d0,Hydrogen cyanide,air,kilogram,False,1.061223785793558e-06,False,False,False,False,False,False,False,False,False
+7695f845-0375-4e80-baf4-1f4887d2706a,Acetone cyanohydrin,air,kilogram,False,4.789100201054578e-07,False,False,False,False,False,False,False,False,False
+a1935676-3d13-4a3a-af42-a151c725ed77,Ammonium bisulfate,water,kilogram,False,3.1089836526272475e-07,False,False,False,False,False,False,False,False,False
+ac52a8fa-d727-454e-9769-293445220f7b,Methacrylamide sulfate,water,kilogram,False,2.937051995373928e-07,False,False,False,False,False,False,False,False,False
+97f92a10-ea74-463f-a9d7-3c852b6aab4c,Formic acid,water,kilogram,False,1.848035571270091e-07,False,False,False,False,False,False,False,False,False
+153a660d-e8e6-4772-8930-ab0b29373b5c,Lithium carbonate,water,kilogram,False,1.3942181709794212e-07,False,False,False,False,False,False,False,False,False
+3c2c7db5-9b80-41c0-a608-737ac4f85e8d,Acetone cyanohydrin,water,kilogram,False,1.332619029282643e-07,False,False,False,False,False,False,False,False,False
+dd2de267-04ee-40e1-99e0-19e5ddf722ca,Sodium hydroxide,water,kilogram,False,8.636571854973405e-08,False,False,False,False,False,False,False,False,False
+c2f5d202-daf5-4e73-87ec-2c4fc75b832c,Methyl acetate,water,kilogram,False,6.794895967232203e-08,False,False,False,False,False,False,False,False,False
+92f2b1f7-389c-5e44-8224-8b1f2ed4e8a4,Butadiene,water,kilogram,False,6.434008107155653e-08,False,False,False,False,False,False,False,False,False
+0bb38d46-04e7-52f2-99de-5861a8220a49,Bisphenol A,water,kilogram,False,4.2168370131297204e-08,False,False,False,False,False,False,False,False,False
+d32a66d3-d6a2-1de6-f9df-b471c4bf51ff,Cyclopropene,water,kilogram,False,3.8099670431860097e-08,False,False,False,False,False,False,False,False,False
+1b279330-0469-4d04-9fe2-4e9a38011f0c,o-Xylene,water,kilogram,False,2.8509272376609746e-08,False,False,False,False,False,False,False,False,False
+43a7aa3a-a34d-467a-943f-4a263ebe8df3,Ethyl acetate,water,kilogram,False,2.7777812223597586e-08,False,False,False,False,False,False,False,False,False
+2f2450fa-6720-4b59-9876-10a9ee843958,Propionic acid,water,kilogram,False,1.9976660657020245e-08,False,False,False,False,False,False,False,False,False
+485165cd-8858-47a9-8dd8-a1590a98b296,"1,4-Diisopropylbenzene",air,kilogram,False,1.7180002075102477e-08,False,False,False,False,False,False,False,False,False
+37f69770-85d0-4af3-a612-41e9d314f5bb,Acrylate,water,kilogram,False,1.4553580454106985e-08,False,False,False,False,False,False,False,False,False
+8ee5fbb2-6554-4247-b05e-e28bec888fae,Methyl methacrylate,water,kilogram,False,1.3457581228903741e-08,False,False,False,False,False,False,False,False,False
+56cb6c48-aa39-5a17-b555-ac1afc73a4db,Dichloroethylene,air,kilogram,False,1.0375112530677101e-08,False,False,False,False,False,False,False,False,False
+e1785dee-a0ad-44dd-a647-11665a0947dd,Succinic acid,water,kilogram,False,8.5614360120039e-09,False,False,False,False,False,False,False,False,False
+de1404ca-49c3-5fc1-84d2-020a8979e62a,Acrylate,air,kilogram,False,6.898769773669763e-09,False,False,False,False,False,False,False,False,False
+b32061b1-8d24-4663-b10d-0a1c705f2937,"1,1,2-Trichloroethane",air,kilogram,False,5.036595034529805e-09,False,False,False,False,False,False,False,False,False
+1d9dcb78-84ed-4007-94b9-1d31dd0ef57a,Butyric acid,water,kilogram,False,3.995195773739206e-09,False,False,False,False,False,False,False,False,False
+f167e006-b082-4eb5-94e4-52a068a4a91c,Phthalic anhydride,water,kilogram,False,3.759760647366536e-09,False,False,False,False,False,False,False,False,False
+d9748d02-bca8-4ace-8de3-131e8c2ba6eb,Isophoronenitrile,water,kilogram,False,3.1184258149093795e-09,False,False,False,False,False,False,False,False,False
+627967dd-1a33-4965-a05b-84d5131a21a8,Isophorondiamine,water,kilogram,False,3.038086894217639e-09,False,False,False,False,False,False,False,False,False
+6bc76e3f-db33-48ec-b6fb-de9847be7999,Isophorone,water,kilogram,False,2.7593905834650617e-09,False,False,False,False,False,False,False,False,False
+231bcbc6-ce4d-5550-8244-9431031dea95,Pethoxamid,soil / agricultural,kilogram,False,1.6060651606166836e-09,False,False,False,False,False,False,False,False,False
+86a36e82-82d0-51cb-a563-6e3f7b5c1ae5,Pentachlorophenol,water,kilogram,False,8.065684820908448e-10,False,False,False,False,False,False,False,False,False
+b4f381ed-345e-48eb-b85a-c8b3f4730af1,Prosulfocarb,soil / agricultural,kilogram,False,6.439696262227494e-10,False,False,False,False,False,False,False,False,False
+ba781ac6-cdf1-4a09-86b5-76b19ed3438b,"1-Chloro-1,1-difluoroethane",air,kilogram,False,6.315333065037323e-10,False,False,False,False,False,False,False,False,False
+c491a3e4-8bf5-57b9-a2e8-b154e8620155,"1,1,2-Trichloroethane",water,kilogram,False,5.840476649058855e-10,False,False,False,False,False,False,False,False,False
+8812d4ee-4378-5a3b-a411-4bed7f882737,Napropamide,air / non-urban air or from high stacks,kilogram,False,5.586054170894903e-10,False,False,False,False,False,False,False,False,False
+2a509fde-57c4-4c5c-87ef-8af7f9cd46d2,Hexamethylenediamine,water,kilogram,False,5.496742596658804e-10,False,False,False,False,False,False,False,False,False
+446e7a93-6ac4-4bdf-b97d-03f683c7488c,Isobutanol,water,kilogram,False,5.299905451176658e-10,False,False,False,False,False,False,False,False,False
+85fa4541-289d-4e24-9664-09efa68fe470,Methyl acrylate,water,kilogram,False,4.511622537847595e-10,False,False,False,False,False,False,False,False,False
+f4058eae-c559-5758-8960-382b3a353b27,Vinylidene chloride,air,kilogram,False,4.415490197227888e-10,False,False,False,False,False,False,False,False,False
+258d63df-d925-4461-8b00-a54d10f41b22,Isophorondiisocyanate,water,kilogram,False,3.407763757391642e-10,False,False,False,False,False,False,False,False,False
+6dbbff87-f724-5cc7-adb2-e5d64b3741e6,Dimethachlor,air / non-urban air or from high stacks,kilogram,False,2.558191152823169e-10,False,False,False,False,False,False,False,False,False
+3fdc4e95-dc17-5f9f-9ddc-251ecd7c66c0,"Hydrocarbons, unspecified",air,kilogram,False,2.1564691947624307e-10,False,False,False,False,False,False,False,False,False
+cfaf5eee-7c75-530c-802c-bdc63eddb00d,Pethoxamid,air / non-urban air or from high stacks,kilogram,False,1.785525633323169e-10,False,False,False,False,False,False,False,False,False
+4dc6a686-c08f-5570-a99b-35fc9fae2c30,Metaldehyde,air / non-urban air or from high stacks,kilogram,False,1.4845580032279687e-10,False,False,False,False,False,False,False,False,False
+3556f83e-5767-41f9-b29a-5b2e7d59a95b,Butyl acrylate,water,kilogram,False,1.4742157505783774e-10,False,False,False,False,False,False,False,False,False
+2deddc7a-c61c-5108-83f5-42d97a7f9f20,Sulfur,air / non-urban air or from high stacks,kilogram,False,1.276012155113768e-10,False,False,False,False,False,False,False,False,False
+53f7bad5-fba1-54ca-94af-7abfbc18d21e,Thiacloprid,soil / agricultural,kilogram,False,1.2743144495910853e-10,False,False,False,False,False,False,False,False,False
+80e34550-8506-505d-add4-bf58e9388b37,Kaolin,air / non-urban air or from high stacks,kilogram,False,1.1613830298545313e-10,False,False,False,False,False,False,False,False,False
+df3bc23b-891d-52d8-88c2-24267061ac60,Metazachlor,air / non-urban air or from high stacks,kilogram,False,1.1489328863904834e-10,False,False,False,False,False,False,False,False,False
+75c80de0-a0fa-45e2-9f7b-f6fa4e4431e1,Dichloromethane,water,kilogram,False,9.104724630345427e-11,False,False,False,False,False,False,False,False,False
+3b772c46-e907-5314-943d-5cebd1fd1684,Clomazone,air / non-urban air or from high stacks,kilogram,False,9.017057006502176e-11,False,False,False,False,False,False,False,False,False
+81be176b-9cb5-4d98-8d12-533246c4ade8,Hexamethylene diisocyanate,water,kilogram,False,7.520504619843158e-11,False,False,False,False,False,False,False,False,False
+a84148b4-4ca4-50bf-b4d4-32de99ee1a56,Prosulfocarb,air / non-urban air or from high stacks,kilogram,False,7.158236769250249e-11,False,False,False,False,False,False,False,False,False
+af63afdf-d404-5ef3-9c54-536f670d9483,Paclobutrazol,soil / agricultural,kilogram,False,7.035078653511044e-11,False,False,False,False,False,False,False,False,False
+7e8b1c29-258d-4484-92bb-5c7e73b5bbaa,Phenyl isocyanate,water,kilogram,False,6.835027189088228e-11,False,False,False,False,False,False,False,False,False
+ac399e1a-fae6-55d4-97d5-572a4e45f523,Mepiquat chloride,air / non-urban air or from high stacks,kilogram,False,5.866268938070335e-11,False,False,False,False,False,False,False,False,False
+8a639de0-198e-54ba-beb3-981536945453,Etofenprox,soil / agricultural,kilogram,False,5.6373808792183314e-11,False,False,False,False,False,False,False,False,False
+328fee4e-5999-503f-b601-f69a0d637e8d,Propamocarb,air / non-urban air or from high stacks,kilogram,False,4.567482449595264e-11,False,False,False,False,False,False,False,False,False
+3cee5c55-b34f-5a31-84bd-77661cd6a885,Vinylidene fluoride,air,kilogram,False,3.9511759523916434e-11,False,False,False,False,False,False,False,False,False
+8cc320a2-800f-5512-82c3-53ab5ef1030f,Fenamidone,soil / agricultural,kilogram,False,3.8482569086555794e-11,False,False,False,False,False,False,False,False,False
+46bce580-a40e-4bb4-a835-083a519f3b50,Pyridate,soil / agricultural,kilogram,False,3.537242889079273e-11,False,False,False,False,False,False,False,False,False
+3801ac00-aef4-4224-8d04-9d6734794719,Trichloroethylene,water,kilogram,False,3.521112535693291e-11,False,False,False,False,False,False,False,False,False
+810479f2-5c15-57e7-8758-8c4a69dc8318,Pencycuron,soil / agricultural,kilogram,False,3.21319077673491e-11,False,False,False,False,False,False,False,False,False
+7b58789b-0164-5c36-a052-c4ed278ddb01,Aclonifen,air / non-urban air or from high stacks,kilogram,False,3.162533289660377e-11,False,False,False,False,False,False,False,False,False
+beae6d75-2c1a-56a2-9143-ac77d23bef77,Fluopicolide,soil / agricultural,kilogram,False,2.0920545851814538e-11,False,False,False,False,False,False,False,False,False
+70cb318e-811f-5db1-bd98-16670e6d92e2,Haloxyfop-P,soil / agricultural,kilogram,False,2.060435036502833e-11,False,False,False,False,False,False,False,False,False
+9a6a69f0-ff7c-5940-ad58-cc0df79900d3,Fluopyram,air / non-urban air or from high stacks,kilogram,False,1.9332759719743505e-11,False,False,False,False,False,False,False,False,False
+3d1557e5-04b4-53e4-a30b-c227df0e1f14,Diquat,air / non-urban air or from high stacks,kilogram,False,1.7687322277631874e-11,False,False,False,False,False,False,False,False,False
+0747406d-1fdc-5283-9a09-3101921c1d66,Dimethenamid-P,air / non-urban air or from high stacks,kilogram,False,1.6546398462621145e-11,False,False,False,False,False,False,False,False,False
+ed0b3e63-0d5f-511c-b5ef-7581c9eb9d8f,Pronamide,air / non-urban air or from high stacks,kilogram,False,1.6098112750250625e-11,False,False,False,False,False,False,False,False,False
+f8f3e2b7-4b38-5bc4-99b7-cf87225cb536,Boscalid,air / non-urban air or from high stacks,kilogram,False,1.565297674405238e-11,False,False,False,False,False,False,False,False,False
+26fa5bf3-0d4c-5aa3-b9c0-b4216a679893,Phosphorus pentafluoride,air,kilogram,False,1.5599110917877238e-11,False,False,False,False,False,False,False,False,False
+c5564a8b-8793-5eba-91a3-35bc57db5c7d,Thiacloprid,air / non-urban air or from high stacks,kilogram,False,1.4167021029258972e-11,False,False,False,False,False,False,False,False,False
+9d6fa7be-304e-5e1f-8efd-30f13ca61230,Cymoxanil,air / non-urban air or from high stacks,kilogram,False,1.0783106543869086e-11,False,False,False,False,False,False,False,False,False
+60340c7f-e9ce-474f-ac08-a6d4d9f864fc,Monochloroethane,water,kilogram,False,1.0274461248366983e-11,False,False,False,False,False,False,False,False,False
+7e18f73b-81f1-5916-ab18-2ee74cf99fcf,Metconazole,air / non-urban air or from high stacks,kilogram,False,1.0131830631864319e-11,False,False,False,False,False,False,False,False,False
+185ad067-02f3-4e37-a2d0-43a8735d9f43,Butatriene,air,kilogram,False,1.0085410568434519e-11,False,False,False,False,False,False,False,False,False
+9607fc7e-f6c3-52d5-8983-e178dbf88c85,Mandipropamid,air / non-urban air or from high stacks,kilogram,False,1.002609523193567e-11,False,False,False,False,False,False,False,False,False
+f6f5933a-5119-41aa-a5ec-7919706c59f2,"Chlorinated solvents, unspecified",water,kilogram,False,9.378964479117175e-12,False,False,False,False,False,False,False,False,False
+d8f3a308-175d-5582-a747-5e950f1881bf,Lithium hexafluorophosphate,water,kilogram,False,9.31208344470386e-12,False,False,False,False,False,False,False,False,False
+18e36821-2c5f-56e9-936f-423d1980ff9a,Paclobutrazol,air / non-urban air or from high stacks,kilogram,False,7.821155149238034e-12,False,False,False,False,False,False,False,False,False
+93db5191-c13b-5e45-8ef6-4dd4ce975b37,Chlorpyrifos methyl,air / non-urban air or from high stacks,kilogram,False,7.1867203857348084e-12,False,False,False,False,False,False,False,False,False
+04abe114-7939-4935-9281-49e5d89cc1bc,"Hydrocarbons, aromatic",water,kilogram,False,7.028157615117359e-12,False,False,False,False,False,False,False,False,False
+fa910395-59ec-5235-a4ab-06a67c8303f5,Etofenprox,air / non-urban air or from high stacks,kilogram,False,6.267283497494932e-12,False,False,False,False,False,False,False,False,False
+1245ede5-a7df-53ad-b953-8db1cc8f18b1,Terbuthylazin,air / non-urban air or from high stacks,kilogram,False,6.2083683839991495e-12,False,False,False,False,False,False,False,False,False
+fea6831b-cc85-58f4-8936-7c61fd4c0054,Maleic hydrazide,air / non-urban air or from high stacks,kilogram,False,6.051964913278926e-12,False,False,False,False,False,False,False,False,False
+63b71b3f-363f-5dfe-94e7-23d733e6adc1,Fenamidone,air / non-urban air or from high stacks,kilogram,False,4.277645274100183e-12,False,False,False,False,False,False,False,False,False
+17fe2e99-10c0-5735-803a-421d19adf688,Cycloxydim,air / non-urban air or from high stacks,kilogram,False,4.2051293293700835e-12,False,False,False,False,False,False,False,False,False
+f9d36529-abde-4ed2-a82c-d365ae2c713f,Methyl isobutyl ketone,water,kilogram,False,4.0154015880909944e-12,False,False,False,False,False,False,False,False,False
+e4ddfc9a-9761-5606-a391-8e7fb4bae762,Pencycuron,air / non-urban air or from high stacks,kilogram,False,3.571718401684511e-12,False,False,False,False,False,False,False,False,False
+8fe1115a-bc68-5ae6-a63d-3556d1178542,Methylchloride,water,kilogram,False,3.558405333300088e-12,False,False,False,False,False,False,False,False,False
+7d685caf-34cf-5466-b048-6841a368dcee,Tepraloxydim,soil / agricultural,kilogram,False,3.4397793772480036e-12,False,False,False,False,False,False,False,False,False
+7f029e44-eb18-52e0-849d-9a90aaa26972,Benalaxyl-M,soil / agricultural,kilogram,False,3.199756676275188e-12,False,False,False,False,False,False,False,False,False
+9c053a35-50c0-51ff-8f36-e8b8ec69febb,Dimethomorph,air / non-urban air or from high stacks,kilogram,False,3.192961269367523e-12,False,False,False,False,False,False,False,False,False
+a3625692-9b0d-53a9-8464-86d0f3d9cd1e,Pyridate,air / non-urban air or from high stacks,kilogram,False,3.0766662881633467e-12,False,False,False,False,False,False,False,False,False
+d089909a-952e-5154-921b-d18daab00ab1,Napropamide,soil / forestry,kilogram,False,2.5595927999995634e-12,False,False,False,False,False,False,False,False,False
+6d8d7abc-7128-5f98-af70-19199e720215,Fluopicolide,air / non-urban air or from high stacks,kilogram,False,2.325485905802446e-12,False,False,False,False,False,False,False,False,False
+1591e09e-283f-4000-8b28-978122005557,Ferrocyanide,water,kilogram,False,2.24388333215388e-12,False,False,False,False,False,False,False,False,False
+fb8c01dd-00f5-52fb-8bce-73385c4f8c96,Pymetrozine,air / non-urban air or from high stacks,kilogram,False,2.2166147343121417e-12,False,False,False,False,False,False,False,False,False
+9bb4d213-9c09-5f63-b0bd-c64dac2574d3,Quizalofop-P,air / non-urban air or from high stacks,kilogram,False,1.875352161943024e-12,False,False,False,False,False,False,False,False,False
+9de9aefa-eff9-554b-a460-b8a9da9e5f4f,Haloxyfop-P,air / non-urban air or from high stacks,kilogram,False,1.7921554445532224e-12,False,False,False,False,False,False,False,False,False
+5dcb4eee-0c35-5ff5-9fb4-972129adf94d,Cyazofamid,air / non-urban air or from high stacks,kilogram,False,1.5245305027298613e-12,False,False,False,False,False,False,False,False,False
+979e644a-5b00-4232-a774-6ea6d70d17e5,Phenoxy compounds,soil / agricultural,kilogram,False,1.5112518819632497e-12,False,False,False,False,False,False,False,False,False
+40018f22-3bae-5e4e-a987-41b1a85ee1eb,Benthiavalicarb,soil / agricultural,kilogram,False,1.2763701260467226e-12,False,False,False,False,False,False,False,False,False
+f732d149-87c3-5865-925f-091dd7f42a4e,Dimethachlor,soil / forestry,kilogram,False,1.1690296632854118e-12,False,False,False,False,False,False,False,False,False
+03e48413-9ebd-56b6-b203-5faf7a37f1b6,Spinosad,air / non-urban air or from high stacks,kilogram,False,1.0451029048159915e-12,False,False,False,False,False,False,False,False,False
+a9362d7a-627f-414b-96c2-e61e56c77fb8,Hexachloroethane,water,kilogram,False,1.0406620208875907e-12,False,False,False,False,False,False,False,False,False
+43b5078b-5f3a-5b3e-8159-d7fe68ff89a1,Pethoxamid,soil / forestry,kilogram,False,8.776047039428414e-13,False,False,False,False,False,False,False,False,False
+7a3a19df-0c93-5850-a0f2-d2fdd0f18128,Quinmerac,air / non-urban air or from high stacks,kilogram,False,7.771040696508171e-13,False,False,False,False,False,False,False,False,False
+8c799c70-11a8-58f0-8281-8d6e99f52042,Amisulbrom,soil / agricultural,kilogram,False,7.571943008802937e-13,False,False,False,False,False,False,False,False,False
+4505f26e-3802-5f18-bb1a-0007670b41ff,Flurochloridone,air / non-urban air or from high stacks,kilogram,False,7.344354514071039e-13,False,False,False,False,False,False,False,False,False
+77b552e3-f7cc-551b-9fd6-505f7bdf4e93,Metaldehyde,soil / forestry,kilogram,False,7.2789592318879e-13,False,False,False,False,False,False,False,False,False
+d3e6b192-7dc3-58d2-a8e0-4db6c1df1ba1,Bentazone,soil / forestry,kilogram,False,6.786368931216301e-13,False,False,False,False,False,False,False,False,False
+599e7856-605e-47eb-b780-ab039f2d4006,Sulfur,soil / forestry,kilogram,False,6.246507976563052e-13,False,False,False,False,False,False,False,False,False
+e658c385-2df5-575e-aa56-773c85bc6821,Aclonifen,soil / forestry,kilogram,False,6.216894872678101e-13,False,False,False,False,False,False,False,False,False
+e468bf88-a7ec-5a31-97b9-e5132f7c4b91,Kaolin,soil / forestry,kilogram,False,5.684629897558325e-13,False,False,False,False,False,False,False,False,False
+f6b617b4-6ebd-5cc2-b2ea-6f91268468ff,Mecoprop-P,air / non-urban air or from high stacks,kilogram,False,4.800502967706698e-13,False,False,False,False,False,False,False,False,False
+e39f55a2-9a80-5d8a-9d59-caaee3caaebe,Picloram,air / non-urban air or from high stacks,kilogram,False,4.765207029311405e-13,False,False,False,False,False,False,False,False,False
+b81c5c51-5ec9-4b6b-b8c0-6b4d385b1439,Chlormequat chloride,soil / agricultural,kilogram,False,4.182677281329133e-13,False,False,False,False,False,False,False,False,False
+3a4f19d0-38af-5e7f-9ca9-3748ecb64b9b,Picoxystrobin,air / non-urban air or from high stacks,kilogram,False,4.1620717483545577e-13,False,False,False,False,False,False,False,False,False
+b62dab3f-1136-5656-8843-814f7e537deb,Chlorotoluron,air / non-urban air or from high stacks,kilogram,False,3.9347673807304834e-13,False,False,False,False,False,False,False,False,False
+ded0a94e-7416-59e1-9d56-36a67e24ce39,Pendimethalin,soil / forestry,kilogram,False,3.89089192319364e-13,False,False,False,False,False,False,False,False,False
+9e5974ca-3a85-5be7-875a-0ce3f296cdd9,Benalaxyl-M,air / non-urban air or from high stacks,kilogram,False,3.556785184336006e-13,False,False,False,False,False,False,False,False,False
+eac722d0-8f61-5ae8-b6ab-835d2fa418d5,Metazachlor,soil / forestry,kilogram,False,3.333641377846407e-13,False,False,False,False,False,False,False,False,False
+e08bc16e-9f9a-5d03-abbc-e6200c67e43f,Tepraloxydim,air / non-urban air or from high stacks,kilogram,False,3.104270810653401e-13,False,False,False,False,False,False,False,False,False
+04d176d3-1aa9-5b93-aa2c-cb810c85d762,Zoxamide,air / non-urban air or from high stacks,kilogram,False,3.068066697248656e-13,False,False,False,False,False,False,False,False,False
+3cc4f378-fae9-56b2-bf2f-efe04be856be,Foramsulfuron,air / non-urban air or from high stacks,kilogram,False,2.9103699264501284e-13,False,False,False,False,False,False,False,False,False
+8128cc0a-f005-5ca6-930a-f2abc5b7140e,Mepiquat chloride,soil / forestry,kilogram,False,2.8713381183280193e-13,False,False,False,False,False,False,False,False,False
+cb751143-5375-5193-831c-796055f9df17,Clomazone,soil / forestry,kilogram,False,2.6584992365508074e-13,False,False,False,False,False,False,False,False,False
+3ef181ac-f85b-5e37-a385-e7f0108cc968,Prosulfocarb,soil / forestry,kilogram,False,2.6265207531589604e-13,False,False,False,False,False,False,False,False,False
+2560cef2-f8a0-5778-80ed-7ebba796e271,Copper oxide,air / non-urban air or from high stacks,kilogram,False,2.552461848695552e-13,False,False,False,False,False,False,False,False,False
+7c5e7506-a7ea-5514-8f16-409c2027d4e6,Dimethenamid-P,soil / forestry,kilogram,False,2.1363640836012924e-13,False,False,False,False,False,False,False,False,False
+bea20bfa-cbae-5fe3-9cf0-da4e0d235481,Bixafen,soil / agricultural,kilogram,False,1.6905000288779233e-13,False,False,False,False,False,False,False,False,False
+10a891e7-350a-4cba-a8c0-6742db7f3777,Phenoxy compounds,air / non-urban air or from high stacks,kilogram,False,1.681699086684154e-13,False,False,False,False,False,False,False,False,False
+9b55e30a-2217-5459-8adf-d0ad8b0dfb7f,Propamocarb,soil / forestry,kilogram,False,1.6759249711661593e-13,False,False,False,False,False,False,False,False,False
+b37294bd-947d-4f35-b9e6-3eb259c05ff5,"Acidity, unspecified",water,kilogram,False,1.493773704759887e-13,False,False,False,False,False,False,False,False,False
+7f145d32-3ea5-5274-9938-be6a28433aa1,Benthiavalicarb,air / non-urban air or from high stacks,kilogram,False,1.4187874033212594e-13,False,False,False,False,False,False,False,False,False
+0330280f-f67a-52a5-b0e9-53f31261d59f,Pirimicarb,air / non-urban air or from high stacks,kilogram,False,1.386933189381127e-13,False,False,False,False,False,False,False,False,False
+89107893-d6a6-4b60-b17e-7f4542461dfd,Propaquizafop,soil / agricultural,kilogram,False,1.3013639920148377e-13,False,False,False,False,False,False,False,False,False
+bc44051d-e6c4-4aa2-a939-73ae1afd9c64,Thifensulfuron,soil / agricultural,kilogram,False,1.221876950903472e-13,False,False,False,False,False,False,False,False,False
+653bc242-da02-59f7-bbb2-2f36ecea4f62,Tembotrione,air / non-urban air or from high stacks,kilogram,False,1.1710958831306218e-13,False,False,False,False,False,False,False,False,False
+6fe7d350-5942-53c5-b8f1-16ce63c68485,Fluopyram,soil / forestry,kilogram,False,9.464126695455973e-14,False,False,False,False,False,False,False,False,False
+90c83158-b6c2-5229-b76e-caeeb84e805b,Napropamide,water / surface water,kilogram,False,8.82618207202221e-14,False,False,False,False,False,False,False,False,False
+d85499d7-09f2-5f3d-9d92-cb8990bca39e,Amisulbrom,air / non-urban air or from high stacks,kilogram,False,8.41682006863433e-14,False,False,False,False,False,False,False,False,False
+d7d7692e-3f4b-5c14-9add-4c9eff49bd1f,Cupric hydroxide,air / non-urban air or from high stacks,kilogram,False,8.203318157575661e-14,False,False,False,False,False,False,False,False,False
+8e52912d-cb22-52c0-9ded-1fc168440a17,Pinoxaden,soil / agricultural,kilogram,False,8.061214910708891e-14,False,False,False,False,False,False,False,False,False
+99d5fe76-578f-5bfe-99fe-b65ca6669362,Boscalid,soil / forestry,kilogram,False,7.658110262475776e-14,False,False,False,False,False,False,False,False,False
+1caedc74-22ee-52ac-9135-c0a342dc122a,Thiacloprid,soil / forestry,kilogram,False,6.935174411451339e-14,False,False,False,False,False,False,False,False,False
+f661d53c-8731-5ac9-8b2c-c7274033d6cf,Trinexapac-ethyl,air / non-urban air or from high stacks,kilogram,False,6.594398751391986e-14,False,False,False,False,False,False,False,False,False
+c0bee42c-9838-5db4-ad91-3c6dcdcf5f40,Diquat,soil / forestry,kilogram,False,6.489926665357112e-14,False,False,False,False,False,False,False,False,False
+3e9ae2e9-9cf0-508a-90ca-ce341b68aa1b,Thiencarbazone-methyl,air / non-urban air or from high stacks,kilogram,False,6.133525432875203e-14,False,False,False,False,False,False,False,False,False
+e5e6f6b7-659f-5059-931c-234d3f232036,Spirotetramat,air / non-urban air or from high stacks,kilogram,False,5.701716717794139e-14,False,False,False,False,False,False,False,False,False
+077dd4ce-930e-52d0-ad30-1e25ec2c2cf4,Metamitron,air / non-urban air or from high stacks,kilogram,False,5.6468514201365576e-14,False,False,False,False,False,False,False,False,False
+8bae94ba-90a4-58e7-b695-3e2957ba7402,Metconazole,soil / forestry,kilogram,False,4.959902424834344e-14,False,False,False,False,False,False,False,False,False
+4ae8bf78-12c3-51f9-8d2a-65d7c30bdc66,Isoproturon,air / non-urban air or from high stacks,kilogram,False,4.9159236747307424e-14,False,False,False,False,False,False,False,False,False
+64fbc6d9-a9d6-5812-ab05-ebce5082898b,Pronamide,soil / forestry,kilogram,False,4.6708849103410864e-14,False,False,False,False,False,False,False,False,False
+55df86bd-5251-5c44-b7d5-400cc51475cd,Chlormequat chloride,air / non-urban air or from high stacks,kilogram,False,4.648695265715739e-14,False,False,False,False,False,False,False,False,False
+41f1c775-e6f1-56fb-960f-47761720a7d0,Metribuzin,soil / forestry,kilogram,False,4.557872547211535e-14,False,False,False,False,False,False,False,False,False
+e185d5f5-d66c-545c-971e-7964f621754e,MCPB,soil / forestry,kilogram,False,4.4849612495785605e-14,False,False,False,False,False,False,False,False,False
+90d5dd11-acc8-5305-9904-21093f2853b8,Asulam,air / non-urban air or from high stacks,kilogram,False,4.171326761336426e-14,False,False,False,False,False,False,False,False,False
+797b19e5-faa5-54a9-a15a-5a9870529750,Pyroxsulam,soil / agricultural,kilogram,False,4.125305314589862e-14,False,False,False,False,False,False,False,False,False
+57253e99-8a09-5ce6-b83a-f83be8038b9c,Dimethachlor,water / surface water,kilogram,False,4.031136915332388e-14,False,False,False,False,False,False,False,False,False
+a7c51a7f-0455-5d4f-a937-91bb487974ec,Cymoxanil,soil / forestry,kilogram,False,3.956595102631597e-14,False,False,False,False,False,False,False,False,False
+e992ca95-5b73-5f0e-ad55-e970490b7c35,Paclobutrazol,soil / forestry,kilogram,False,3.828755404990384e-14,False,False,False,False,False,False,False,False,False
+b4847b04-f3be-567a-92f0-7fbbdc5467de,Fenpropidin,air / non-urban air or from high stacks,kilogram,False,3.777462242205466e-14,False,False,False,False,False,False,False,False,False
+a89db413-841d-54db-84be-33d92167c4d3,Mandipropamid,soil / forestry,kilogram,False,3.6788283835556914e-14,False,False,False,False,False,False,False,False,False
+59fd481c-471d-58af-9361-a92b57073885,Novaluron,air / non-urban air or from high stacks,kilogram,False,3.665389317075194e-14,False,False,False,False,False,False,False,False,False
+bd6ac9fb-52ba-516a-bccd-f9b1eb7def7b,Chlorpyrifos methyl,soil / forestry,kilogram,False,3.518160421332921e-14,False,False,False,False,False,False,False,False,False
+9f1cc379-2486-548f-8f7a-e19e74ad56f7,Fluoxastrobin,soil / agricultural,kilogram,False,3.365569385986697e-14,False,False,False,False,False,False,False,False,False
+42a0a7a8-15a5-58d6-b9c6-ea7d56d1d089,Tritosulfuron,soil / agricultural,kilogram,False,3.353953320352581e-14,False,False,False,False,False,False,False,False,False
+22f325b5-393e-5fd0-b194-2e5bf59cc4c7,Etofenprox,soil / forestry,kilogram,False,3.0680754752850154e-14,False,False,False,False,False,False,False,False,False
+5b5fecf5-9fb2-57e0-8cc9-ada3e70d3135,Pethoxamid,water / surface water,kilogram,False,3.026223056045798e-14,False,False,False,False,False,False,False,False,False
+a6f5d736-864f-52ad-8298-1006f30ef7cf,Spiroxamine,air / non-urban air or from high stacks,kilogram,False,2.7750593458279986e-14,False,False,False,False,False,False,False,False,False
+a952ca81-58a1-5b5a-80b7-ffda05771318,Metrafenone,soil / agricultural,kilogram,False,2.627921807602887e-14,False,False,False,False,False,False,False,False,False
+186764a6-de6b-5b4b-863b-c19f7c34e077,Metaldehyde,water / surface water,kilogram,False,2.5099857280647326e-14,False,False,False,False,False,False,False,False,False
+f1f81e82-ad22-5510-9fa5-aa1c0d1b3c80,Ametoctradin,soil / agricultural,kilogram,False,2.4425623398451967e-14,False,False,False,False,False,False,False,False,False
+e5341dca-5831-5bf1-8d1b-e7bef2b17d9b,Mancozeb,water / surface water,kilogram,False,2.3636311994210445e-14,False,False,False,False,False,False,False,False,False
+b9616cc1-18c9-530a-834f-e1d434ef360c,Rimsulfuron,air / non-urban air or from high stacks,kilogram,False,2.2216617710509933e-14,False,False,False,False,False,False,False,False,False
+be1f500d-30fc-5536-a21f-23eba01e1689,Maleic hydrazide,soil / forestry,kilogram,False,2.2206192405482058e-14,False,False,False,False,False,False,False,False,False
+6950fc3c-cdf0-5b0c-9c13-244de80e43ff,Aclonifen,water / surface water,kilogram,False,2.1437569120627094e-14,False,False,False,False,False,False,False,False,False
+ced740ea-3cda-55e5-83cd-61b54fbd3eea,Fenpropimorph,air / non-urban air or from high stacks,kilogram,False,2.036074886029492e-14,False,False,False,False,False,False,False,False,False
+c150c5a2-9521-5498-a8f3-48b6670309f6,Imazamox,soil / forestry,kilogram,False,1.9903770864566695e-14,False,False,False,False,False,False,False,False,False
+b9864274-b746-5457-b5ff-7feb5fafa878,Kaolin,water / surface water,kilogram,False,1.9602172140578178e-14,False,False,False,False,False,False,False,False,False
+8f785964-c72f-5fec-b3aa-308e43bb5864,Cycloxydim,soil / forestry,kilogram,False,1.939204540698284e-14,False,False,False,False,False,False,False,False,False
+50fcb4b5-8c1e-5384-b5ce-a3956838f411,Bixafen,air / non-urban air or from high stacks,kilogram,False,1.8788491732539782e-14,False,False,False,False,False,False,False,False,False
+4124f2f9-1e3c-5f97-8971-66f58e539fbd,Terbuthylazin,soil / forestry,kilogram,False,1.769090738521442e-14,False,False,False,False,False,False,False,False,False
+a80c3322-ca19-5c93-943b-a42e37e7fd13,Laminarin,soil / agricultural,kilogram,False,1.6409371656339637e-14,False,False,False,False,False,False,False,False,False
+ffd4a2ad-2e43-59e8-a575-71dc22e8cca1,Flupyrsulfuron-methyl sodium,soil / agricultural,kilogram,False,1.5823553475055322e-14,False,False,False,False,False,False,False,False,False
+e1bafb83-fc58-59e2-9a5c-600f03d3dd5a,Fenamidone,soil / forestry,kilogram,False,1.569576362075813e-14,False,False,False,False,False,False,False,False,False
+d02904aa-dc1a-43f2-86ce-b41aa9cab47c,Benzo(a)pyrene,water,kilogram,False,1.4981972108623156e-14,False,False,False,False,False,False,False,False,False
+65a48c10-8195-5363-887f-41bea852b57b,Flufenacet,soil / forestry,kilogram,False,1.4626101786489433e-14,False,False,False,False,False,False,False,False,False
+2dfd62fe-ec2e-51c2-8d1d-024701ecba9b,Propaquizafop,air / non-urban air or from high stacks,kilogram,False,1.4482381740935408e-14,False,False,False,False,False,False,False,False,False
+98fc8cad-e186-4353-8ffb-92ddae8cc685,Thifensulfuron,air / non-urban air or from high stacks,kilogram,False,1.358212216826662e-14,False,False,False,False,False,False,False,False,False
+728a0443-2ccd-5cac-bfcc-2d542b7ebdd9,Pencycuron,soil / forestry,kilogram,False,1.3105538823506188e-14,False,False,False,False,False,False,False,False,False
+5815c38f-07cb-55c9-8005-cd313386e09d,Dodecanol,soil / agricultural,kilogram,False,1.2212811699225983e-14,False,False,False,False,False,False,False,False,False
+82383062-8c49-5b3c-b8f7-931dd7c5035b,Fenoxaprop-P,soil / agricultural,kilogram,False,1.1846679245245333e-14,False,False,False,False,False,False,False,False,False
+b62fbf1a-ebbb-5782-8ba4-a9dc402d49da,Dimethomorph,soil / forestry,kilogram,False,1.171578384811854e-14,False,False,False,False,False,False,False,False,False
+db462a32-5f92-5aed-abea-ac3d88c09236,Metazachlor,water / surface water,kilogram,False,1.1495315193884835e-14,False,False,False,False,False,False,False,False,False
+9d8d3d4a-ff03-52eb-acfa-1c2490b0c8d7,Pymetrozine,soil / forestry,kilogram,False,1.0848300969986038e-14,False,False,False,False,False,False,False,False,False
+f331fe07-edfd-5277-93a1-21f06efb1da4,Iodosulfuron-methyl-sodium,air / non-urban air or from high stacks,kilogram,False,1.0644218220788617e-14,False,False,False,False,False,False,False,False,False
+beebe6fb-496b-5dea-b8cf-1ea3482916c9,Mepiquat chloride,water / surface water,kilogram,False,9.901165610409628e-15,False,False,False,False,False,False,False,False,False
+60d0f023-7c14-545d-bf8e-8ff4ed6604a2,Dicamba,soil / forestry,kilogram,False,9.884784947883325e-15,False,False,False,False,False,False,False,False,False
+75f80748-0428-5cfb-a472-5d0a5dd9f685,Clomazone,water / surface water,kilogram,False,9.167238747862957e-15,False,False,False,False,False,False,False,False,False
+cb385d3f-7e5a-597e-bc3b-209325bbeb04,Ethofumesate,air / non-urban air or from high stacks,kilogram,False,9.062942192172949e-15,False,False,False,False,False,False,False,False,False
+9ddac363-fb5c-5915-a074-2b9f7152fa53,Prosulfocarb,water / surface water,kilogram,False,9.05696763295104e-15,False,False,False,False,False,False,False,False,False
+b146b352-8206-5439-ae24-9e5246a48c2b,Pinoxaden,air / non-urban air or from high stacks,kilogram,False,8.959365143236589e-15,False,False,False,False,False,False,False,False,False
+4d05382c-4b8f-5346-b26a-ea604b8bded3,Pyridate,soil / forestry,kilogram,False,8.926981254943298e-15,False,False,False,False,False,False,False,False,False
+78e7a811-78d1-5614-993c-4c2ef4587e70,Fluopicolide,soil / forestry,kilogram,False,8.532797037858505e-15,False,False,False,False,False,False,False,False,False
+a4550604-95b4-5226-a87c-7d3fba511b41,Mesosulfuron,soil / agricultural,kilogram,False,7.797363276679469e-15,False,False,False,False,False,False,False,False,False
+232f0aae-8afd-5769-ad9b-dc4e06b40544,Mecoprop-P,soil / forestry,kilogram,False,6.436434911125772e-15,False,False,False,False,False,False,False,False,False
+8edb9269-70e8-5515-8c08-8777ef680a15,Phenmedipham,air / non-urban air or from high stacks,kilogram,False,6.2050320103161536e-15,False,False,False,False,False,False,False,False,False
+6fd855b1-4885-5c8b-a9ee-0ba284e1dfe4,Clopyralid,soil / forestry,kilogram,False,5.862695344508292e-15,False,False,False,False,False,False,False,False,False
+2e552919-50d8-56e7-a928-b7f83d460fd2,Propamocarb,water / surface water,kilogram,False,5.779051651443636e-15,False,False,False,False,False,False,False,False,False
+42620169-5cc9-519b-a737-0f0d7a2083b2,Chlorothalonil,water / surface water,kilogram,False,5.73413572535471e-15,False,False,False,False,False,False,False,False,False
+22c559ba-82c7-59d1-89a3-381c20750fed,"Herbicides, unspecified",soil / forestry,kilogram,False,5.7161877069130255e-15,False,False,False,False,False,False,False,False,False
+c0df9a55-5aa9-5d85-99f4-f08fc82a2c2e,Cyazofamid,soil / forestry,kilogram,False,5.593888237333304e-15,False,False,False,False,False,False,False,False,False
+dcfb4fdd-9558-5c57-82f6-570d4d0deff5,Quizalofop-P,soil / forestry,kilogram,False,5.4416212434260206e-15,False,False,False,False,False,False,False,False,False
+daf2f12c-7b20-59d6-8f9d-d116e870906f,Haloxyfop-P,soil / forestry,kilogram,False,5.199976665712304e-15,False,False,False,False,False,False,False,False,False
+1488af24-d11e-57bc-9d5f-6a9de5b121c7,Pyroxsulam,air / non-urban air or from high stacks,kilogram,False,4.584931643326419e-15,False,False,False,False,False,False,False,False,False
+92f9a6c1-343a-5239-ab65-211cd615e0f9,Spinosad,soil / forestry,kilogram,False,4.2619691484646135e-15,False,False,False,False,False,False,False,False,False
+0872c80f-7a8d-5ca8-b5b0-9dab8d12e361,Fluoxastrobin,air / non-urban air or from high stacks,kilogram,False,3.740548354073168e-15,False,False,False,False,False,False,False,False,False
+4ad388db-2b95-5407-960d-66793dfbb63b,Tritosulfuron,air / non-urban air or from high stacks,kilogram,False,3.727638095312416e-15,False,False,False,False,False,False,False,False,False
+e96403e1-c19b-5799-a045-f163ea9fe1b4,Cyprodinil,air / non-urban air or from high stacks,kilogram,False,3.724808022141094e-15,False,False,False,False,False,False,False,False,False
+7a8473f6-23b6-5725-9a3d-3c27bb3f2be2,Fluazifop-P-butyl,water / surface water,kilogram,False,3.4609203339561696e-15,False,False,False,False,False,False,False,False,False
+e5928649-f981-5fee-b84d-017dd2e3f8db,Flurochloridone,soil / forestry,kilogram,False,3.3561872698135905e-15,False,False,False,False,False,False,False,False,False
+1401a57e-d37d-5696-9d59-38b524ec0e0e,Difenoconazole,water / surface water,kilogram,False,3.3456858893783284e-15,False,False,False,False,False,False,False,False,False
+b888cd99-0327-52fb-a27f-e5947120be3c,Chloridazon,air / non-urban air or from high stacks,kilogram,False,2.9683329601252203e-15,False,False,False,False,False,False,False,False,False
+a4ab8fdd-33f4-51b3-a3a7-677d9e9860a2,Kresoxim-methyl,air / non-urban air or from high stacks,kilogram,False,2.9676282760910873e-15,False,False,False,False,False,False,False,False,False
+db77c1fe-a7e4-59e8-8d37-1ee22e58ded1,Metrafenone,air / non-urban air or from high stacks,kilogram,False,2.9207149748951367e-15,False,False,False,False,False,False,False,False,False
+f6efb4ff-d91b-5ca7-841f-f22f5b59ed8b,Ametoctradin,air / non-urban air or from high stacks,kilogram,False,2.7151032919977848e-15,False,False,False,False,False,False,False,False,False
+f3ff9c50-6401-522c-b1bf-1395ff4ad302,Florasulam,air / non-urban air or from high stacks,kilogram,False,2.646622409686218e-15,False,False,False,False,False,False,False,False,False
+3489da10-575c-58a5-a1ab-516e4ab45d18,Boscalid,water / surface water,kilogram,False,2.6407277441580304e-15,False,False,False,False,False,False,False,False,False
+ac4e85c6-f74e-5042-9b49-41204427d9cd,Prohexadione calcium,air / non-urban air or from high stacks,kilogram,False,2.5431819665592953e-15,False,False,False,False,False,False,False,False,False
+1e2cb293-9e74-5f9f-844f-dec19054e37a,Desmedipham,air / non-urban air or from high stacks,kilogram,False,2.449560682770692e-15,False,False,False,False,False,False,False,False,False
+b57a4142-fab7-5eab-95a5-26177af45b32,Thiacloprid,water / surface water,kilogram,False,2.3914394069072505e-15,False,False,False,False,False,False,False,False,False
+f6f915a4-e10f-55dd-85d8-afd4b671cbb7,Deltamethrin,soil / forestry,kilogram,False,2.336070028136166e-15,False,False,False,False,False,False,False,False,False
+3f616604-f614-586c-9665-f365b08ca734,Quinmerac,soil / forestry,kilogram,False,2.2549049781793985e-15,False,False,False,False,False,False,False,False,False
+f10806f3-9bd1-5299-86d2-3d1f324ed0c4,Tepraloxydim,soil / forestry,kilogram,False,2.242583464045159e-15,False,False,False,False,False,False,False,False,False
+8c54822e-dba7-5cbf-809f-1d7fee89bee9,Diquat,water / surface water,kilogram,False,2.237905841517768e-15,False,False,False,False,False,False,False,False,False
+a66484c5-a010-44a2-b970-fdb63919b614,Phenoxy compounds,soil / forestry,kilogram,False,2.2013075674833025e-15,False,False,False,False,False,False,False,False,False
+2317d0e5-c868-50a5-a511-dbe8aa02fe55,Lenacil,air / non-urban air or from high stacks,kilogram,False,2.173917710661532e-15,False,False,False,False,False,False,False,False,False
+cf324a50-c79e-5cc6-bfe4-6e8ae9674568,Tribenuron,air / non-urban air or from high stacks,kilogram,False,2.0690271474806013e-15,False,False,False,False,False,False,False,False,False
+8638150a-6413-4a26-9a97-c9fc2bbef19b,Triflusulfuron-methyl,soil / agricultural,kilogram,False,1.9345450754906695e-15,False,False,False,False,False,False,False,False,False
+43f39008-3cd3-5083-804e-ca1104961fdc,Pirimicarb,soil / forestry,kilogram,False,1.9127786270692785e-15,False,False,False,False,False,False,False,False,False
+632c7211-cd6f-58d7-9ac2-4faa163aec91,Laminarin,air / non-urban air or from high stacks,kilogram,False,1.823895245931903e-15,False,False,False,False,False,False,False,False,False
+ddddaf27-9ba0-53e2-ae6b-174fd18c487a,Flupyrsulfuron-methyl sodium,air / non-urban air or from high stacks,kilogram,False,1.7435535946873908e-15,False,False,False,False,False,False,False,False,False
+0802edba-bea7-52d3-aad4-9c1b925cafdb,Benzovindiflupyr,air / non-urban air or from high stacks,kilogram,False,1.6200515553471184e-15,False,False,False,False,False,False,False,False,False
+8a54e248-4724-5ccc-9df4-baa23132a33e,Pronamide,water / surface water,kilogram,False,1.6106500629582685e-15,False,False,False,False,False,False,False,False,False
+5692db8a-661c-5244-807a-801090ed73e7,Metribuzin,water / surface water,kilogram,False,1.5716801894804072e-15,False,False,False,False,False,False,False,False,False
+92742770-9f7e-5d9b-8777-f0e5c60c2aa9,Picloram,soil / forestry,kilogram,False,1.3826300745547258e-15,False,False,False,False,False,False,False,False,False
+da294b11-7bb3-50be-bd68-0f0cb0834565,Amidosulfuron,air / non-urban air or from high stacks,kilogram,False,1.3661391499428314e-15,False,False,False,False,False,False,False,False,False
+b4baeb93-7e5e-5a9c-bdc7-196960b0cd12,Cymoxanil,water / surface water,kilogram,False,1.364343099306684e-15,False,False,False,False,False,False,False,False,False
+ddfec8c2-a265-58e0-8880-a94446453993,Dodecanol,air / non-urban air or from high stacks,kilogram,False,1.3575516459988924e-15,False,False,False,False,False,False,False,False,False
+dbe60d0b-d2fd-533e-a63a-46d02c6a5ef2,Paclobutrazol,water / surface water,kilogram,False,1.3202604728565008e-15,False,False,False,False,False,False,False,False,False
+a8c90ad9-5319-54b5-abfc-bec0dbe94b7e,Fenoxaprop-P,air / non-urban air or from high stacks,kilogram,False,1.3166591440093857e-15,False,False,False,False,False,False,False,False,False
+8730e870-9c53-5357-a18d-8d0d9f38a5ec,Benalaxyl-M,soil / forestry,kilogram,False,1.305074565990035e-15,False,False,False,False,False,False,False,False,False
+0159ee07-35da-5a5f-93bb-ba9d8571ec55,Mandipropamid,water / surface water,kilogram,False,1.2685615832383229e-15,False,False,False,False,False,False,False,False,False
+16ce8358-db19-58c9-9cee-5572ca475890,Chlorpyrifos methyl,water / surface water,kilogram,False,1.213158763136392e-15,False,False,False,False,False,False,False,False,False
+747c9e06-8268-50d3-bc58-81a9dc4fbb87,Zoxamide,soil / forestry,kilogram,False,1.1257513723557838e-15,False,False,False,False,False,False,False,False,False
+03cec436-aa7a-5bd8-845d-cb8af6c26695,Etofenprox,water / surface water,kilogram,False,1.0579570833802314e-15,False,False,False,False,False,False,False,False,False
+7c2edd6d-8e2e-52f4-88b3-ac40c93e1dc3,Chlorotoluron,soil / forestry,kilogram,False,9.397581766685259e-16,False,False,False,False,False,False,False,False,False
+2f5879fc-2fe8-56e6-beb0-01ee8b53bcab,Copper oxide,soil / forestry,kilogram,False,9.36562936856919e-16,False,False,False,False,False,False,False,False,False
+84610a45-cf9d-5468-ad98-67a2fd11573f,Mesosulfuron,air / non-urban air or from high stacks,kilogram,False,8.666115970182036e-16,False,False,False,False,False,False,False,False,False
+0e08455b-c4e6-55f3-85b7-b82bc2b1ebfe,Maleic hydrazide,water / surface water,kilogram,False,7.657308221156537e-16,False,False,False,False,False,False,False,False,False
+5b1187fe-ac55-5dcf-831e-484f277962e2,Pyraflufen-ethyl,air / non-urban air or from high stacks,kilogram,False,7.195023543711918e-16,False,False,False,False,False,False,False,False,False
+8995fe87-451e-57fb-83bb-fa0b0c52284e,Foramsulfuron,soil / forestry,kilogram,False,6.952762793617582e-16,False,False,False,False,False,False,False,False,False
+28de9fd8-ece7-597b-acff-e6085e618b04,Imazamox,water / surface water,kilogram,False,6.863369264571656e-16,False,False,False,False,False,False,False,False,False
+a1d16b15-8cc9-5556-84f0-900949ad4822,Cycloxydim,water / surface water,kilogram,False,6.686912385108368e-16,False,False,False,False,False,False,False,False,False
+d099e3f0-2fe5-4db1-889a-ad7851705396,Bromide,natural resource / in water,kilogram,False,6.237027783492444e-16,False,False,False,False,False,False,False,False,False
+36eba17e-44cf-56d1-aea6-949f8ced5416,Terbuthylazin,water / surface water,kilogram,False,6.100312933754291e-16,False,False,False,False,False,False,False,False,False
+e5175870-93a8-5b9a-bd07-10e5cee5d424,Bifenthrin,water / surface water,kilogram,False,5.714145842660652e-16,False,False,False,False,False,False,False,False,False
+a7b0be6a-a0a7-5fb6-8b82-dd6bab209577,Fenamidone,water / surface water,kilogram,False,5.412332219252868e-16,False,False,False,False,False,False,False,False,False
+50b259fd-5e2d-5380-a2e7-b9eb6ba2c457,Prochloraz,air / non-urban air or from high stacks,kilogram,False,5.391638380012691e-16,False,False,False,False,False,False,False,False,False
+41fca7d2-1e0e-58ae-99df-2aaa94536cba,Benthiavalicarb,soil / forestry,kilogram,False,5.205890326571355e-16,False,False,False,False,False,False,False,False,False
+4291a171-306d-5436-bb5c-6d128908611c,Flufenacet,water / surface water,kilogram,False,5.043483210646647e-16,False,False,False,False,False,False,False,False,False
+65741fb7-292c-530e-8a2d-78b8cf319147,Pencycuron,water / surface water,kilogram,False,4.519151454979642e-16,False,False,False,False,False,False,False,False,False
+5627d6e9-d5b2-56be-a8d1-63da8b09f726,Dimethomorph,water / surface water,kilogram,False,4.039925583295848e-16,False,False,False,False,False,False,False,False,False
+5c7104b7-9c7b-53e1-b70a-416848164f74,Pymetrozine,water / surface water,kilogram,False,3.740793628930076e-16,False,False,False,False,False,False,False,False,False
+cc4879a0-09e1-59de-9232-75782467566e,Azoxystrobin,water / surface water,kilogram,False,3.642215112030712e-16,False,False,False,False,False,False,False,False,False
+a71aa806-a447-52db-a45b-4094cb308f77,Amisulbrom,soil / forestry,kilogram,False,3.088344639574314e-16,False,False,False,False,False,False,False,False,False
+cd785513-3856-5829-9f22-f498d69e89ec,Pyridate,water / surface water,kilogram,False,3.0782694819645006e-16,False,False,False,False,False,False,False,False,False
+8295f06e-f3d9-4a1d-83cf-1fa13a78ed7d,Chloride,natural resource / in water,kilogram,False,3.0291142985872656e-16,False,False,False,False,False,False,False,False,False
+6f1a4695-eef7-5474-827b-033045e48c56,Cupric hydroxide,soil / forestry,kilogram,False,3.009527592846932e-16,False,False,False,False,False,False,False,False,False
+74d50d9e-c5e7-5ed7-883b-2e3fcd2f62e2,Fluopicolide,water / surface water,kilogram,False,2.9423438124138953e-16,False,False,False,False,False,False,False,False,False
+8beefad6-d121-5009-a1d5-55ee15aef834,Ethephon,soil / forestry,kilogram,False,2.929219791639555e-16,False,False,False,False,False,False,False,False,False
+39498369-2c82-52f1-a09c-35176f5c1230,Thiencarbazone-methyl,soil / forestry,kilogram,False,2.8028685051698925e-16,False,False,False,False,False,False,False,False,False
+c990d84f-f86f-5a02-86c9-a8de2ba2519a,Mecoprop-P,water / surface water,kilogram,False,2.2194601717800925e-16,False,False,False,False,False,False,False,False,False
+f33f573a-bf4f-5c8b-8191-583ce4f7ad62,Triflusulfuron-methyl,air / non-urban air or from high stacks,kilogram,False,2.150401289791392e-16,False,False,False,False,False,False,False,False,False
+16ecf636-ebcd-59e3-bd2d-0306622aa375,Spirotetramat,soil / forestry,kilogram,False,2.092104397281497e-16,False,False,False,False,False,False,False,False,False
+2235015a-278d-52c8-b575-7a5f2931b5fd,Metamitron,soil / forestry,kilogram,False,2.0671839737085645e-16,False,False,False,False,False,False,False,False,False
+53d671b5-3a77-5be7-9ae1-c0284e93027f,Propaquizafop,soil / forestry,kilogram,False,1.9819990670206316e-16,False,False,False,False,False,False,False,False,False
+37bc6f19-4179-53c0-867a-b93d779778cf,Cyazofamid,water / surface water,kilogram,False,1.928927107440313e-16,False,False,False,False,False,False,False,False,False
+f9f41671-e50d-529a-984b-cab717d37c86,Quizalofop-P,water / surface water,kilogram,False,1.87642119892015e-16,False,False,False,False,False,False,False,False,False
+defdf0f1-60f5-592d-a1d7-79113e4cfd6a,Haloxyfop-P,water / surface water,kilogram,False,1.7930953582065985e-16,False,False,False,False,False,False,False,False,False
+a0d98a72-1c36-5c15-8a2f-b2f0e92c198b,Trinexapac-ethyl,soil / forestry,kilogram,False,1.5749698857294216e-16,False,False,False,False,False,False,False,False,False
+d1d740d3-f99b-5127-9208-1e74471ab098,Acetamiprid,water / surface water,kilogram,False,1.5486759064593803e-16,False,False,False,False,False,False,False,False,False
+8f59aac5-7a7f-414c-a1c8-a0c492de03b4,Sodium I,natural resource / in water,kilogram,False,1.5118496492038507e-16,False,False,False,False,False,False,False,False,False
+bb75214b-da7a-5094-a88b-0582b5245ef9,Spinosad,water / surface water,kilogram,False,1.4696445403629635e-16,False,False,False,False,False,False,False,False,False
+de235b64-057e-5ca3-8bad-0bbd0afce717,Thiram,water / surface water,kilogram,False,1.3989515067937966e-16,False,False,False,False,False,False,False,False,False
+c3da8456-e466-5995-afe8-38c47a500d0d,Novaluron,soil / forestry,kilogram,False,1.3449242242770558e-16,False,False,False,False,False,False,False,False,False
+b103e144-f4d7-5170-a66f-a6942d3ab246,Diflufenican,soil / forestry,kilogram,False,1.3427686134500356e-16,False,False,False,False,False,False,False,False,False
+ddecd275-57d5-5ef3-ad34-0db1150d2f79,Mesotrione,water / surface water,kilogram,False,1.2939738287985516e-16,False,False,False,False,False,False,False,False,False
+e0d4e9ce-5e0c-5333-98c2-e03670c16918,Cyproconazole,water / surface water,kilogram,False,1.2740648554476461e-16,False,False,False,False,False,False,False,False,False
+2ca6591e-5830-5ebb-82de-f2a18b434250,Asulam,soil / forestry,kilogram,False,1.2088952417222534e-16,False,False,False,False,False,False,False,False,False
+543a84dd-f4b4-53e8-8d33-142909f0dc34,Isoproturon,soil / forestry,kilogram,False,1.1740921092813453e-16,False,False,False,False,False,False,False,False,False
+594ff306-18c2-5f16-ad9b-a321ce2f9df7,Flurochloridone,water / surface water,kilogram,False,1.1573059393326836e-16,False,False,False,False,False,False,False,False,False
+043119d3-015e-5002-afd6-eb20923f499b,Metalaxyl-M,water / surface water,kilogram,False,1.116823023455541e-16,False,False,False,False,False,False,False,False,False
+970cdaab-7e1b-5314-85cb-29f0fcf95d04,Chlormequat chloride,soil / forestry,kilogram,False,1.1102687900999805e-16,False,False,False,False,False,False,False,False,False
+30cecb7a-5d6e-5da8-84a5-89eacb2c1f67,Cypermethrin,water / surface water,kilogram,False,1.0881275011652363e-16,False,False,False,False,False,False,False,False,False
+325093cd-1d2c-50e5-ab65-1d9b46a11a00,Indoxacarb,water / surface water,kilogram,False,1.0710722778606719e-16,False,False,False,False,False,False,False,False,False
+abfb59c9-c245-5de7-8303-62ad8bf3f480,Fenpropidin,soil / forestry,kilogram,False,9.361976640076608e-17,False,False,False,False,False,False,False,False,False
+d94872fb-5e1d-508f-ab8e-ac43dd1cd13d,Sulfosulfuron,air / non-urban air or from high stacks,kilogram,False,8.38209467235118e-17,False,False,False,False,False,False,False,False,False
+0f8ac5f0-eece-5ad6-8fd5-ac22290eb4f3,Thifensulfuron,soil / forestry,kilogram,False,8.250081753647489e-17,False,False,False,False,False,False,False,False,False
+e9c5c17d-4534-5f77-bf62-340678ba5132,Isoxaflutole,air / non-urban air or from high stacks,kilogram,False,8.079836179759977e-17,False,False,False,False,False,False,False,False,False
+ea34aa0e-c776-5138-9f7e-41d50cfd175d,Deltamethrin,water / surface water,kilogram,False,8.055413824330981e-17,False,False,False,False,False,False,False,False,False
+689e884e-9793-5dbb-a77b-79e76d6b5a84,Quinmerac,water / surface water,kilogram,False,7.775534477622057e-17,False,False,False,False,False,False,False,False,False
+9fdad978-2e53-5878-add1-5dc3b8a186cf,Tepraloxydim,water / surface water,kilogram,False,7.733046264024413e-17,False,False,False,False,False,False,False,False,False
+d626c878-28b4-40f7-b59b-5fcc171f601a,Phenoxy compounds,water / surface water,kilogram,False,7.590715891211029e-17,False,False,False,False,False,False,False,False,False
+c0f9c61a-be69-5fda-a7cc-b616ff2b30d3,Picoxystrobin,water / surface water,kilogram,False,7.010114132229208e-17,False,False,False,False,False,False,False,False,False
+d73d18a8-2062-56b3-a77b-8ca537e78c71,Fluroxypyr,soil / forestry,kilogram,False,6.902603002374957e-17,False,False,False,False,False,False,False,False,False
+0930b494-3dde-5720-9629-c614ac48cdeb,Spiroxamine,soil / forestry,kilogram,False,6.627799032779762e-17,False,False,False,False,False,False,False,False,False
+15274dcf-e831-521a-b26b-c6592186d613,Pirimicarb,water / surface water,kilogram,False,6.595788149689832e-17,False,False,False,False,False,False,False,False,False
+189bfd0c-3c62-53f0-8327-851c86e905b6,Glufosinate,air / non-urban air or from high stacks,kilogram,False,5.533683383098057e-17,False,False,False,False,False,False,False,False,False
+a4688da9-1f74-5bd2-9d00-c377682a0c2e,Rimsulfuron,soil / forestry,kilogram,False,5.306094747600569e-17,False,False,False,False,False,False,False,False,False
+515dc663-8890-51c6-86f9-bee8b927728f,Fenpropimorph,soil / forestry,kilogram,False,5.279056340627179e-17,False,False,False,False,False,False,False,False,False
+531fddfb-6ad6-5b71-af1f-4a268396581b,Picloram,water / surface water,kilogram,False,4.7676899706000393e-17,False,False,False,False,False,False,False,False,False
+7884265b-0b07-5097-a33c-929ac766ac68,Benalaxyl-M,water / surface water,kilogram,False,4.5002572933382657e-17,False,False,False,False,False,False,False,False,False
+2a88edea-16b6-52bf-995a-9dfa56f40d07,Bixafen,soil / forestry,kilogram,False,4.487339956154707e-17,False,False,False,False,False,False,False,False,False
+863a6a9c-aa57-555d-91ff-47ef71c190b2,Zoxamide,water / surface water,kilogram,False,3.881901386534012e-17,False,False,False,False,False,False,False,False,False
+6afedf46-5851-5214-bc75-b021a6254782,Fludioxonil,water / surface water,kilogram,False,3.421287069841928e-17,False,False,False,False,False,False,False,False,False
+ae2978fb-d07c-58aa-b9d9-6a2ad653742a,Ethofumesate,soil / forestry,kilogram,False,3.3254230204673297e-17,False,False,False,False,False,False,False,False,False
+8d575910-c5af-5993-b71d-24a7f9270750,Chlorotoluron,water / surface water,kilogram,False,3.2405453526270165e-17,False,False,False,False,False,False,False,False,False
+4fe87334-f0d5-5fa1-a989-b5c80446c666,Copper oxide,water / surface water,kilogram,False,3.2295272874027523e-17,False,False,False,False,False,False,False,False,False
+b79a5104-24ce-5fad-9437-48d2b0184ab5,Linuron,air / non-urban air or from high stacks,kilogram,False,3.115929672253841e-17,False,False,False,False,False,False,False,False,False
+27da8ae0-0a7b-5867-a2c5-064177e114fd,Ioxynil,air / non-urban air or from high stacks,kilogram,False,3.098862680212543e-17,False,False,False,False,False,False,False,False,False
+20cf48f1-d006-534c-a1f2-a08677d3032a,Cinidon-ethyl,air / non-urban air or from high stacks,kilogram,False,2.8752073001457136e-17,False,False,False,False,False,False,False,False,False
+b8f9a853-da08-58be-9945-8b8f477a032c,Iodosulfuron-methyl-sodium,soil / forestry,kilogram,False,2.5422064553271764e-17,False,False,False,False,False,False,False,False,False
+d2e75006-81ab-5ee8-b4ec-37030c289c0d,Foramsulfuron,water / surface water,kilogram,False,2.397504508986341e-17,False,False,False,False,False,False,False,False,False
+f2e1d560-eba7-5359-8f0a-c6e429882c9a,Nicosulfuron,water / surface water,kilogram,False,2.324369545604576e-17,False,False,False,False,False,False,False,False,False
+f6f088a7-6d63-5aa3-bc2b-374040cb4e49,Phenmedipham,soil / forestry,kilogram,False,2.276532627763584e-17,False,False,False,False,False,False,False,False,False
+f4b551d7-ee32-561f-9ade-dfc5fc162f44,Pinoxaden,soil / forestry,kilogram,False,2.1398054378203955e-17,False,False,False,False,False,False,False,False,False
+c86da9b0-3831-51d5-9869-7041d004fb28,Chlorantraniliprole,water / surface water,kilogram,False,2.104471504603645e-17,False,False,False,False,False,False,False,False,False
+68a376fd-cb4a-4a2a-9651-c3b6e37f75e6,Manganese II,natural resource / in water,kilogram,False,1.8718138230592932e-17,False,False,False,False,False,False,False,False,False
+728ce250-18e7-5b03-b4a6-45560b6e1b16,Benthiavalicarb,water / surface water,kilogram,False,1.7951345800639846e-17,False,False,False,False,False,False,False,False,False
+6aa6799e-f100-595d-b9b0-ab6ad03b6114,Pyroxsulam,soil / forestry,kilogram,False,1.095319907392748e-17,False,False,False,False,False,False,False,False,False
+769a8734-0078-51e3-bd15-176f13bacfaf,Chloridazon,soil / forestry,kilogram,False,1.0891565782776116e-17,False,False,False,False,False,False,False,False,False
+42aa440b-a759-51af-beb6-6a249440025c,Amisulbrom,water / surface water,kilogram,False,1.0649463854859178e-17,False,False,False,False,False,False,False,False,False
+c495230c-cfe7-518a-82b9-cd492227143d,Cupric hydroxide,water / surface water,kilogram,False,1.0377681837265e-17,False,False,False,False,False,False,False,False,False
+91e5ccbf-d8c5-5538-92db-17175e0619cc,Ametoctradin,soil / forestry,kilogram,False,9.962401747632244e-18,False,False,False,False,False,False,False,False,False
+ff672ad0-fdb3-549c-95ae-7761e52a0f8a,Thiencarbazone-methyl,water / surface water,kilogram,False,9.665064246695274e-18,False,False,False,False,False,False,False,False,False
+65afe4af-60ea-5a94-b4fe-b4865ff02131,Tembotrione,water / surface water,kilogram,False,9.644761589422617e-18,False,False,False,False,False,False,False,False,False
+1f6a3d27-41ee-5035-ad61-285b33a32f11,Desmedipham,soil / forestry,kilogram,False,8.98723308216401e-18,False,False,False,False,False,False,False,False,False
+1f448f00-fea0-589f-acc7-537ccfeecbb1,Fluoxastrobin,soil / forestry,kilogram,False,8.933719565210325e-18,False,False,False,False,False,False,False,False,False
+b9456396-7621-56b2-b192-0751108fe2d8,Tritosulfuron,soil / forestry,kilogram,False,8.902885462736626e-18,False,False,False,False,False,False,False,False,False
+289bb9d2-e074-5961-bca8-6ca26bc7257c,Cyprodinil,soil / forestry,kilogram,False,8.896126204918106e-18,False,False,False,False,False,False,False,False,False
+7d2d9695-c9c2-57e9-b833-dcaff0697246,Lenacil,soil / forestry,kilogram,False,7.976654684067642e-18,False,False,False,False,False,False,False,False,False
+eea43ddf-5722-5aa4-afa2-a25376a0bc21,Kresoxim-methyl,soil / forestry,kilogram,False,7.387761580985945e-18,False,False,False,False,False,False,False,False,False
+debba640-3cef-5f5d-9c72-d6fc355b7afd,Spirotetramat,water / surface water,kilogram,False,7.214152748053673e-18,False,False,False,False,False,False,False,False,False
+17436446-14d2-50ac-bbc7-627e948f8fad,Metamitron,water / surface water,kilogram,False,7.128220472087157e-18,False,False,False,False,False,False,False,False,False
+059816e0-4831-5fab-bea7-31008da7df59,Metrafenone,soil / forestry,kilogram,False,6.975674680099548e-18,False,False,False,False,False,False,False,False,False
+8e08fef2-c770-5244-b0a1-5ed3dd8489f5,Propaquizafop,water / surface water,kilogram,False,6.834479729330738e-18,False,False,False,False,False,False,False,False,False
+96bb333d-dbc1-5b2a-a85c-cda2c89f0765,Flusilazole,air / non-urban air or from high stacks,kilogram,False,6.8331787015624605e-18,False,False,False,False,False,False,False,False,False
+1e085a38-e9b4-56b7-9bf3-e0efa3399013,Florasulam,soil / forestry,kilogram,False,6.3210471542504254e-18,False,False,False,False,False,False,False,False,False
+22ec3c70-33f4-5049-a378-debb9742bc0e,Prohexadione calcium,soil / forestry,kilogram,False,6.073995848951338e-18,False,False,False,False,False,False,False,False,False
+8b9510df-0f5b-4cdd-9406-cb604df65981,Calcium II,natural resource / in water,kilogram,False,5.759427147874748e-18,False,False,False,False,False,False,False,False,False
+2c062d6a-f9af-58b8-92b8-6144f688f54c,Laminarin,soil / forestry,kilogram,False,5.496165686258734e-18,False,False,False,False,False,False,False,False,False
+bce93928-22ea-41a6-b1c7-59c126f4b582,Potassium I,natural resource / in water,kilogram,False,5.471455447180069e-18,False,False,False,False,False,False,False,False,False
+a5133000-2985-5e76-98eb-96b3903cafb3,Trinexapac-ethyl,water / surface water,kilogram,False,5.430930532648484e-18,False,False,False,False,False,False,False,False,False
+1f6f4aa3-38cc-581a-9de5-f42ac2bc2b98,Dodecanol,soil / forestry,kilogram,False,4.981200873816122e-18,False,False,False,False,False,False,False,False,False
+7a054a96-8d84-50fc-9809-d8f522285ed0,Tribenuron,soil / forestry,kilogram,False,4.94155057850567e-18,False,False,False,False,False,False,False,False,False
+7505074c-d903-5168-a083-3eb0ec4e8753,Novaluron,water / surface water,kilogram,False,4.637669820202645e-18,False,False,False,False,False,False,False,False,False
+126f5fb8-694c-5737-9c98-de28c97c0814,Asulam,water / surface water,kilogram,False,4.168604201386026e-18,False,False,False,False,False,False,False,False,False
+0433c021-b9a5-5a16-85cd-9c7f1fd0a9a2,Flupyrsulfuron-methyl sodium,soil / forestry,kilogram,False,4.164207471117628e-18,False,False,False,False,False,False,False,False,False
+dc872975-def5-575c-a48d-cb04dc532fd3,Isoproturon,water / surface water,kilogram,False,4.048593518491633e-18,False,False,False,False,False,False,False,False,False
+921cde37-2059-5bd4-9623-79a46c92cf71,Chlormequat chloride,water / surface water,kilogram,False,3.82851301700767e-18,False,False,False,False,False,False,False,False,False
+80c84d04-44ae-5618-b6c8-8c3896455ecb,Fluquinconazole,soil / forestry,kilogram,False,3.679778286669843e-18,False,False,False,False,False,False,False,False,False
+7cb3dbd0-833d-50ea-83bc-3c052a9ec133,Amidosulfuron,soil / forestry,kilogram,False,3.2628114307809595e-18,False,False,False,False,False,False,False,False,False
+c74fc3b7-3c64-532a-8528-9df390d9d40d,Fenpropidin,water / surface water,kilogram,False,3.2282678498757055e-18,False,False,False,False,False,False,False,False,False
+5ef46470-8c5e-52ef-ab79-9886444db2c4,Fenoxaprop-P,soil / forestry,kilogram,False,3.1446361444989584e-18,False,False,False,False,False,False,False,False,False
+52268daa-77f1-5cbb-bf18-2b2d174f0fdb,Thifensulfuron,water / surface water,kilogram,False,2.844855811957546e-18,False,False,False,False,False,False,False,False,False
+03b575db-f3ec-587b-bb22-5b20f3949902,Pyraflufen-ethyl,soil / forestry,kilogram,False,2.6400363880198126e-18,False,False,False,False,False,False,False,False,False
+959ec191-a65b-5915-b915-9af3729942a6,Spiroxamine,water / surface water,kilogram,False,2.2854478878519637e-18,False,False,False,False,False,False,False,False,False
+4c1ecb5f-c2b7-59fe-91ff-732f37002767,Mesosulfuron,soil / forestry,kilogram,False,2.069767411663072e-18,False,False,False,False,False,False,False,False,False
+a3ca67e9-6231-55a0-9028-328aa7d5091f,Rimsulfuron,water / surface water,kilogram,False,1.829687722176555e-18,False,False,False,False,False,False,False,False,False
+164bfe09-3beb-5f41-801c-c868e6f64c6e,Fenpropimorph,water / surface water,kilogram,False,1.8203642939429387e-18,False,False,False,False,False,False,False,False,False
+a9870af8-ee86-51a8-8068-9d2250dea9cf,Epoxiconazole,water / surface water,kilogram,False,1.791928093281988e-18,False,False,False,False,False,False,False,False,False
+4f81c179-0050-52dd-9d01-60e2f8873b9c,Bixafen,water / surface water,kilogram,False,1.547358555570928e-18,False,False,False,False,False,False,False,False,False
+b3f831bd-953b-5c43-b342-5fb035ed12dc,Prochloraz,soil / forestry,kilogram,False,1.287709205305663e-18,False,False,False,False,False,False,False,False,False
+5e69f88e-d89c-5a08-aff2-e2c5d2e7ea3c,Ethofumesate,water / surface water,kilogram,False,1.1466976605274161e-18,False,False,False,False,False,False,False,False,False
+bb9d7313-0d70-553e-81b7-5d75335456de,Iodosulfuron-methyl-sodium,water / surface water,kilogram,False,8.766229024457366e-19,False,False,False,False,False,False,False,False,False
+8c6d254d-8ef4-5057-acbd-79d5f8166a33,Fluxapyroxad,water / surface water,kilogram,False,8.425390350134577e-19,False,False,False,False,False,False,False,False,False
+2bcc6314-e259-5505-9fec-28476d802e4d,Triflusulfuron-methyl,soil / forestry,kilogram,False,7.890367402568794e-19,False,False,False,False,False,False,False,False,False
+0439006b-56aa-5976-9ea9-71303cdf0f3d,Phenmedipham,water / surface water,kilogram,False,7.850112592599724e-19,False,False,False,False,False,False,False,False,False
+c8aa7588-e463-5b65-bb81-759fc36f547d,Pinoxaden,water / surface water,kilogram,False,7.378639248731482e-19,False,False,False,False,False,False,False,False,False
+07507908-40d9-5956-a9d9-beeb71b3fd7f,Sodium hexafluorophosphate,water,kilogram,False,5.524767374798041e-19,False,False,False,False,False,False,False,False,False
+c3902f47-f633-5c7e-9031-60dcb28ae1ed,Pyroxsulam,water / surface water,kilogram,False,3.7769652350041413e-19,False,False,False,False,False,False,False,False,False
+b9fe0ddd-a0e6-5970-9384-da4d2ac1f4f4,Chloridazon,water / surface water,kilogram,False,3.7557122345706464e-19,False,False,False,False,False,False,False,False,False
+7281e969-1660-5021-b36c-6f7ca38c6fac,Isoxaflutole,soil / forestry,kilogram,False,3.6922842019062245e-19,False,False,False,False,False,False,False,False,False
+707ed70e-55ad-5787-af1e-94cd9a438954,Copper oxychloride,water / surface water,kilogram,False,3.5473141007199224e-19,False,False,False,False,False,False,False,False,False
+72b26150-457e-47b6-a77c-987c2e76f704,Bromide,water,kilogram,False,3.546626289152702e-19,False,False,False,False,False,False,False,False,False
+76824d1e-b1a9-52ba-b463-23f69359e44c,Ametoctradin,water / surface water,kilogram,False,3.435310908897696e-19,False,False,False,False,False,False,False,False,False
+e2497d80-7c41-59ff-9cac-b1c9d6126080,Desmedipham,water / surface water,kilogram,False,3.0990458251369e-19,False,False,False,False,False,False,False,False,False
+da3b34bf-c5dc-5281-935e-0670f1b5fd28,Fluoxastrobin,water / surface water,kilogram,False,3.080593010303266e-19,False,False,False,False,False,False,False,False,False
+185ce127-5a31-59e9-92a3-d5c328dbd587,Tritosulfuron,water / surface water,kilogram,False,3.0699604987835954e-19,False,False,False,False,False,False,False,False,False
+6e1ff7cb-8499-5dd5-b2d4-cd81cbf85f3b,Cyprodinil,water / surface water,kilogram,False,3.067629746353421e-19,False,False,False,False,False,False,False,False,False
+732654a0-46e1-5bd0-a5c0-119d3cf9e3af,Lenacil,water / surface water,kilogram,False,2.7505705112778023e-19,False,False,False,False,False,False,False,False,False
+6b7d2362-f1a8-5f1c-af65-6dd17354c66c,Bromoxynil,soil / forestry,kilogram,False,2.685380334628956e-19,False,False,False,False,False,False,False,False,False
+f4c05a70-b5f7-51bb-860f-9c75220475a0,Kresoxim-methyl,water / surface water,kilogram,False,2.5475041035962445e-19,False,False,False,False,False,False,False,False,False
+596dfb61-c9c4-594b-8c67-2b243bf69d90,Metrafenone,water / surface water,kilogram,False,2.4054050950474523e-19,False,False,False,False,False,False,False,False,False
+7e9e8ee0-f326-5d20-ad69-b209d2877a0d,Florasulam,water / surface water,kilogram,False,2.179671384440026e-19,False,False,False,False,False,False,False,False,False
+08d5642e-cf79-564c-8245-96829391d6de,Prohexadione calcium,water / surface water,kilogram,False,2.094481291623487e-19,False,False,False,False,False,False,False,False,False
+51bd4b1f-729d-5d65-bd19-b20b6ebf13ab,Sulfosulfuron,soil / forestry,kilogram,False,2.0019332645144563e-19,False,False,False,False,False,False,False,False,False
+e0318024-49f3-5d18-ad47-fd212b380bde,Laminarin,water / surface water,kilogram,False,1.89522956018541e-19,False,False,False,False,False,False,False,False,False
+719d537e-69aa-49a4-b674-9b5739df6f55,Chloroprene,water,kilogram,False,1.8470917083947445e-19,False,False,False,False,False,False,False,False,False
+61938fd7-5114-55a0-b68c-7d777dcdb1ff,Teflubenzuron,water / surface water,kilogram,False,1.7520086188607482e-19,False,False,False,False,False,False,False,False,False
+31dbf521-4c6c-510b-b036-679d9cfd01bb,Dodecanol,water / surface water,kilogram,False,1.717655454448848e-19,False,False,False,False,False,False,False,False,False
+4f84f70a-bb6f-5533-9411-1e9a59864116,Tribenuron,water / surface water,kilogram,False,1.7039829824927048e-19,False,False,False,False,False,False,False,False,False
+4d0e0dab-9444-4851-8b61-91fc0701c3d0,Chloroprene,air,kilogram,False,1.6988879333786852e-19,False,False,False,False,False,False,False,False,False
+ea5d46c7-81dc-53a3-92c1-7a266f6d4a35,Flupyrsulfuron-methyl sodium,water / surface water,kilogram,False,1.435933537211167e-19,False,False,False,False,False,False,False,False,False
+c77c4a03-677b-5c08-8087-7b87f2cb010a,Benzovindiflupyr,water / surface water,kilogram,False,1.334221367300436e-19,False,False,False,False,False,False,False,False,False
+9d20a094-1fe5-5325-abac-968411310403,Glufosinate,soil / forestry,kilogram,False,1.3216344796778429e-19,False,False,False,False,False,False,False,False,False
+c31f1bdd-58b7-5d42-bcb9-7a3e486b0216,Thiophanate-methyl,water / surface water,kilogram,False,1.279081554534551e-19,False,False,False,False,False,False,False,False,False
+e69ebb81-b2eb-5f21-bb35-2450dd2ce9c5,2-Ethylhexanol,water,kilogram,False,1.1496560392496464e-19,False,False,False,False,False,False,False,False,False
+bbbabf07-ab48-565c-a1d8-88aa6c970eea,Linuron,soil / forestry,kilogram,False,1.1433134612778356e-19,False,False,False,False,False,False,False,False,False
+0bbf4c20-4041-5197-b8b8-2f0c669bb126,Butyraldehyde,air,kilogram,False,1.1382614520167784e-19,False,False,False,False,False,False,False,False,False
+b608cd1f-7ba7-5d82-88e9-2d6ecaa77a9f,Amidosulfuron,water / surface water,kilogram,False,1.125107394585628e-19,False,False,False,False,False,False,False,False,False
+e300ab62-a6ad-57ab-9395-46d773695d92,Fenoxaprop-P,water / surface water,kilogram,False,1.0843573004695848e-19,False,False,False,False,False,False,False,False,False
+9d490af9-9c5b-5656-bbf4-f2f487acd596,Ioxynil,soil / forestry,kilogram,False,7.401152976072129e-20,False,False,False,False,False,False,False,False,False
+41f51057-8951-5be7-9b2f-bdcd014dd5eb,Mesosulfuron,water / surface water,kilogram,False,7.137129174467525e-20,False,False,False,False,False,False,False,False,False
+46928122-6f48-5c32-a54d-c855391ae85c,Cinidon-ethyl,soil / forestry,kilogram,False,6.866986638178877e-20,False,False,False,False,False,False,False,False,False
+148e1b9b-8c43-5022-a5d8-f7fc434ab2f7,Clothianidin,air / non-urban air or from high stacks,kilogram,False,4.834785767873845e-20,False,False,False,False,False,False,False,False,False
+f458647c-1e92-5041-9d05-2388637f7a1f,Prochloraz,water / surface water,kilogram,False,4.4403765942930983e-20,False,False,False,False,False,False,False,False,False
+83142883-f04b-4724-ad8b-9528983c6511,Isopropylamine,water,kilogram,False,4.0782164376930234e-20,False,False,False,False,False,False,False,False,False
+7e789149-7a43-4432-9bff-52388ec9266c,Vinylacetylene,air,kilogram,False,2.7776100683188396e-20,False,False,False,False,False,False,False,False,False
+ff814cb5-3ea2-5101-8fdc-5e023ba60580,Triflusulfuron-methyl,water / surface water,kilogram,False,2.720816355443542e-20,False,False,False,False,False,False,False,False,False
+317c2d23-6bfa-5417-8707-722576dd835e,2-Ethyl hexyl acrylate,water,kilogram,False,2.573635132739303e-20,False,False,False,False,False,False,False,False,False
+0bbfb967-a8bb-5e82-966e-e93d758af154,Flusilazole,soil / forestry,kilogram,False,2.5072663688745108e-20,False,False,False,False,False,False,False,False,False
+ad35d595-b239-52f1-a5fa-f190f1e4457d,Clodinafop-propargyl,soil / forestry,kilogram,False,1.7202303745325574e-20,False,False,False,False,False,False,False,False,False
+f096dfa7-dbfe-51f1-a47e-99e725c1ce4c,Isoxaflutole,water / surface water,kilogram,False,1.2732014611559516e-20,False,False,False,False,False,False,False,False,False
+93d748a2-162b-59c1-823f-fc7b6ab20bef,Butyraldehyde,water,kilogram,False,1.067094635304741e-20,False,False,False,False,False,False,False,False,False
+3f04f575-9e6e-4efd-ae41-86faa18ad821,Polydimethylsiloxane,water,kilogram,False,7.739849369122823e-21,False,False,False,False,False,False,False,False,False
+04d125eb-7a9a-52f1-97b2-b9ac16f627b9,Sulfosulfuron,water / surface water,kilogram,False,6.903218364046812e-21,False,False,False,False,False,False,False,False,False
+639ddb85-c4e3-5175-9c22-6a7621c397d9,Glufosinate,water / surface water,kilogram,False,4.557360183978258e-21,False,False,False,False,False,False,False,False,False
+07f719c9-3524-58f6-be3c-9ea505ef9c82,Linuron,water / surface water,kilogram,False,3.9424604271737026e-21,False,False,False,False,False,False,False,False,False
+a8dba79e-6a9e-5749-92a4-de19fd719a5c,2-Ethylhexanal,water,kilogram,False,3.907677767534559e-21,False,False,False,False,False,False,False,False,False
+cf24379a-5314-5a03-8db4-780a31122987,2-Ethyl-2-hexenal,water,kilogram,False,3.865469707845389e-21,False,False,False,False,False,False,False,False,False
+e337ca1f-1e08-53d3-bf48-49b621ffaaa3,Ioxynil,water / surface water,kilogram,False,2.5521216527886886e-21,False,False,False,False,False,False,False,False,False
+d6c18bde-c28f-58e5-9c83-1e02b8be30ed,Cinidon-ethyl,water / surface water,kilogram,False,2.3679264770110965e-21,False,False,False,False,False,False,False,False,False
+c057d3e5-dc7a-42f2-aa55-74e3bb12df47,"3,4-Dichloro-1-butene",water,kilogram,False,2.0226125375155722e-21,False,False,False,False,False,False,False,False,False
+13d7e871-6e20-4357-a0c1-73b4739947ca,"1,4-Dichloro-2-butene",water,kilogram,False,2.0226125375155722e-21,False,False,False,False,False,False,False,False,False
+a9b22f5c-b3c4-5934-adf0-3514302c61d9,Flusilazole,water / surface water,kilogram,False,8.645746820561063e-22,False,False,False,False,False,False,False,False,False
+ed833edc-cec9-54c1-9bd8-1579ff25ff75,Sulcotrione,soil / agricultural,kilogram,False,2.4589687632145164e-22,False,False,False,False,False,False,False,False,False
+4ca972c9-abdf-5ab6-b97e-7f701a41fde1,Clothianidin,soil / forestry,kilogram,False,1.154713576660447e-22,False,False,False,False,False,False,False,False,False
+35ed0615-4e8b-556f-988a-a3c42f630421,Methiocarb,air / non-urban air or from high stacks,kilogram,False,4.303591557662949e-23,False,False,False,False,False,False,False,False,False
+523fca08-fa47-5958-b869-e0a3dd345ba7,Sulcotrione,air / non-urban air or from high stacks,kilogram,False,2.732937679762395e-23,False,False,False,False,False,False,False,False,False
+7b311ec6-13a2-5fb9-94f0-20bded731c0b,Pyrimethanil,air / non-urban air or from high stacks,kilogram,False,1.507827755801029e-23,False,False,False,False,False,False,False,False,False
+ddd4e6a3-a93d-57ba-b710-f87c776ef020,Clothianidin,water / surface water,kilogram,False,3.981770932480848e-24,False,False,False,False,False,False,False,False,False
+04857dfb-d393-5fd5-a9a1-bd30391982c0,Methiocarb,soil / forestry,kilogram,False,1.0278460923521564e-25,False,False,False,False,False,False,False,False,False
+888c2385-49d6-58f0-a1f6-db0e0f4a1c7f,Sulcotrione,soil / forestry,kilogram,False,6.527197955209492e-26,False,False,False,False,False,False,False,False,False
+d580d93f-5004-4f4f-a576-c941612e552d,Mineral oil,water,kilogram,False,3.79438491187674e-26,False,False,False,False,False,False,False,False,False
+d4d4c6e2-5dad-55dc-b3f6-4b99d35d49d4,Pyrimethanil,soil / forestry,kilogram,False,3.601212653239736e-26,False,False,False,False,False,False,False,False,False
+6c4f668a-2f94-542d-94ee-72442662fae5,Methiocarb,water / surface water,kilogram,False,3.544296862870739e-27,False,False,False,False,False,False,False,False,False
+7711c08d-f62f-5cb3-b806-63fb7a9cece9,Sulcotrione,water / surface water,kilogram,False,2.250757908274835e-27,False,False,False,False,False,False,False,False,False
+ef9b69aa-8bc8-5f56-913d-e01b4834b8b1,Pyrimethanil,water / surface water,kilogram,False,1.2417974547461508e-27,False,False,False,False,False,False,False,False,False

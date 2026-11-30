@@ -1,0 +1,15 @@
+method,variant,value_basis,input_origin,population_case,sos_fraction,climate_pct,note
+total_gva,central,cost,sector_average,hartmann_reference,1.66843e-06,39.532,"SuperPro cost, 2022 weights"
+total_gva,no 2019-2022 price inflation,cost_no_inflation,sector_average,hartmann_reference,1.49348e-06,44.162,Flat price scenario
+total_gva,cost + SIC 21.1 operating margin,cost_plus_margin_SIC21.1,sector_average,hartmann_reference,1.95385e-06,33.757,Illustrative gross margin uplift (basic pharmaceutical products)
+total_gva,cost + SIC 21 operating margin,cost_plus_margin_SIC21,sector_average,hartmann_reference,2.10216e-06,31.375,Illustrative gross margin uplift (all pharmaceuticals)
+total_gva,ONS C211 price index,cost_ppi_C211,sector_average,hartmann_reference,1.52815e-06,43.161,Domestic output price index proxy
+total_gva,ONS C212 price index,cost_ppi_C212,sector_average,hartmann_reference,1.45679e-06,45.275,Domestic output price index proxy
+total_gva,Hartmann weights normalised,cost,sector_average,hartmann_normalised,1.66828e-06,39.535,Population-weight scenario
+total_gva,"World Bank, Hartmann mapping",cost,sector_average,worldbank_hartmann,1.66294e-06,39.662,Population-weight scenario
+total_gva,"World Bank, EXIO3 mapping",cost,sector_average,worldbank_EXIO3,1.62948e-06,40.477,Population-weight scenario
+total_gva,inputs: network cost structure,cost,network_costs,hartmann_reference,1.40352e-06,46.993,"SuperPro cost structure: facility, labour, QC, utilities and waste are UK (70.2%); purchased raw materials and consumables (29.8%) are imported at the sector's intermediate-import ratio and regional mix."
+total_gva,"inputs: network costs, high-income suppliers",cost,network_costs_high_income_suppliers,hartmann_reference,1.16015e-06,56.851,"As network_costs, but imported goods come only from high-income regions (pro rata to the sector mix), as for single-use consumables and media."
+total_gva,inputs: all purchased goods imported,cost,network_costs_all_purchases_imported,hartmann_reference,1.75088e-06,37.67,SuperPro cost structure with all purchased goods imported in the sector's regional mix (largest foreign share; bound).
+total_gva,inputs: all from UK (bound),cost,domestic_only,hartmann_reference,1.17103e-06,56.323,"All first-tier inputs from GB, i.e. only the GB term of Hartmann Eq. 1 (bound)."
+total_gva,inputs: full-supply-chain regional split,cost,full_supply_chain,hartmann_reference,1.85727e-06,35.512,"Regional origin of all value added embodied in the sector's output (v L), instead of first-tier inputs; tests Hartmann's Eqs. 8-9 simplification."

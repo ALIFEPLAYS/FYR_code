@@ -1,0 +1,90 @@
+{
+ "proxy_wind_kwh": {
+  "Climate Change": 5.6955907900113404e-15,
+  "Ocean Acidification": 1.280790108569431e-15,
+  "Change in Biosphere Integrity": 7.260845982779707e-15,
+  "Phosphorus Cycle": 1.1040613575760833e-14,
+  "Nitrogen Cycle": 1.055477009273292e-15,
+  "Atmospheric Aerosol Loading": 2.626290471499607e-16,
+  "Freshwater Use": 3.4787265570045085e-13,
+  "Stratospheric Ozone Depletion": 9.636280552899516e-17,
+  "Land-system Change": 2.329484655240368e-15
+ },
+ "central_wind": {
+  "Climate Change": 1.2490402102084434e-13,
+  "Ocean Acidification": 2.7494171316770108e-14,
+  "Change in Biosphere Integrity": 2.346127306024063e-13,
+  "Phosphorus Cycle": 1.8626445663124648e-13,
+  "Nitrogen Cycle": 4.062423286224565e-14,
+  "Atmospheric Aerosol Loading": 8.757337090815586e-15,
+  "Freshwater Use": 9.48078496624347e-12,
+  "Stratospheric Ozone Depletion": 2.764510613150797e-15,
+  "Land-system Change": 1.550453300589689e-13
+ },
+ "lfp_wind": {
+  "Climate Change": 1.2328154294539923e-13,
+  "Ocean Acidification": 2.7410327251312516e-14,
+  "Change in Biosphere Integrity": 2.3388100913452317e-13,
+  "Phosphorus Cycle": 1.8623384962089827e-13,
+  "Nitrogen Cycle": 4.078205263596126e-14,
+  "Atmospheric Aerosol Loading": 8.638906772676011e-15,
+  "Freshwater Use": 5.311399377403364e-12,
+  "Stratospheric Ozone Depletion": 2.7308023029545496e-15,
+  "Land-system Change": 1.5488580518466987e-13
+ },
+ "nmc400_wind": {
+  "Climate Change": 1.145150709936612e-13,
+  "Ocean Acidification": 2.530052269499595e-14,
+  "Change in Biosphere Integrity": 2.2345581434048145e-13,
+  "Phosphorus Cycle": 1.596340415771318e-13,
+  "Nitrogen Cycle": 3.723597917669218e-14,
+  "Atmospheric Aerosol Loading": 8.280112225878796e-15,
+  "Freshwater Use": 7.619677360516802e-12,
+  "Stratospheric Ozone Depletion": 2.352737139220152e-15,
+  "Land-system Change": 1.5326392921355865e-13
+ },
+ "high_wind": {
+  "Climate Change": 1.8787482877329942e-13,
+  "Ocean Acidification": 4.0916033318198953e-14,
+  "Change in Biosphere Integrity": 3.1984034139774737e-13,
+  "Phosphorus Cycle": 3.277725661364295e-13,
+  "Nitrogen Cycle": 5.867265665222903e-14,
+  "Atmospheric Aerosol Loading": 1.1628854782604564e-14,
+  "Freshwater Use": 1.9174164647437845e-11,
+  "Stratospheric Ozone Depletion": 5.015908133651421e-15,
+  "Land-system Change": 1.8988045758384038e-13
+ },
+ "central_grid_mv": {
+  "Climate Change": 2.3685712613726825e-13,
+  "Ocean Acidification": 5.157236103478878e-14,
+  "Change in Biosphere Integrity": 3.7389658118352985e-13,
+  "Phosphorus Cycle": 2.2012985525638302e-13,
+  "Nitrogen Cycle": 4.338259212673639e-14,
+  "Atmospheric Aerosol Loading": 1.121935884337173e-14,
+  "Freshwater Use": 1.1996915560747374e-11,
+  "Stratospheric Ozone Depletion": 6.0018946620214176e-15,
+  "Land-system Change": 1.5632879780458068e-13
+ },
+ "central_grid_lv": {
+  "Climate Change": 2.404029085393923e-13,
+  "Ocean Acidification": 5.218744962182977e-14,
+  "Change in Biosphere Integrity": 3.802346976845805e-13,
+  "Phosphorus Cycle": 2.555690853882555e-13,
+  "Nitrogen Cycle": 4.9754321614450374e-14,
+  "Atmospheric Aerosol Loading": 1.1531825029349585e-14,
+  "Freshwater Use": 1.2665535202217267e-11,
+  "Stratospheric Ozone Depletion": 6.090221079610948e-15,
+  "Land-system Change": 1.6165332554624672e-13
+ },
+ "noglider_wind": {
+  "Climate Change": 1.0877914828810487e-13,
+  "Ocean Acidification": 2.3863148044236732e-14,
+  "Change in Biosphere Integrity": 2.1736591027742471e-13,
+  "Phosphorus Cycle": 1.5360801663817355e-13,
+  "Nitrogen Cycle": 3.378305112892193e-14,
+  "Atmospheric Aerosol Loading": 8.104132724386473e-15,
+  "Freshwater Use": 8.644142769292476e-12,
+  "Stratospheric Ozone Depletion": 2.5619694021547627e-15,
+  "Land-system Change": 1.5324489907298758e-13
+ }
+}

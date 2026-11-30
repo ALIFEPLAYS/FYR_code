@@ -1,0 +1,30 @@
+{
+ "inputs": {
+  "07_PB/data/exiobase_alternatives_2022.json": "20464b1dc8792bf17fe7eb2d6606fec6ba887d8c0d365e187b33bbd7347175be",
+  "07_PB/data/ability_to_pay_weights.json": "b5d0f114895249d1229e69c47e1bd4dac1b29bb39c72fd0a889529a4903e345c",
+  "07_PB/data/allocation_inputs_20261119.json": "a5d135b1b0a6de807524fcf885d2deb8f9f7b0a97b78ee9cd17263f2b39cc29c",
+  "07_PB/data/ons/abssectionsas.xlsx": "9e548c5c410b73e5a7aec1f97db8f92843430cb6ef5457b1459a0e0e9b13e710",
+  "07_PB/results_final/annual_impacts.csv": "2a02c39fc43edd1ec200dc13bb49bdcb5b10493d8fabdfd6196409d85c8daf01",
+  "07_PB/data/network_cost_structure.json": "19e7439c162760bb990f7facfd4e3a4fdeae7c19d28dbad4ddb48f0b087c3581",
+  "07_PB/data/exiobase_audit_terms_2022.json": "19363b7fa3c5c604acbbf3bc4c9877a060f6fe6c82d0a953332d747586d6e062",
+  "07_PB/data/audit_from_raw_2022.json": "0981ba44fff00fb9a796f9cd09bba805d6e321138f4cd0d05e1031ebcf235e7a",
+  "07_PB/data/total_gva_verification_2022.json": "d285599fba97b2d87b476bacb0b61ac7b2aa5cb90a5ce9d898c92560baf62fcb",
+  "07_PB/data/climate_inventory_scenarios.json": "0be0fccf1c126cebbfae5efd4a131ee0ee77ec3cb6d03b7a21929f4414bdc213",
+  "07_PB/data/exio_crosswalk_sensitivity.json": "bdcb1722cf22bf72a23a6f230fbc5b3417a0ea40138fee981ee3163ca5644492",
+  "07_PB/pb_allocation.py": "7c1d6c81544355337d35fe4b115c60148f7d83f16621b2667c251248e80df2d7",
+  "07_PB/tools/finalise_allocation.py": "d61a039b76a029139dbcf8e9a65bfdfda67ebaa350790be61484ea0262a653a7"
+ },
+ "outputs": {
+  "budgets_long.csv": "52bafa4c3a6f1b1f92f50f6a76520748e4bae516b9abd58b630f9b00ff651289",
+  "climate_sensitivity.svg": "571fae2732bfbb26f5959de271aca02475868ebc520fa880fa3c5cf78688d04f",
+  "crossed_climate_extrema.csv": "262cdc26813b398105730d66590d295ad21c470532d18c27e32553e0b48b8f58",
+  "crossed_climate_sensitivity.csv": "5ee05fb6fe8690c0831c9ab11644cc54933c7964a99d7cab691d9824c0c0e19a",
+  "envelope_climate.csv": "5ddca362bba2dd12cf8c242ca14e37f1e157a153b466cdfc679e88b1a53a49f5",
+  "milp_budgets.json": "f51b51f2eb05aeeecfe4a968a7ccaf8e321128fb94156f6e0eeb781f37f50e85",
+  "regional_contributions.csv": "11a028645cde5b5aa14bdbf0dba33fc0aac02e089e012d9bef2450e6b82b2913",
+  "sensitivity_climate.csv": "3236755a46ccd76076e4c3f559ab1e4cd9a720e4d5b1bfd74e20710460b20528",
+  "utilisation_by_boundary.svg": "87749c91203f6a97ba071f8fbe8013a052e0e25e6eaf6da967d192b90274167b",
+  "utilisation_summary.csv": "03dd8358e7490a7519b9322cb69484ad17e8a5eaa8a80befc94f62e4c3d3f6b0",
+  "validation.json": "0795beab9ab37addd582ca16cc7b44dfb0d18732ab78bcdca804ac5e73678fa1"
+ }
+}

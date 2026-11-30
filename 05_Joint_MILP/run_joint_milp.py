@@ -14,12 +14,12 @@ import pandas as pd
 import pyomo.environ as pyo
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT))
-from mAb_SupplyChain_model import mAb_SupplyChain_v1 as supply
-from MILP.code import run_master_MILP as sym
+sys.path.insert(0, str(ROOT / "03_Sequential_Modelling"))
+from Supply_Chain import mAb_SupplyChain_v1 as supply
+from Industrial_Symbiosis.code import run_master_MILP as sym
 
 RESULTS = Path(__file__).resolve().parent / 'results'
-COST_INPUT = (ROOT / 'SuperPro_Reports_Data_Extraction/data/processed'
+COST_INPUT = (ROOT / '01_SuperPro/data/processed'
               / 'manufacturing_footprint_inputs_and_costs_20260703.xlsx')
 TOL = 1e-5
 

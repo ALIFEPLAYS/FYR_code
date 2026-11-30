@@ -1,0 +1,26 @@
+{
+ "generated_by": "07_PB/tools/allocation_review.py",
+ "reference_case": "two_stage",
+ "inputs": {
+  "07_PB/data/allocation_inputs_20261119.json": "1deb466c8950bf3f3ac77ab96d6165f9054e74b47e582ea5b59adc25f344b8e2",
+  "07_PB/data/exiobase_reference_2022.json": "037f9fc253c3837638e9332ad4c81ac4cef5add06647138634ba7de5ce63f080",
+  "07_PB/data/Allocation Factors_2022.xlsx": "006a9e543ca6738f3d33bca5383020b75f0bcefc3c6e8e787ffb133d3f893443",
+  "07_PB/vendor/pbaesa/pbaesa/data/Characterization factors_for_eco3101.xlsx": "0a6449ae874acc2976bc922728da85815f22ce6b0e48c9c7d7e2980d30f60c9d",
+  "07_PB/results_final/annual_impacts.csv": "2a02c39fc43edd1ec200dc13bb49bdcb5b10493d8fabdfd6196409d85c8daf01",
+  "07_PB/results_final/reference_budget_comparison.csv": "8852d28360322d220f973b22f56752eef3a7b5a4ae4cca5e4146159153025bd4",
+  "05_Joint_MILP/results/comparison.csv": "ef40012361b881c26195ac7dd9020a95413b7abc5f28363ae4dcfc1487e2d5a3",
+  "07_PB/tools/allocation_review.py": "df040e1e05f2cf9e3269d8f3c816e936aa40ea06f866ae9e6fbc80c2e56a65ec"
+ },
+ "outputs": {
+  "allocation_methods.csv": "b10841eec593916493b7afba730b00312ffba4bd6f28231c28ae73baadfdde9a",
+  "breakeven_unit_value.csv": "71a6502e1142a9591b800d4b154c7a47327c090f0000f489ec20ff047c5066ae",
+  "budget_comparison_long.csv": "7f1125a16f4dcfdfdfe18220d1a09ee95b42fc340bf91096d38d393c8da0ac95",
+  "climate_price_sensitivity.svg": "c896a52f6f47ad46ebd62a685fbb3d2b384d54bb2e0a5d76ad68986052f73392",
+  "price_sensitivity.csv": "2080ed0f3c935de0e0e822ef42959d5e220110a34bcd775076ac6bf0bd3d847c",
+  "sector_sensitivity.csv": "dc09b5f5a25adcc219751c5dd1b9a4f72007643edd6fd35ea47efb0c96e62f29",
+  "utilisation_comparison.svg": "f92143d351ca6f6e0c5b5a766f270ed3f95b96a34d7e534be1fc2f1543618e7e",
+  "utilisation_table.csv": "feffdfc5a1166d3f07612a8334f617ed81581537e3b4da09b2574813a297741e",
+  "validation.json": "0a03fe4e371d931184bb4357eb273989795267c5d2af6bb3fd0858865bc9edbb"
+ },
+ "note": "Deterministic: rerunning with unchanged inputs reproduces these output hashes."
+}

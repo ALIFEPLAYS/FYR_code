@@ -1,0 +1,13 @@
+{
+ "battery_electric_articulated_hgv||BEV central (NMC811 600 kWh, wind)": {
+  "Climate Change": 1.2490402102084434e-13,
+  "Ocean Acidification": 2.7494171316770108e-14,
+  "Change in Biosphere Integrity": 2.346127306024063e-13,
+  "Phosphorus Cycle": 1.8626445663124648e-13,
+  "Atmospheric Aerosol Loading": 8.757337090815586e-15,
+  "Freshwater Use": 9.48078496624347e-12,
+  "Stratospheric Ozone Depletion": 2.764510613150797e-15,
+  "Land-system Change": 1.550453300589689e-13,
+  "Nitrogen Cycle": 4.062423286224565e-14
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "passed": true,
+ "checks": [
+  {
+   "check": "factor_values_GB_chemicals_nec",
+   "passed": true,
+   "detail": "Allocation Factors_2022.xlsx GB Chemicals nec equals the values used since 14 November"
+  },
+  {
+   "check": "direct_factors_partition_SOS",
+   "passed": true,
+   "detail": "sum direct FCE 1.000089, direct GVA 1.000089 (gate-to-gate partition)"
+  },
+  {
+   "check": "total_factors_nonadditive",
+   "passed": true,
+   "detail": "sum total FCE 4.616, total GVA 8.862: supply-chain overlap, consistent with cradle-to-gate footprints (Hartmann usage notes); budgets must never be summed"
+  },
+  {
+   "check": "sos_matches_cf_workbook",
+   "passed": true,
+   "detail": "eight SOS values equal the pinned CF workbook; nitrogen checked against saved budgets"
+  },
+  {
+   "check": "annual_mass",
+   "passed": true,
+   "detail": "861 batches x 4.65 kg = 4003.65 kg/year; equals MILP delivered_kg and impact basis"
+  },
+  {
+   "check": "currency_multiplier_reproduced",
+   "passed": true,
+   "detail": "EUR2022 per USD2019 = 1.0261850479"
+  },
+  {
+   "check": "turnover_share_reproduced",
+   "passed": true,
+   "detail": "$200/g: 821.697 M EUR / 44744.269 = 0.018364300"
+  },
+  {
+   "check": "total_gva_equals_output",
+   "passed": true,
+   "detail": "(vL)_j = 0.999999950; total GVA 44744.27 = output 44744.27 M EUR"
+  },
+  {
+   "check": "retired_gva_key_inconsistent",
+   "passed": true,
+   "detail": "implied network value-chain GVA 1728-1920 M EUR exceeds network output; key rejected"
+  },
+  {
+   "check": "legacy_share_below_cost_floor",
+   "passed": true,
+   "detail": "0.1% of sector output = $10.89/g, below SuperPro cost $92.10/g"
+  },
+  {
+   "check": "cost_floor_below_assumed_price",
+   "passed": true,
+   "detail": "cost $92.10/g < price $200/g (implied gross margin 54.0%)"
+  },
+  {
+   "check": "reproduces_results_final_budgets",
+   "passed": true,
+   "detail": "18 saved $200/g output-share budgets (incl. nitrogen SOS 62) reproduced to 1e-12"
+  },
+  {
+   "check": "impact_units_match_sos_units",
+   "passed": true,
+   "detail": "each impact is in the native unit of its SOS (impact and budget share one unit)"
+  }
+ ]
+}

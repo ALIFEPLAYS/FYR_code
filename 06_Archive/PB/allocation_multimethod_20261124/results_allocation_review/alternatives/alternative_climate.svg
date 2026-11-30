@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 472" width="900" height="472" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+<style>.bg{fill:#fcfcfb}.t1{fill:#0b0b0b}.t2{fill:#52514e}.grid{stroke:#e4e3df}.ref{stroke:#0b0b0b}.c0{fill:#8a8984}.c1{fill:#2a78d6}.c2{fill:#eb6834}.c3{fill:#1baf7a}@media (prefers-color-scheme: dark){.bg{fill:#1a1a19}.t1{fill:#f0efec}.t2{fill:#c3c2b7}.grid{stroke:#34332f}.ref{stroke:#f0efec}.c0{fill:#9b9a95}.c1{fill:#3987e5}.c2{fill:#d95926}.c3{fill:#199e70}}</style>
+<rect class="bg" width="900" height="472"/>
+<title id="t">Climate utilisation under alternative allocation methods</title>
+<desc id="d">Bar length is climate budget utilisation in percent, cost-floor valuation unless stated. Values in alternative_utilisation_long.csv.</desc>
+<text class="t1" x="20" y="30" font-size="17" font-weight="600">Climate utilisation under alternative allocation methods</text>
+<text class="t2" x="20" y="50" font-size="12">Saved two-stage network, incomplete characterised subtotal; 100% = allocated budget. Bars capped at 200%.</text>
+<rect class="c0" x="20" y="64" width="12" height="12" rx="2"/><text class="t1" x="38" y="74" font-size="12">baseline</text>
+<rect class="c1" x="235" y="64" width="12" height="12" rx="2"/><text class="t1" x="253" y="74" font-size="12">factor correction</text>
+<rect class="c2" x="450" y="64" width="12" height="12" rx="2"/><text class="t1" x="468" y="74" font-size="12">network GVA</text>
+<rect class="c3" x="665" y="64" width="12" height="12" rx="2"/><text class="t1" x="683" y="74" font-size="12">established principle</text>
+<line class="grid" x1="290.0" y1="90" x2="290.0" y2="402"/><text class="t2" x="290.0" y="418" font-size="11" text-anchor="middle">0%</text>
+<line class="grid" x1="417.5" y1="90" x2="417.5" y2="402"/><text class="t2" x="417.5" y="418" font-size="11" text-anchor="middle">50%</text>
+<line class="grid" x1="545.0" y1="90" x2="545.0" y2="402"/><text class="t2" x="545.0" y="418" font-size="11" text-anchor="middle">100%</text>
+<line class="grid" x1="672.5" y1="90" x2="672.5" y2="402"/><text class="t2" x="672.5" y="418" font-size="11" text-anchor="middle">150%</text>
+<line class="grid" x1="800.0" y1="90" x2="800.0" y2="402"/><text class="t2" x="800.0" y="418" font-size="11" text-anchor="middle">200%</text>
+<text class="t1" x="280" y="111.0" font-size="11.5" text-anchor="end">Published total GVA, cost (previous primary)</text>
+<g><title>Current primary: published total GVA x output share (cost): 30.8% (PUBLISHED FACTOR (implementation error))</title><rect class="c0" x="290" y="96" width="78.5" height="22" rx="4"/></g>
+<text class="t1" x="374.5" y="111.0" font-size="11">30.8%<tspan class="t2"> PUBLISHED FACTOR</tspan></text>
+<text class="t1" x="280" y="145.0" font-size="11.5" text-anchor="end">Corrected total GVA (Eq. 7), cost</text>
+<g><title>Corrected total GVA (paper Eq. 7) x output share (cost): 64.9% (RECOMMENDED PRIMARY (pending author confirmation))</title><rect class="c1" x="290" y="130" width="165.5" height="22" rx="4"/></g>
+<text class="t1" x="461.5" y="145.0" font-size="11">64.9%<tspan class="t2"> RECOMMENDED PRIMARY</tspan></text>
+<text class="t1" x="280" y="179.0" font-size="11.5" text-anchor="end">Corrected total GVA (Eq. 7), $200/g</text>
+<g><title>Corrected total GVA x output share ($200/g): 29.9% (CONDITIONAL (unsourced price))</title><rect class="c1" x="290" y="164" width="76.2" height="22" rx="4"/></g>
+<text class="t1" x="372.2" y="179.0" font-size="11">29.9%<tspan class="t2"> CONDITIONAL</tspan></text>
+<text class="t1" x="280" y="213.0" font-size="11.5" text-anchor="end">Corrected total FCE, cost</text>
+<g><title>Corrected total FCE (FR_i reading) x output share (cost): 21.5% (COMPANION, lower confidence)</title><rect class="c1" x="290" y="198" width="54.8" height="22" rx="4"/></g>
+<text class="t1" x="350.8" y="213.0" font-size="11">21.5%<tspan class="t2"> COMPANION, lower confidence</tspan></text>
+<text class="t1" x="280" y="247.0" font-size="11.5" text-anchor="end">Network direct-GVA key, low</text>
+<g><title>Network direct-GVA share (low) x corrected total GVA: 160.9% (INVALID (key/factor mismatch))</title><rect class="c2" x="290" y="232" width="410.4" height="22" rx="4"/></g>
+<text class="t1" x="706.4" y="247.0" font-size="11">160.9%<tspan class="t2"> INVALID</tspan></text>
+<text class="t1" x="280" y="281.0" font-size="11.5" text-anchor="end">Network direct-GVA key, high</text>
+<g><title>Network direct-GVA share (high) x corrected total GVA: 34.6% (INVALID (key/factor mismatch))</title><rect class="c2" x="290" y="266" width="88.3" height="22" rx="4"/></g>
+<text class="t1" x="384.3" y="281.0" font-size="11">34.6%<tspan class="t2"> INVALID</tspan></text>
+<text class="t1" x="280" y="315.0" font-size="11.5" text-anchor="end">Ability to pay, total GVA, cost</text>
+<g><title>Ability to pay (Hjalsted Eq. 5) x corrected total GVA x output share: 148.0% (SENSITIVITY (normative))</title><rect class="c3" x="290" y="300" width="377.5" height="22" rx="4"/></g>
+<text class="t1" x="673.5" y="315.0" font-size="11">148.0%<tspan class="t2"> SENSITIVITY</tspan></text>
+<text class="t1" x="280" y="349.0" font-size="11.5" text-anchor="end">Ability to pay, total FCE, cost</text>
+<g><title>Ability to pay x corrected total FCE x output share: 29.2% (SENSITIVITY (normative))</title><rect class="c3" x="290" y="334" width="74.4" height="22" rx="4"/></g>
+<text class="t1" x="370.4" y="349.0" font-size="11">29.2%<tspan class="t2"> SENSITIVITY</tspan></text>
+<text class="t1" x="280" y="383.0" font-size="11.5" text-anchor="end">Grandfathering (GHG), total GVA, cost</text>
+<g><title>Grandfathering (current GHG shares) x corrected total GVA x output share: 59.5% (SENSITIVITY (normative; climate only))</title><rect class="c3" x="290" y="368" width="151.7" height="22" rx="4"/></g>
+<text class="t1" x="447.7" y="383.0" font-size="11">59.5%<tspan class="t2"> SENSITIVITY</tspan></text>
+<line class="ref" x1="545.0" y1="86" x2="545.0" y2="402" stroke-width="2" stroke-dasharray="5 3"/>
+<text class="t2" x="20" y="446" font-size="11">INVALID rows are shown only to document why they are rejected. Grandfathering covers climate only.</text></svg>

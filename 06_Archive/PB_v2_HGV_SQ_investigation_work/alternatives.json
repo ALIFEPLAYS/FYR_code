@@ -1,0 +1,272 @@
+[
+ {
+  "name": "electricity production, photovoltaic, 570kWp open ground installation, multi-Si",
+  "location": "GB",
+  "unit": "kilowatt hour",
+  "code": "eabd4f6609bcfeb9c5db66e69c7c6960",
+  "Climate Change": 1.7916085669043936e-14,
+  "Land-system Change": 3.8563260462822795e-14,
+  "Nitrogen Cycle": 2.9578304697954512e-15
+ },
+ {
+  "name": "electricity production, nuclear, boiling water reactor",
+  "location": "GB",
+  "unit": "kilowatt hour",
+  "code": "be9f89544644fb8e71a70f6c3bf29bc4",
+  "Climate Change": 1.6745420066629285e-15,
+  "Land-system Change": 2.6404291895647395e-16,
+  "Nitrogen Cycle": 3.892306498730609e-16
+ },
+ {
+  "name": "electricity production, photovoltaic, 3kWp slanted-roof installation, multi-Si, panel, mounted",
+  "location": "GB",
+  "unit": "kilowatt hour",
+  "code": "106b41201e358585412004f92eb7afdd",
+  "Climate Change": 1.7458302498249892e-14,
+  "Land-system Change": 2.1934757786916595e-15,
+  "Nitrogen Cycle": 4.7754933929955526e-15
+ },
+ {
+  "name": "electricity production, hydro, pumped storage",
+  "location": "GB",
+  "unit": "kilowatt hour",
+  "code": "1923fb696a0b16f6235fd6ae8d38d401",
+  "Climate Change": 9.923485959888334e-14,
+  "Land-system Change": 3.7392406363811746e-14,
+  "Nitrogen Cycle": 3.63206348906659e-15
+ },
+ {
+  "name": "electricity production, wind, 1-3MW turbine, offshore",
+  "location": "GB",
+  "unit": "kilowatt hour",
+  "code": "7dee0c65cba8a624395da060c34bac04",
+  "Climate Change": 3.69726324971979e-15,
+  "Land-system Change": 4.0012054420907877e-16,
+  "Nitrogen Cycle": 7.506424519586192e-16
+ },
+ {
+  "name": "electricity production, hydro, run-of-river",
+  "location": "GB",
+  "unit": "kilowatt hour",
+  "code": "e693da92aa0f06c780f9933048f7ec1c",
+  "Climate Change": 9.945695799491528e-16,
+  "Land-system Change": 4.587149056002904e-15,
+  "Nitrogen Cycle": 1.0923160733159697e-16
+ },
+ {
+  "name": "electricity production, wind, 1-3MW turbine, onshore",
+  "location": "GB",
+  "unit": "kilowatt hour",
+  "code": "da3a498dbb48d99f9c8051ae0d8a6f5f",
+  "Climate Change": 3.1642171055618556e-15,
+  "Land-system Change": 1.2941581418002043e-15,
+  "Nitrogen Cycle": 5.8637611626294e-16
+ },
+ {
+  "name": "electricity production, nuclear, pressure water reactor",
+  "location": "GB",
+  "unit": "kilowatt hour",
+  "code": "00a29be6eb564a55327a4bb23eb5e3b5",
+  "Climate Change": 1.5652984322796671e-15,
+  "Land-system Change": 2.461207741133263e-16,
+  "Nitrogen Cycle": 3.7409845393369394e-16
+ },
+ {
+  "name": "electricity production, photovoltaic, 3kWp slanted-roof installation, single-Si, panel, mounted",
+  "location": "GB",
+  "unit": "kilowatt hour",
+  "code": "1e65c8f356a125c6f1091c83b61c9201",
+  "Climate Change": 2.8320123235341126e-14,
+  "Land-system Change": 3.321532987519779e-15,
+  "Nitrogen Cycle": 6.818114989045572e-15
+ },
+ {
+  "name": "electricity production, wind, >3MW turbine, onshore",
+  "location": "GB",
+  "unit": "kilowatt hour",
+  "code": "230ad448a42c9f5805a13485ccdb0162",
+  "Climate Change": 5.200999805370348e-15,
+  "Land-system Change": 1.4172415941441613e-15,
+  "Nitrogen Cycle": 2.9352491948637245e-15
+ },
+ {
+  "name": "electricity production, wind, <1MW turbine, onshore",
+  "location": "GB",
+  "unit": "kilowatt hour",
+  "code": "8492f4759044be9f1769b1dfa5ab1c8e",
+  "Climate Change": 2.9789780260179624e-15,
+  "Land-system Change": 1.5301703385067554e-15,
+  "Nitrogen Cycle": 6.111917695854833e-16
+ },
+ {
+  "name": "polypropylene production, granulate",
+  "location": "RER",
+  "unit": "kilogram",
+  "code": "36eb30872d033e2374211584c468917f",
+  "Climate Change": 4.669982894352096e-13,
+  "Land-system Change": 1.9225183311781704e-14,
+  "Nitrogen Cycle": 1.6427165146399825e-14
+ },
+ {
+  "name": "ethylene vinyl acetate copolymer production",
+  "location": "RER",
+  "unit": "kilogram",
+  "code": "9443c6213a045afeb5f33904603da721",
+  "Climate Change": 5.830841976574558e-13,
+  "Land-system Change": 3.285225177302931e-14,
+  "Nitrogen Cycle": 5.697879615069842e-14
+ },
+ {
+  "name": "polyethylene production, low density, granulate",
+  "location": "RER",
+  "unit": "kilogram",
+  "code": "55bca807c9dc3a8bc2464ccf6efd665d",
+  "Climate Change": 5.67859388298565e-15,
+  "Land-system Change": 2.426387455955003e-16,
+  "Nitrogen Cycle": 2.1271272757854369e-16
+ },
+ {
+  "name": "polyethylene terephthalate production, granulate, amorphous, recycled",
+  "location": "RoW",
+  "unit": "kilogram",
+  "code": "903eb5a948bfa2ee46036299d39b3c0e",
+  "Climate Change": 2.4577652359526835e-13,
+  "Land-system Change": 3.025121270780522e-14,
+  "Nitrogen Cycle": 1.6631371668694648e-14
+ },
+ {
+  "name": "ethylene vinyl acetate copolymer production",
+  "location": "RoW",
+  "unit": "kilogram",
+  "code": "d3b2f5029a32696b78839956e2c2f98c",
+  "Climate Change": 7.075533507193505e-13,
+  "Land-system Change": 4.7829491420462055e-14,
+  "Nitrogen Cycle": 6.856246820319702e-14
+ },
+ {
+  "name": "polystyrene production, general purpose",
+  "location": "RoW",
+  "unit": "kilogram",
+  "code": "9a56dcd17b00a404a346c72d8eafb737",
+  "Climate Change": 9.440517315593746e-13,
+  "Land-system Change": 5.567508491284544e-14,
+  "Nitrogen Cycle": 5.4248838141309396e-14
+ },
+ {
+  "name": "polystyrene production, general purpose",
+  "location": "RER",
+  "unit": "kilogram",
+  "code": "da5d1ac91470e412abc69a399a250b25",
+  "Climate Change": 8.084666156817363e-13,
+  "Land-system Change": 3.2510549096658414e-14,
+  "Nitrogen Cycle": 4.0740951501835724e-14
+ },
+ {
+  "name": "polyurethane production, flexible foam, TDI-based, low density",
+  "location": "RoW",
+  "unit": "kilogram",
+  "code": "b5e01c1067622c172b4dd9675cecb209",
+  "Climate Change": 1.357766755251821e-12,
+  "Land-system Change": 1.375276410863443e-13,
+  "Nitrogen Cycle": 1.3991410460471318e-13
+ },
+ {
+  "name": "synthetic rubber production",
+  "location": "RER",
+  "unit": "kilogram",
+  "code": "382895eb23d630f8d9483e4ed1f41cb0",
+  "Climate Change": 5.58066739676412e-13,
+  "Land-system Change": 3.2856533979035685e-14,
+  "Nitrogen Cycle": 2.3115790583977294e-12
+ },
+ {
+  "name": "polyethylene terephthalate production, granulate, amorphous",
+  "location": "RoW",
+  "unit": "kilogram",
+  "code": "e46c6ea3beedadc9f2b82a9d61bdcdcf",
+  "Climate Change": 8.097771415860236e-13,
+  "Land-system Change": 5.085078539182238e-14,
+  "Nitrogen Cycle": 4.817350567857187e-14
+ },
+ {
+  "name": "polyethylene production, low density, granulate",
+  "location": "RER",
+  "unit": "kilogram",
+  "code": "296b8a0f5c10c6f0ab589a9359c3c6a7",
+  "Climate Change": 4.883590868498316e-13,
+  "Land-system Change": 2.0866919461306827e-14,
+  "Nitrogen Cycle": 1.8293294867925948e-14
+ },
+ {
+  "name": "silicone product production",
+  "location": "RoW",
+  "unit": "kilogram",
+  "code": "8e7e3ccd44e743095b8bda2535caa181",
+  "Climate Change": 7.169195974236706e-13,
+  "Land-system Change": 5.52108179856609e-14,
+  "Nitrogen Cycle": 4.3054321478499885e-14
+ },
+ {
+  "name": "polyurethane production, flexible foam, TDI-based, low density",
+  "location": "RER",
+  "unit": "kilogram",
+  "code": "c894ccbacdc341ba12f7b0fa220fa4fe",
+  "Climate Change": 1.0469513086991427e-12,
+  "Land-system Change": 1.1163252814854841e-13,
+  "Nitrogen Cycle": 2.1003980525106515e-13
+ },
+ {
+  "name": "polypropylene production, granulate",
+  "location": "RoW",
+  "unit": "kilogram",
+  "code": "f0fabe27a63e2a4a70c6dd34a211922b",
+  "Climate Change": 4.751670482420604e-13,
+  "Land-system Change": 1.4185825468573807e-14,
+  "Nitrogen Cycle": 2.241055503034099e-14
+ },
+ {
+  "name": "polyethylene production, low density, granulate",
+  "location": "RoW",
+  "unit": "kilogram",
+  "code": "9c15fba2c066fcc53e2fbc6377c80abc",
+  "Climate Change": 8.083219824633024e-15,
+  "Land-system Change": 5.2013290126167475e-16,
+  "Nitrogen Cycle": 3.730043020967798e-16
+ },
+ {
+  "name": "synthetic rubber production",
+  "location": "RoW",
+  "unit": "kilogram",
+  "code": "015dc6442008f4acdc2f08e804d3f688",
+  "Climate Change": 7.141558380965451e-13,
+  "Land-system Change": 5.1641217758758147e-14,
+  "Nitrogen Cycle": 2.3233533371659363e-12
+ },
+ {
+  "name": "polyethylene terephthalate production, granulate, amorphous",
+  "location": "RER",
+  "unit": "kilogram",
+  "code": "495a44d961481e4be92eb6cf1057baac",
+  "Climate Change": 7.332134083445229e-13,
+  "Land-system Change": 4.1580673500667925e-14,
+  "Nitrogen Cycle": 4.235002090941306e-14
+ },
+ {
+  "name": "silicone product production",
+  "location": "RER",
+  "unit": "kilogram",
+  "code": "71626d534ee0847ddc6e8e5fa7d3f22e",
+  "Climate Change": 6.200912521974285e-13,
+  "Land-system Change": 4.071314042149536e-14,
+  "Nitrogen Cycle": 3.369691993955499e-14
+ },
+ {
+  "name": "polyethylene production, low density, granulate",
+  "location": "RoW",
+  "unit": "kilogram",
+  "code": "7c69d5f917bb5f06a9a57790c78fc15f",
+  "Climate Change": 6.951569205357249e-13,
+  "Land-system Change": 4.4731496165178056e-14,
+  "Nitrogen Cycle": 3.207837068386298e-14
+ }
+]

@@ -1,0 +1,14 @@
+{
+  "status": "incomplete_evidence",
+  "year": 2022,
+  "currency": "GBP",
+  "value_basis": "turnover, current prices, UK manufacturing scope",
+  "network_value": null,
+  "pharma_value": 27335000000,
+  "chemicals_nec_value": null,
+  "network_source": null,
+  "pharma_source": "ONS ABS Sections A to S, Section C, SIC 21, 2022, total turnover £27335 million; workbook retrieved 2026-11-11",
+  "chemicals_source": null,
+  "concordance_source": null,
+  "note": "ONS SIC 21 turnover is verified context, not an EXIOBASE Chemicals nec concordance. Do not mix aGVA, FCE and turnover in one share. No arbitrary network share is applied."
+}

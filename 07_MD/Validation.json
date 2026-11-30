@@ -1,0 +1,46 @@
+{
+  "date": "2026-11-29",
+  "before_after_identical_joint_csv_sha256": {
+    "manufacturing_lines.csv": "d17ed93e7d62980399c6555b313026fb1174cef993c720ea757f8e7b24cc40fe",
+    "polymer_routing.csv": "5c4ed2d6222cb7c9e3e87f48b943a53172a23e5df4c9637af5ebee33a8389ff1",
+    "comparison.csv": "ef40012361b881c26195ac7dd9020a95413b7abc5f28363ae4dcfc1487e2d5a3",
+    "site_decisions.csv": "d1597f803fd24f568be42c57bb1b4eaa75181c8bb793df91cd8cda4156a8dc0d",
+    "route_mix.csv": "074d0b5669b7a6e99ff7bb24015c15bab6a224cb6df1fcd6c943d6d9d3cb269a",
+    "is_breakdown.csv": "f226d4b1a2250bd6edcb9319628e3009a6b8c856e04c43d08588d1280cc08f22"
+  },
+  "non_provenance_validation_identical": true,
+  "pb_annual_impacts_sha256": "4105bad8512fb919e2c079c6c5dc27a962d4f92ba9712d36cbf557f8144c4cd5",
+  "pb_allocation_tests_passed": 30,
+  "collaboration_eight_solve_verification_passed": true,
+  "collaboration_additional_checks": [
+    {
+      "scenario": "S0_original",
+      "case": "Method A SQ parity",
+      "alpha": 1.071682,
+      "cost_gbp_per_year": 479754155.9367342
+    },
+    {
+      "scenario": "S0_original",
+      "case": "Method B SQ parity stage 2",
+      "cap": 1.0628289390525816,
+      "cost_gbp_per_year": 479756018.9367342
+    },
+    {
+      "scenario": "HR_bev_grid_residue",
+      "case": "Method A SQ parity",
+      "alpha": 1.080634,
+      "cost_gbp_per_year": 479768186.29340017
+    },
+    {
+      "scenario": "HR_bev_grid_residue",
+      "case": "Method B SQ parity stage 2",
+      "cap": 1.0793668985756188,
+      "cost_gbp_per_year": 494691040.58909357
+    }
+  ],
+  "collaboration_additional_check_tolerances": {
+    "cost_absolute_gbp": 0.1,
+    "per_category_relative": 0.0001,
+    "per_category_absolute": 1e-14
+  }
+}

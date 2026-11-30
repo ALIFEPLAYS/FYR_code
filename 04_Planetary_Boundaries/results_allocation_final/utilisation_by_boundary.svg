@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 456" width="900" height="456" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+<style>.bg{fill:#fcfcfb}.t1{fill:#0b0b0b}.t2{fill:#52514e}.grid{stroke:#e4e3df}.ref{stroke:#0b0b0b}.over{fill:#f3f2ef}.s1{fill:#2a78d6}.ring{stroke:#fcfcfb}.halo{stroke:#fcfcfb;stroke-width:4px;paint-order:stroke;stroke-linejoin:round}@media (prefers-color-scheme: dark){.bg{fill:#1a1a19}.t1{fill:#f0efec}.t2{fill:#c3c2b7}.grid{stroke:#34332f}.ref{stroke:#f0efec}.over{fill:#24231f}.s1{fill:#3987e5}.ring{stroke:#1a1a19}.halo{stroke:#1a1a19}}</style>
+<rect class="bg" width="900" height="456"/>
+<title id="t">PB budget utilisation by boundary: total GVA</title>
+<desc id="d">Log-scale utilisation (% of allocated budget) for nine PBAESA indicators. Values in utilisation_summary.csv.</desc>
+<text class="t1" x="20" y="30" font-size="17" font-weight="600">Share of allocated PB budget used, by boundary (total GVA)</text>
+<text class="t2" x="20" y="50" font-size="12">Saved two-stage network, 2022, SuperPro cost valuation, Alfie PB_LCIA factors; incomplete characterised subtotal. Log scale; 100% = allocated budget.</text>
+<rect class="over" x="710.0" y="82" width="130.0" height="314"/>
+<text class="t2" x="775.0" y="76" font-size="11" text-anchor="middle">budget exceeded</text>
+<line class="grid" x1="190.0" y1="82" x2="190.0" y2="396"/><text class="t2" x="190.0" y="412" font-size="11" text-anchor="middle">0.01%</text>
+<line class="grid" x1="320.0" y1="82" x2="320.0" y2="396"/><text class="t2" x="320.0" y="412" font-size="11" text-anchor="middle">0.1%</text>
+<line class="grid" x1="450.0" y1="82" x2="450.0" y2="396"/><text class="t2" x="450.0" y="412" font-size="11" text-anchor="middle">1%</text>
+<line class="grid" x1="580.0" y1="82" x2="580.0" y2="396"/><text class="t2" x="580.0" y="412" font-size="11" text-anchor="middle">10%</text>
+<line class="grid" x1="710.0" y1="82" x2="710.0" y2="396"/><text class="t2" x="710.0" y="412" font-size="11" text-anchor="middle">100%</text>
+<line class="grid" x1="840.0" y1="82" x2="840.0" y2="396"/><text class="t2" x="840.0" y="412" font-size="11" text-anchor="middle">1000%</text>
+<line class="ref" x1="710.0" y1="82" x2="710.0" y2="396" stroke-width="2" stroke-dasharray="5 3"/>
+<text class="t1" x="178" y="111.0" font-size="12" text-anchor="end">Climate change</text>
+<g><title>Climate change, total GVA: 39.5%</title><circle class="s1 ring" cx="657.6" cy="107.0" r="6" stroke-width="2"/></g>
+<text class="t1 halo" x="667.6" y="111.0" font-size="11">39.5%</text>
+<text class="t1" x="178" y="145.0" font-size="12" text-anchor="end">Ocean acidification</text>
+<g><title>Ocean acidification, total GVA: 12.6%</title><circle class="s1 ring" cx="593.2" cy="141.0" r="6" stroke-width="2"/></g>
+<text class="t1 halo" x="603.2" y="145.0" font-size="11">12.6%</text>
+<text class="t1" x="178" y="179.0" font-size="12" text-anchor="end">Aerosol loading</text>
+<g><title>Aerosol loading, total GVA: 11.3%</title><circle class="s1 ring" cx="586.9" cy="175.0" r="6" stroke-width="2"/></g>
+<text class="t1 halo" x="596.9" y="179.0" font-size="11">11.3%</text>
+<text class="t1" x="178" y="213.0" font-size="12" text-anchor="end">Phosphorus cycle</text>
+<g><title>Phosphorus cycle, total GVA: 7.82%</title><circle class="s1 ring" cx="566.1" cy="209.0" r="6" stroke-width="2"/></g>
+<text class="t1 halo" x="576.1" y="213.0" font-size="11">7.82%</text>
+<text class="t1" x="178" y="247.0" font-size="12" text-anchor="end">Biosphere integrity</text>
+<g><title>Biosphere integrity, total GVA: 4.8%</title><circle class="s1 ring" cx="538.5" cy="243.0" r="6" stroke-width="2"/></g>
+<text class="t1 halo" x="548.5" y="247.0" font-size="11">4.8%</text>
+<text class="t1" x="178" y="281.0" font-size="12" text-anchor="end">Freshwater use</text>
+<g><title>Freshwater use, total GVA: 1.46%</title><circle class="s1 ring" cx="471.4" cy="277.0" r="6" stroke-width="2"/></g>
+<text class="t1 halo" x="481.4" y="281.0" font-size="11">1.46%</text>
+<text class="t1" x="178" y="315.0" font-size="12" text-anchor="end">Ozone depletion</text>
+<g><title>Ozone depletion, total GVA: 0.102%</title><circle class="s1 ring" cx="321.1" cy="311.0" r="6" stroke-width="2"/></g>
+<text class="t1 halo" x="331.1" y="315.0" font-size="11">0.102%</text>
+<text class="t1" x="178" y="349.0" font-size="12" text-anchor="end">Land-system change</text>
+<g><title>Land-system change, total GVA: 0.0795%</title><circle class="s1 ring" cx="307.0" cy="345.0" r="6" stroke-width="2"/></g>
+<text class="t1 halo" x="317.0" y="349.0" font-size="11">0.0795%</text>
+<text class="t1" x="178" y="383.0" font-size="12" text-anchor="end">Nitrogen cycle</text>
+<g><title>Nitrogen cycle, total GVA: 0.0737%</title><circle class="s1 ring" cx="302.8" cy="379.0" r="6" stroke-width="2"/></g>
+<text class="t1 halo" x="312.8" y="383.0" font-size="11">0.0737%</text>
+</svg>

@@ -1,0 +1,1823 @@
+{
+ "cats": [
+  "Climate Change",
+  "Ocean Acidification",
+  "Change in Biosphere Integrity",
+  "Phosphorus Cycle",
+  "Atmospheric Aerosol Loading",
+  "Freshwater Use",
+  "Stratospheric Ozone Depletion",
+  "Land-system Change",
+  "Nitrogen Cycle"
+ ],
+ "unit_pb": {
+  "PU": [
+   1.0469513086991427e-12,
+   2.2582474009003265e-13,
+   1.1936872772252697e-12,
+   1.3352603135391304e-12,
+   1.622307507745045e-14,
+   8.010431690227755e-11,
+   1.1255697050382384e-13,
+   1.1163252814854841e-13,
+   2.1003980525106515e-13
+  ],
+  "SSBR": [
+   1.0702272194422399e-12,
+   2.4065482519731837e-13,
+   1.1188832357478962e-12,
+   7.367287484443422e-13,
+   1.2162720805663335e-14,
+   2.225636188263578e-11,
+   9.416803941427318e-15,
+   3.2919988673090426e-14,
+   3.888918481832873e-14
+  ],
+  "ESBR": [
+   8.873142534997382e-13,
+   1.9870991255453214e-13,
+   9.995255433476157e-13,
+   6.156333549634087e-13,
+   1.114264872124047e-14,
+   2.923716159906757e-11,
+   1.2462064881241484e-14,
+   1.150155183311873e-13,
+   8.001249120806901e-14
+  ],
+  "H2": [
+   2.2969676184275584e-12,
+   5.283810076362139e-13,
+   2.1358057375869557e-12,
+   2.3696511524965075e-13,
+   6.299163647504737e-15,
+   4.092237905641285e-11,
+   8.192845529319688e-15,
+   1.5052041617410038e-14,
+   1.9067628407333875e-14
+  ],
+  "LUBE": [
+   3.256297312901902e-13,
+   7.107398698299682e-14,
+   3.863164333730225e-13,
+   3.033312378988548e-13,
+   6.787547171243442e-15,
+   1.2060933959003886e-11,
+   4.7635847056533456e-15,
+   2.0072821503806027e-14,
+   1.569202886374027e-13
+  ],
+  "PARAFFIN": [
+   1.5426410569677264e-13,
+   3.546527450352765e-14,
+   1.6115907137276918e-13,
+   1.1537031243165594e-13,
+   2.0440335674234e-15,
+   2.7582808351174116e-12,
+   1.010396415798131e-15,
+   4.8331292900595415e-15,
+   9.790838993361787e-15
+  ],
+  "PP": [
+   4.669982894352096e-13,
+   1.0319004473687528e-13,
+   5.251691347956771e-13,
+   3.2183315067100105e-13,
+   6.667773660536189e-15,
+   3.1193549936156926e-11,
+   4.929478230801838e-15,
+   1.9225183311781704e-14,
+   1.6427165146399825e-14
+  ],
+  "PDMS": [
+   1.4459400004753144e-12,
+   3.2028497463986646e-13,
+   1.969176115641251e-12,
+   1.5848508822242864e-12,
+   4.50024669381296e-14,
+   6.681944150086656e-11,
+   1.3255452924223487e-11,
+   9.177814780004631e-14,
+   6.669754394934474e-14
+  ],
+  "COOL_MKT": [
+   3.208392385465836e-14,
+   6.900074044476779e-15,
+   4.5917882796291626e-14,
+   5.41871562556508e-14,
+   1.857910069935236e-15,
+   1.4979982236648902e-11,
+   8.470753726443887e-16,
+   2.3353175598262935e-15,
+   1.6705509422569466e-15
+  ],
+  "COOL_PROD": [
+   3.208392385465836e-14,
+   6.900074044476779e-15,
+   4.5917882796291626e-14,
+   5.41871562556508e-14,
+   1.857910069935236e-15,
+   1.4979982236648902e-11,
+   8.470753726443887e-16,
+   2.3353175598262935e-15,
+   1.6705509422569466e-15
+  ],
+  "WASTE_MIX_INC": [
+   -5.569116345387364e-13,
+   -1.2859502920169702e-13,
+   -4.844181355083703e-13,
+   -6.702875243768255e-15,
+   -1.9522787288180605e-16,
+   -4.2513625574187e-12,
+   -1.297507989096134e-14,
+   -7.207499314774392e-16,
+   -4.470569844556827e-16
+  ],
+  "MIX_RECYC": [
+   2.0945698628412922e-13,
+   4.572370505033959e-14,
+   2.282752421535171e-13,
+   2.399378859779764e-13,
+   2.428957980499664e-15,
+   5.281549171284945e-12,
+   3.9086229758885755e-15,
+   6.9329782117260486e-15,
+   6.473594667742731e-15
+  ]
+ },
+ "unit_gwp": {
+  "PU": 4.827941262071315,
+  "SSBR": 4.991002303347016,
+  "ESBR": 4.17283649755847,
+  "H2": 10.273293721810811,
+  "LUBE": 1.5598279885094475,
+  "PARAFFIN": 0.6721691735892569,
+  "PP": 2.316748292625138,
+  "PDMS": 8.416284165523162,
+  "COOL_MKT": 0.20666796472342597,
+  "COOL_PROD": 0.20666796472342597,
+  "WASTE_MIX_INC": -2.3785486573549215,
+  "MIX_RECYC": 1.0150090185901297
+ },
+ "datasets": {
+  "PU": {
+   "name": "polyurethane production, flexible foam, TDI-based, low density",
+   "location": "RER",
+   "unit": "kilogram",
+   "code": "c894ccbacdc341ba12f7b0fa220fa4fe"
+  },
+  "SSBR": {
+   "name": "styrene butadiene rubber production, solution polymerization",
+   "location": "RER",
+   "unit": "kilogram",
+   "code": "25de786ff7fab46695b3ddfe90803994"
+  },
+  "ESBR": {
+   "name": "styrene butadiene rubber production, emulsion polymerization",
+   "location": "RER",
+   "unit": "kilogram",
+   "code": "271187f454a81d307cfb1c90a0d9867c"
+  },
+  "H2": {
+   "name": "hydrogen production, steam methane reforming",
+   "location": "RER",
+   "unit": "kilogram",
+   "code": "0518790ef5d66a43ab0d307504f9db89"
+  },
+  "LUBE": {
+   "name": "lubricating oil production",
+   "location": "RER",
+   "unit": "kilogram",
+   "code": "8e1fdcfcf3570a863d6e96d77047b0c8"
+  },
+  "PARAFFIN": {
+   "name": "paraffin production",
+   "location": "RER",
+   "unit": "kilogram",
+   "code": "76fa736e6ff717572a3eff24ed02d89f"
+  },
+  "PP": {
+   "name": "polypropylene production, granulate",
+   "location": "RER",
+   "unit": "kilogram",
+   "code": "36eb30872d033e2374211584c468917f"
+  },
+  "PDMS": {
+   "name": "polydimethylsiloxane production",
+   "location": "RER",
+   "unit": "kilogram",
+   "code": "79184823b791e67618ba35475d96228b"
+  },
+  "COOL_MKT": {
+   "name": "market for cooling energy, at -15 \u00b0C",
+   "location": "GLO",
+   "unit": "megajoule",
+   "code": "c7c7d3d2867769b02e7e0ce0cf0967cd"
+  },
+  "COOL_PROD": {
+   "name": "cooling energy production, at -15 \u00b0C, R-134a compression refrigeration system 1 MW",
+   "location": "GLO",
+   "unit": "megajoule",
+   "code": "81cb60502e513b0fa73e3ac9a67a2d5c"
+  },
+  "WASTE_MIX_INC": {
+   "name": "treatment of waste plastic, mixture, municipal incineration",
+   "location": "RoW",
+   "unit": "kilogram",
+   "code": "f1111594e3f6806a3dd79d2c8f7eab5e"
+  },
+  "MIX_RECYC": {
+   "name": "treatment of waste plastic, mixed, recycling",
+   "location": "RER",
+   "unit": "kilogram",
+   "code": "6960ecbe92ab9e1e0d711c8dfe546b18"
+  }
+ },
+ "tpe_materials": {
+  "PU foam proxy (current)": [
+   1.0469513086991427e-12,
+   2.2582474009003265e-13,
+   1.1936872772252697e-12,
+   1.3352603135391304e-12,
+   1.622307507745045e-14,
+   8.010431690227755e-11,
+   1.1255697050382384e-13,
+   1.1163252814854841e-13,
+   2.1003980525106515e-13
+  ],
+  "PU foam proxy x0.5": [
+   5.234756543495713e-13,
+   1.1291237004501633e-13,
+   5.968436386126349e-13,
+   6.676301567695652e-13,
+   8.111537538725225e-15,
+   4.005215845113877e-11,
+   5.627848525191192e-14,
+   5.581626407427421e-14,
+   1.0501990262553258e-13
+  ],
+  "PU foam proxy x0.75": [
+   7.85213481524357e-13,
+   1.693685550675245e-13,
+   8.952654579189523e-13,
+   1.0014452351543478e-12,
+   1.2167306308087837e-14,
+   6.007823767670816e-11,
+   8.441772787786789e-14,
+   8.37243961114113e-14,
+   1.5752985393829886e-13
+  ],
+  "PU foam proxy x1.25": [
+   1.3086891358739284e-12,
+   2.822809251125408e-13,
+   1.4921090965315871e-12,
+   1.669075391923913e-12,
+   2.0278843846813063e-14,
+   1.0013039612784693e-10,
+   1.406962131297798e-13,
+   1.3954066018568552e-13,
+   2.625497565638314e-13
+  ],
+  "PU foam proxy x1.5": [
+   1.570426963048714e-12,
+   3.38737110135049e-13,
+   1.7905309158379046e-12,
+   2.0028904703086957e-12,
+   2.4334612616175673e-14,
+   1.2015647535341632e-10,
+   1.6883545575573577e-13,
+   1.674487922228226e-13,
+   3.150597078765977e-13
+  ],
+  "S-SBR alone (screen)": [
+   1.0702272194422399e-12,
+   2.4065482519731837e-13,
+   1.1188832357478962e-12,
+   7.367287484443422e-13,
+   1.2162720805663335e-14,
+   2.225636188263578e-11,
+   9.416803941427318e-15,
+   3.2919988673090426e-14,
+   3.888918481832873e-14
+  ],
+  "E-SBR alone (screen)": [
+   8.873142534997382e-13,
+   1.9870991255453214e-13,
+   9.995255433476157e-13,
+   6.156333549634087e-13,
+   1.114264872124047e-14,
+   2.923716159906757e-11,
+   1.2462064881241484e-14,
+   1.150155183311873e-13,
+   8.001249120806901e-14
+  ],
+  "SEBS proxy (S-SBR + H2) alone": [
+   1.1318669760978134e-12,
+   2.548340746002416e-13,
+   1.1761981690853379e-12,
+   7.43087772369045e-13,
+   1.2331760591531815e-14,
+   2.3354525159543976e-11,
+   9.636661200490326e-15,
+   3.3323914342317695e-14,
+   3.9400869861512555e-14
+  ],
+  "SEBS compound, claim mid-points (central)": [
+   7.922257787703593e-13,
+   1.7716877550560732e-13,
+   8.628844584837316e-13,
+   5.802554997095801e-13,
+   1.1134709792962914e-14,
+   2.1445951971240317e-11,
+   5.372888693131196e-13,
+   2.963551903889477e-14,
+   8.283949101235119e-14
+  ],
+  "SEBS compound, claim mid-points (central) [oil=paraffin]": [
+   7.279636691728278e-13,
+   1.638155083258064e-13,
+   7.784504477336366e-13,
+   5.097701526593805e-13,
+   9.355892191530398e-15,
+   1.7957457049782887e-11,
+   5.35881423704424e-13,
+   2.3920634458739833e-14,
+   2.766594739583585e-14
+  ],
+  "SEBS compound, patent-described (oil 50/PP 5/PDMS 3)": [
+   7.049271100921967e-13,
+   1.5733535629963963e-13,
+   7.724951879113746e-13,
+   5.27399667344705e-13,
+   1.0256575725235782e-14,
+   1.9403628288344256e-11,
+   4.043392516952773e-13,
+   2.774705837526692e-14,
+   9.783079423633694e-14
+  ],
+  "SEBS compound, oil-lean/PP-rich (oil 25/PP 20/PDMS 3)": [
+   8.067561182947119e-13,
+   1.8052877372444588e-13,
+   8.723112666960043e-13,
+   5.741506077075459e-13,
+   1.0793031040658531e-14,
+   2.3402879804971223e-11,
+   4.0485144337353327e-13,
+   2.894502193031444e-14,
+   6.50048838350975e-14
+  ]
+ },
+ "tpe_materials_gwp": {
+  "PU foam proxy (current)": 4.827941262071315,
+  "PU foam proxy x0.5": 2.4139706310356575,
+  "PU foam proxy x0.75": 3.620955946553486,
+  "PU foam proxy x1.25": 6.034926577589143,
+  "PU foam proxy x1.5": 7.241911893106972,
+  "S-SBR alone (screen)": 4.991002303347016,
+  "E-SBR alone (screen)": 4.17283649755847,
+  "SEBS proxy (S-SBR + H2) alone": 5.266688960826824,
+  "SEBS compound, claim mid-points (central)": 3.781354354280535,
+  "SEBS compound, claim mid-points (central) [oil=paraffin]": 3.4484822986854633,
+  "SEBS compound, patent-described (oil 50/PP 5/PDMS 3)": 3.3602492973989415,
+  "SEBS compound, oil-lean/PP-rich (oil 25/PP 20/PDMS 3)": 3.844473440248033
+ },
+ "sebs_h2_kg_per_kg": 0.02683527454242928,
+ "pu_stage_amounts": {
+  "sut_plastic__TPE||incineration_all": {
+   "virgin_polymer_production": 1.0000000006834937
+  },
+  "sut_plastic__TPE||incineration_efw_heat_electricity": {
+   "virgin_polymer_production": 1.0000000006834937
+  },
+  "sut_plastic__TPE||landfill_all": {
+   "virgin_polymer_production": 1.0000000006834937
+  },
+  "sut_plastic__TPE||mechanical_recycling_main_residual_incineration": {
+   "avoided_virgin_material_credit": -0.5670000003875408,
+   "virgin_polymer_production": 1.0000000006834937
+  },
+  "sut_plastic__Other||incineration_all": {
+   "virgin_polymer_production (TPE share of mix)": 0.3601004872366386
+  },
+  "sut_plastic__Other||incineration_efw_heat_electricity": {
+   "virgin_polymer_production (TPE share of mix)": 0.3601004872366386
+  },
+  "sut_plastic__Other||landfill_all": {
+   "virgin_polymer_production (TPE share of mix)": 0.3601004872366386
+  },
+  "sut_plastic__Other||mechanical_recycling_main_residual_incineration": {
+   "virgin_polymer_production (TPE share of mix)": 0.3601004872366386
+  }
+ },
+ "w_tpe_in_other_mix": 0.3601004872366386,
+ "tpe_route_factors": {
+  "PU foam proxy (current)": {
+   "sut_plastic__TPE||incineration_all": {
+    "Climate Change": 1.6038629432170159e-12,
+    "Ocean Acidification": 3.5441976928797303e-13,
+    "Change in Biosphere Integrity": 1.6781053615668261e-12,
+    "Phosphorus Cycle": 1.3419631884674163e-12,
+    "Atmospheric Aerosol Loading": 1.641830295164445e-14,
+    "Freshwater Use": 8.435567946354964e-11,
+    "Stratospheric Ozone Depletion": 1.2553205039081501e-13,
+    "Land-system Change": 1.1235320680413121e-13,
+    "Nitrogen Cycle": 2.1048686212558667e-13
+   },
+   "sut_plastic__TPE||incineration_efw_heat_electricity": {
+    "Climate Change": 1.5607313948771616e-12,
+    "Ocean Acidification": 3.450713704330151e-13,
+    "Change in Biosphere Integrity": 1.625555278936426e-12,
+    "Phosphorus Cycle": 1.3266897651731395e-12,
+    "Atmospheric Aerosol Loading": 1.549717317416316e-14,
+    "Freshwater Use": 8.337306121475074e-11,
+    "Stratospheric Ozone Depletion": 1.2437256791119766e-13,
+    "Land-system Change": 1.1112090543811557e-13,
+    "Nitrogen Cycle": 2.0919530037203674e-13
+   },
+   "sut_plastic__TPE||landfill_all": {
+    "Climate Change": 1.1089903372008517e-12,
+    "Ocean Acidification": 2.3886757827714387e-13,
+    "Change in Biosphere Integrity": 1.2822718821319535e-12,
+    "Phosphorus Cycle": 1.3562211405370309e-12,
+    "Atmospheric Aerosol Loading": 1.754080327406182e-14,
+    "Freshwater Use": 8.164167499044509e-11,
+    "Stratospheric Ozone Depletion": 1.141262064964819e-13,
+    "Land-system Change": 1.170799270062319e-13,
+    "Nitrogen Cycle": 2.1181831883452905e-13
+   },
+   "sut_plastic__TPE||mechanical_recycling_main_residual_incineration": {
+    "Climate Change": 6.522381156771403e-13,
+    "Ocean Acidification": 1.410593635390958e-13,
+    "Change in Biosphere Integrity": 7.41790243561858e-13,
+    "Phosphorus Cycle": 7.660824601066474e-13,
+    "Atmospheric Aerosol Loading": 9.935817953841472e-15,
+    "Freshwater Use": 3.965514393436103e-11,
+    "Stratospheric Ozone Depletion": 5.295486956378831e-14,
+    "Land-system Change": 5.4795738319691355e-14,
+    "Nitrogen Cycle": 9.717378955214173e-14
+   },
+   "sut_plastic__Other||incineration_all": {
+    "Climate Change": 1.2387717056365007e-12,
+    "Ocean Acidification": 2.7730004237107736e-13,
+    "Change in Biosphere Integrity": 1.2572363765102298e-12,
+    "Phosphorus Cycle": 7.022210340919121e-13,
+    "Atmospheric Aerosol Loading": 1.0492885034729323e-14,
+    "Freshwater Use": 6.82305849096724e-11,
+    "Stratospheric Ozone Depletion": 5.726306033637327e-14,
+    "Land-system Change": 5.387496001986729e-14,
+    "Nitrogen Cycle": 8.773595728685377e-14
+   },
+   "sut_plastic__Other||incineration_efw_heat_electricity": {
+    "Climate Change": 1.195640157297718e-12,
+    "Ocean Acidification": 2.679516435163448e-13,
+    "Change in Biosphere Integrity": 1.2046862933379222e-12,
+    "Phosphorus Cycle": 6.869476107782853e-13,
+    "Atmospheric Aerosol Loading": 9.57175525756357e-15,
+    "Freshwater Use": 6.724796666090328e-11,
+    "Stratospheric Ozone Depletion": 5.610357785671506e-14,
+    "Land-system Change": 5.264265791632225e-14,
+    "Nitrogen Cycle": 8.644439552819659e-14
+   },
+   "sut_plastic__Other||landfill_all": {
+    "Climate Change": 7.438990996656619e-13,
+    "Ocean Acidification": 1.6174785137044906e-13,
+    "Change in Biosphere Integrity": 8.614028967718721e-13,
+    "Phosphorus Cycle": 7.164789862455346e-13,
+    "Atmospheric Aerosol Loading": 1.1615385359789131e-14,
+    "Freshwater Use": 6.551658043879017e-11,
+    "Stratospheric Ozone Depletion": 4.585721644267572e-14,
+    "Land-system Change": 5.86016796999761e-14,
+    "Nitrogen Cycle": 8.906741400257548e-14
+   },
+   "sut_plastic__Other||mechanical_recycling_main_residual_incineration": {
+    "Climate Change": 1.2910600150556397e-12,
+    "Ocean Acidification": 2.8857070010055127e-13,
+    "Change in Biosphere Integrity": 1.3223673625325067e-12,
+    "Phosphorus Cycle": 7.221792621227213e-13,
+    "Atmospheric Aerosol Loading": 1.1703840951577062e-14,
+    "Freshwater Use": 6.950347525289909e-11,
+    "Stratospheric Ozone Depletion": 5.874472560496579e-14,
+    "Land-system Change": 5.548073002366433e-14,
+    "Nitrogen Cycle": 8.943099566836708e-14
+   }
+  },
+  "PU foam proxy x0.5": {
+   "sut_plastic__TPE||incineration_all": {
+    "Climate Change": 1.0803872885096523e-12,
+    "Ocean Acidification": 2.415073991657818e-13,
+    "Change in Biosphere Integrity": 1.0812617225462523e-12,
+    "Phosphorus Cycle": 6.743330312415301e-13,
+    "Atmospheric Aerosol Loading": 8.306765407375038e-15,
+    "Freshwater Use": 4.4303520985035464e-11,
+    "Stratospheric Ozone Depletion": 6.92535651004371e-14,
+    "Land-system Change": 5.6536942691706935e-14,
+    "Nitrogen Cycle": 1.0546695942827365e-13
+   },
+   "sut_plastic__TPE||incineration_efw_heat_electricity": {
+    "Climate Change": 1.037255740169798e-12,
+    "Ocean Acidification": 2.321590003108239e-13,
+    "Change in Biosphere Integrity": 1.0287116399158522e-12,
+    "Phosphorus Cycle": 6.590596079472533e-13,
+    "Atmospheric Aerosol Loading": 7.385635629893749e-15,
+    "Freshwater Use": 4.3320902736236566e-11,
+    "Stratospheric Ozone Depletion": 6.809408262081975e-14,
+    "Land-system Change": 5.5304641325691296e-14,
+    "Nitrogen Cycle": 1.0417539767472372e-13
+   },
+   "sut_plastic__TPE||landfill_all": {
+    "Climate Change": 5.855146824934881e-13,
+    "Ocean Acidification": 1.2595520815495263e-13,
+    "Change in Biosphere Integrity": 6.854282431113797e-13,
+    "Phosphorus Cycle": 6.885909833111447e-13,
+    "Atmospheric Aerosol Loading": 9.429265729792408e-15,
+    "Freshwater Use": 4.1589516511930915e-11,
+    "Stratospheric Ozone Depletion": 5.784772120610399e-14,
+    "Land-system Change": 6.126366289380765e-14,
+    "Nitrogen Cycle": 1.0679841613721602e-13
+   },
+   "sut_plastic__TPE||mechanical_recycling_main_residual_incineration": {
+    "Climate Change": 4.255731571888518e-13,
+    "Ocean Acidification": 9.2168307276187e-14,
+    "Change in Biosphere Integrity": 4.833569478659495e-13,
+    "Phosphorus Cycle": 4.769986020278386e-13,
+    "Atmospheric Aerosol Loading": 6.423522197172817e-15,
+    "Freshwater Use": 2.231255931316439e-11,
+    "Stratospheric Ozone Depletion": 2.858628543305467e-14,
+    "Land-system Change": 3.062729595901164e-14,
+    "Nitrogen Cycle": 5.170017168420518e-14
+   },
+   "sut_plastic__Other||incineration_all": {
+    "Climate Change": 1.0502678674487018e-12,
+    "Ocean Acidification": 2.3664024290282335e-13,
+    "Change in Biosphere Integrity": 1.0423126914417317e-12,
+    "Phosphorus Cycle": 4.618070893453182e-13,
+    "Atmospheric Aerosol Loading": 7.571916414796085e-15,
+    "Freshwater Use": 5.380778313653827e-11,
+    "Stratospheric Ozone Depletion": 3.699715037621981e-14,
+    "Land-system Change": 3.377549613099226e-14,
+    "Nitrogen Cycle": 4.9918239181855144e-14
+   },
+   "sut_plastic__Other||incineration_efw_heat_electricity": {
+    "Climate Change": 1.007136319109919e-12,
+    "Ocean Acidification": 2.2729184404809076e-13,
+    "Change in Biosphere Integrity": 9.89762608269424e-13,
+    "Phosphorus Cycle": 4.4653366603169146e-13,
+    "Atmospheric Aerosol Loading": 6.650786637630332e-15,
+    "Freshwater Use": 5.282516488776915e-11,
+    "Stratospheric Ozone Depletion": 3.58376678965616e-14,
+    "Land-system Change": 3.254319402744722e-14,
+    "Nitrogen Cycle": 4.8626677423197965e-14
+   },
+   "sut_plastic__Other||landfill_all": {
+    "Climate Change": 5.55395261477863e-13,
+    "Ocean Acidification": 1.2108805190219505e-13,
+    "Change in Biosphere Integrity": 6.46479211703374e-13,
+    "Phosphorus Cycle": 4.760650414989407e-13,
+    "Atmospheric Aerosol Loading": 8.694416739855893e-15,
+    "Freshwater Use": 5.1093778665656044e-11,
+    "Stratospheric Ozone Depletion": 2.5591306482522253e-14,
+    "Land-system Change": 3.8502215811101077e-14,
+    "Nitrogen Cycle": 5.124969589757685e-14
+   },
+   "sut_plastic__Other||mechanical_recycling_main_residual_incineration": {
+    "Climate Change": 1.1025561768678408e-12,
+    "Ocean Acidification": 2.4791090063229725e-13,
+    "Change in Biosphere Integrity": 1.1074436774640086e-12,
+    "Phosphorus Cycle": 4.817653173761274e-13,
+    "Atmospheric Aerosol Loading": 8.782872331643824e-15,
+    "Freshwater Use": 5.508067347976496e-11,
+    "Stratospheric Ozone Depletion": 3.8478815644812325e-14,
+    "Land-system Change": 3.53812661347893e-14,
+    "Nitrogen Cycle": 5.161327756336845e-14
+   }
+  },
+  "PU foam proxy x0.75": {
+   "sut_plastic__TPE||incineration_all": {
+    "Climate Change": 1.342125115863334e-12,
+    "Ocean Acidification": 2.9796358422687744e-13,
+    "Change in Biosphere Integrity": 1.3796835420565392e-12,
+    "Phosphorus Cycle": 1.0081481098544733e-12,
+    "Atmospheric Aerosol Loading": 1.2362534179509744e-14,
+    "Freshwater Use": 6.432960022429256e-11,
+    "Stratospheric Ozone Depletion": 9.739280774562606e-14,
+    "Land-system Change": 8.444507474791906e-14,
+    "Nitrogen Cycle": 1.5797691077693016e-13
+   },
+   "sut_plastic__TPE||incineration_efw_heat_electricity": {
+    "Climate Change": 1.2989935675234797e-12,
+    "Ocean Acidification": 2.8861518537191953e-13,
+    "Change in Biosphere Integrity": 1.327133459426139e-12,
+    "Phosphorus Cycle": 9.928746865601965e-13,
+    "Atmospheric Aerosol Loading": 1.1441404402028454e-14,
+    "Freshwater Use": 6.334698197549366e-11,
+    "Stratospheric Ozone Depletion": 9.62333252660087e-14,
+    "Land-system Change": 8.321277338190342e-14,
+    "Nitrogen Cycle": 1.5668534902338023e-13
+   },
+   "sut_plastic__TPE||landfill_all": {
+    "Climate Change": 8.472525098471699e-13,
+    "Ocean Acidification": 1.8241139321604827e-13,
+    "Change in Biosphere Integrity": 9.838500626216666e-13,
+    "Phosphorus Cycle": 1.0224060619240878e-12,
+    "Atmospheric Aerosol Loading": 1.3485034501927114e-14,
+    "Freshwater Use": 6.161559575118801e-11,
+    "Stratospheric Ozone Depletion": 8.598696385129294e-14,
+    "Land-system Change": 8.917179495001977e-14,
+    "Nitrogen Cycle": 1.5930836748587254e-13
+   },
+   "sut_plastic__TPE||mechanical_recycling_main_residual_incineration": {
+    "Climate Change": 5.389056364329961e-13,
+    "Ocean Acidification": 1.166138354076414e-13,
+    "Change in Biosphere Integrity": 6.125735957139037e-13,
+    "Phosphorus Cycle": 6.215405310672431e-13,
+    "Atmospheric Aerosol Loading": 8.179670075507144e-15,
+    "Freshwater Use": 3.098385162376271e-11,
+    "Stratospheric Ozone Depletion": 4.077057749842149e-14,
+    "Land-system Change": 4.2711517139351496e-14,
+    "Nitrogen Cycle": 7.443698061817345e-14
+   },
+   "sut_plastic__Other||incineration_all": {
+    "Climate Change": 1.1445197865426014e-12,
+    "Ocean Acidification": 2.569701426369504e-13,
+    "Change in Biosphere Integrity": 1.1497745339759808e-12,
+    "Phosphorus Cycle": 5.820140617186152e-13,
+    "Atmospheric Aerosol Loading": 9.032400724762704e-15,
+    "Freshwater Use": 6.101918402310533e-11,
+    "Stratospheric Ozone Depletion": 4.713010535629654e-14,
+    "Land-system Change": 4.382522807542977e-14,
+    "Nitrogen Cycle": 6.882709823435446e-14
+   },
+   "sut_plastic__Other||incineration_efw_heat_electricity": {
+    "Climate Change": 1.1013882382038186e-12,
+    "Ocean Acidification": 2.476217437822178e-13,
+    "Change in Biosphere Integrity": 1.0972244508036732e-12,
+    "Phosphorus Cycle": 5.667406384049884e-13,
+    "Atmospheric Aerosol Loading": 8.111270947596951e-15,
+    "Freshwater Use": 6.003656577433621e-11,
+    "Stratospheric Ozone Depletion": 4.597062287663833e-14,
+    "Land-system Change": 4.2592925971884734e-14,
+    "Nitrogen Cycle": 6.753553647569728e-14
+   },
+   "sut_plastic__Other||landfill_all": {
+    "Climate Change": 6.496471805717624e-13,
+    "Ocean Acidification": 1.4141795163632205e-13,
+    "Change in Biosphere Integrity": 7.539410542376231e-13,
+    "Phosphorus Cycle": 5.962720138722377e-13,
+    "Atmospheric Aerosol Loading": 1.0154901049822512e-14,
+    "Freshwater Use": 5.830517955222311e-11,
+    "Stratospheric Ozone Depletion": 3.5724261462598985e-14,
+    "Land-system Change": 4.855194775553858e-14,
+    "Nitrogen Cycle": 7.015855495007616e-14
+   },
+   "sut_plastic__Other||mechanical_recycling_main_residual_incineration": {
+    "Climate Change": 1.1968080959617403e-12,
+    "Ocean Acidification": 2.682408003664243e-13,
+    "Change in Biosphere Integrity": 1.2149055199982577e-12,
+    "Phosphorus Cycle": 6.019722897494244e-13,
+    "Atmospheric Aerosol Loading": 1.0243356641610443e-14,
+    "Freshwater Use": 6.229207436633202e-11,
+    "Stratospheric Ozone Depletion": 4.861177062488906e-14,
+    "Land-system Change": 4.543099807922681e-14,
+    "Nitrogen Cycle": 7.052213661586777e-14
+   }
+  },
+  "PU foam proxy x1.25": {
+   "sut_plastic__TPE||incineration_all": {
+    "Climate Change": 1.8656007705706975e-12,
+    "Ocean Acidification": 4.108759543490686e-13,
+    "Change in Biosphere Integrity": 1.976527181077113e-12,
+    "Phosphorus Cycle": 1.6757782670803593e-12,
+    "Atmospheric Aerosol Loading": 2.0474071723779154e-14,
+    "Freshwater Use": 1.0438175870280672e-10,
+    "Stratospheric Ozone Depletion": 1.5367129303600397e-13,
+    "Land-system Change": 1.4026133886034334e-13,
+    "Nitrogen Cycle": 2.629968134742432e-13
+   },
+   "sut_plastic__TPE||incineration_efw_heat_electricity": {
+    "Climate Change": 1.8224692222308432e-12,
+    "Ocean Acidification": 4.015275554941107e-13,
+    "Change in Biosphere Integrity": 1.9239770984467127e-12,
+    "Phosphorus Cycle": 1.6605048437860825e-12,
+    "Atmospheric Aerosol Loading": 1.9552941946297865e-14,
+    "Freshwater Use": 1.0339914045400782e-10,
+    "Stratospheric Ozone Depletion": 1.5251181055638661e-13,
+    "Land-system Change": 1.3902903749432771e-13,
+    "Nitrogen Cycle": 2.6170525172069323e-13
+   },
+   "sut_plastic__TPE||landfill_all": {
+    "Climate Change": 1.3707281645545336e-12,
+    "Ocean Acidification": 2.9532376333823946e-13,
+    "Change in Biosphere Integrity": 1.5806937016422404e-12,
+    "Phosphorus Cycle": 1.690036219149974e-12,
+    "Atmospheric Aerosol Loading": 2.1596572046196524e-14,
+    "Freshwater Use": 1.0166775422970217e-10,
+    "Stratospheric Ozone Depletion": 1.4226544914167085e-13,
+    "Land-system Change": 1.4498805906244406e-13,
+    "Nitrogen Cycle": 2.6432827018318553e-13
+   },
+   "sut_plastic__TPE||mechanical_recycling_main_residual_incineration": {
+    "Climate Change": 7.655705949212846e-13,
+    "Ocean Acidification": 1.655048916705502e-13,
+    "Change in Biosphere Integrity": 8.710068914098122e-13,
+    "Phosphorus Cycle": 9.106243891460518e-13,
+    "Atmospheric Aerosol Loading": 1.16919658321758e-14,
+    "Freshwater Use": 4.8326436244959354e-11,
+    "Stratospheric Ozone Depletion": 6.513916162915513e-14,
+    "Land-system Change": 6.687995950003121e-14,
+    "Nitrogen Cycle": 1.1991059848611e-13
+   },
+   "sut_plastic__Other||incineration_all": {
+    "Climate Change": 1.3330236247304e-12,
+    "Ocean Acidification": 2.9762994210520435e-13,
+    "Change in Biosphere Integrity": 1.3646982190444787e-12,
+    "Phosphorus Cycle": 8.22428006465209e-13,
+    "Atmospheric Aerosol Loading": 1.1953369344695942e-14,
+    "Freshwater Use": 7.544198579623946e-11,
+    "Stratospheric Ozone Depletion": 6.739601531645e-14,
+    "Land-system Change": 6.392469196430481e-14,
+    "Nitrogen Cycle": 1.0664481633935307e-13
+   },
+   "sut_plastic__Other||incineration_efw_heat_electricity": {
+    "Climate Change": 1.2898920763916173e-12,
+    "Ocean Acidification": 2.8828154325047176e-13,
+    "Change in Biosphere Integrity": 1.3121481358721711e-12,
+    "Phosphorus Cycle": 8.071545831515822e-13,
+    "Atmospheric Aerosol Loading": 1.1032239567530189e-14,
+    "Freshwater Use": 7.445936754747034e-11,
+    "Stratospheric Ozone Depletion": 6.623653283679179e-14,
+    "Land-system Change": 6.269238986075977e-14,
+    "Nitrogen Cycle": 1.0535325458069589e-13
+   },
+   "sut_plastic__Other||landfill_all": {
+    "Climate Change": 8.381510187595613e-13,
+    "Ocean Acidification": 1.8207775110457607e-13,
+    "Change in Biosphere Integrity": 9.68864739306121e-13,
+    "Phosphorus Cycle": 8.366859586188314e-13,
+    "Atmospheric Aerosol Loading": 1.307586966975575e-14,
+    "Freshwater Use": 7.272798132535723e-11,
+    "Stratospheric Ozone Depletion": 5.599017142275245e-14,
+    "Land-system Change": 6.865141164441361e-14,
+    "Nitrogen Cycle": 1.0797627305507478e-13
+   },
+   "sut_plastic__Other||mechanical_recycling_main_residual_incineration": {
+    "Climate Change": 1.385311934149539e-12,
+    "Ocean Acidification": 3.0890059983467825e-13,
+    "Change in Biosphere Integrity": 1.4298292050667556e-12,
+    "Phosphorus Cycle": 8.423862344960181e-13,
+    "Atmospheric Aerosol Loading": 1.3164325261543681e-14,
+    "Freshwater Use": 7.671487613946615e-11,
+    "Stratospheric Ozone Depletion": 6.887768058504252e-14,
+    "Land-system Change": 6.553046196810184e-14,
+    "Nitrogen Cycle": 1.0833985472086638e-13
+   }
+  },
+  "PU foam proxy x1.5": {
+   "sut_plastic__TPE||incineration_all": {
+    "Climate Change": 2.1273385979243794e-12,
+    "Ocean Acidification": 4.673321394101643e-13,
+    "Change in Biosphere Integrity": 2.2749490005874e-12,
+    "Phosphorus Cycle": 2.0095933456933028e-12,
+    "Atmospheric Aerosol Loading": 2.4529840495913856e-14,
+    "Freshwater Use": 1.244078379420638e-10,
+    "Stratospheric Ozone Depletion": 1.8181053568119292e-13,
+    "Land-system Change": 1.6816947091655546e-13,
+    "Nitrogen Cycle": 3.155067648228997e-13
+   },
+   "sut_plastic__TPE||incineration_efw_heat_electricity": {
+    "Climate Change": 2.084207049584525e-12,
+    "Ocean Acidification": 4.579837405552064e-13,
+    "Change in Biosphere Integrity": 2.222398917957e-12,
+    "Phosphorus Cycle": 1.9943199223990258e-12,
+    "Atmospheric Aerosol Loading": 2.360871071843257e-14,
+    "Freshwater Use": 1.234252196932649e-10,
+    "Stratospheric Ozone Depletion": 1.8065105320157557e-13,
+    "Land-system Change": 1.6693716955053983e-13,
+    "Nitrogen Cycle": 3.1421520306934974e-13
+   },
+   "sut_plastic__TPE||landfill_all": {
+    "Climate Change": 1.6324659919082154e-12,
+    "Ocean Acidification": 3.517799483993351e-13,
+    "Change in Biosphere Integrity": 1.8791155211525273e-12,
+    "Phosphorus Cycle": 2.023851297762917e-12,
+    "Atmospheric Aerosol Loading": 2.5652340818331226e-14,
+    "Freshwater Use": 1.2169383346895925e-10,
+    "Stratospheric Ozone Depletion": 1.704046917868598e-13,
+    "Land-system Change": 1.7289619111865618e-13,
+    "Nitrogen Cycle": 3.1683822153184205e-13
+   },
+   "sut_plastic__TPE||mechanical_recycling_main_residual_incineration": {
+    "Climate Change": 8.789030741654289e-13,
+    "Ocean Acidification": 1.8995041980200464e-13,
+    "Change in Biosphere Integrity": 1.0002235392577665e-12,
+    "Phosphorus Cycle": 1.0551663181854562e-12,
+    "Atmospheric Aerosol Loading": 1.3448113710510127e-14,
+    "Freshwater Use": 5.699772855555767e-11,
+    "Stratospheric Ozone Depletion": 7.732345369452195e-14,
+    "Land-system Change": 7.896418068037106e-14,
+    "Nitrogen Cycle": 1.4264740742007827e-13
+   },
+   "sut_plastic__Other||incineration_all": {
+    "Climate Change": 1.4272755438242996e-12,
+    "Ocean Acidification": 3.179598418393314e-13,
+    "Change in Biosphere Integrity": 1.4721600615787279e-12,
+    "Phosphorus Cycle": 9.42634978838506e-13,
+    "Atmospheric Aerosol Loading": 1.3413853654662561e-14,
+    "Freshwater Use": 8.265338668280652e-11,
+    "Stratospheric Ozone Depletion": 7.752897029652674e-14,
+    "Land-system Change": 7.397442390874232e-14,
+    "Nitrogen Cycle": 1.2555367539185239e-13
+   },
+   "sut_plastic__Other||incineration_efw_heat_electricity": {
+    "Climate Change": 1.3841439954855169e-12,
+    "Ocean Acidification": 3.086114429845988e-13,
+    "Change in Biosphere Integrity": 1.4196099784064203e-12,
+    "Phosphorus Cycle": 9.273615555248791e-13,
+    "Atmospheric Aerosol Loading": 1.2492723877496806e-14,
+    "Freshwater Use": 8.16707684340374e-11,
+    "Stratospheric Ozone Depletion": 7.636948781686853e-14,
+    "Land-system Change": 7.274212180519728e-14,
+    "Nitrogen Cycle": 1.242621136331952e-13
+   },
+   "sut_plastic__Other||landfill_all": {
+    "Climate Change": 9.324029378534608e-13,
+    "Ocean Acidification": 2.0240765083870308e-13,
+    "Change in Biosphere Integrity": 1.0763265818403702e-12,
+    "Phosphorus Cycle": 9.568929309921285e-13,
+    "Atmospheric Aerosol Loading": 1.453635397972237e-14,
+    "Freshwater Use": 7.99393822119243e-11,
+    "Stratospheric Ozone Depletion": 6.612312640282919e-14,
+    "Land-system Change": 7.870114358885113e-14,
+    "Nitrogen Cycle": 1.268851321075741e-13
+   },
+   "sut_plastic__Other||mechanical_recycling_main_residual_incineration": {
+    "Climate Change": 1.4795638532434386e-12,
+    "Ocean Acidification": 3.292304995688053e-13,
+    "Change in Biosphere Integrity": 1.5372910476010048e-12,
+    "Phosphorus Cycle": 9.625932068693152e-13,
+    "Atmospheric Aerosol Loading": 1.4624809571510298e-14,
+    "Freshwater Use": 8.392627702603321e-11,
+    "Stratospheric Ozone Depletion": 7.901063556511925e-14,
+    "Land-system Change": 7.558019391253935e-14,
+    "Nitrogen Cycle": 1.272487137733657e-13
+   }
+  },
+  "S-SBR alone (screen)": {
+   "sut_plastic__TPE||incineration_all": {
+    "Climate Change": 1.627138853976022e-12,
+    "Ocean Acidification": 3.69249854405395e-13,
+    "Change in Biosphere Integrity": 1.6033013200383245e-12,
+    "Phosphorus Cycle": 7.434316229635356e-13,
+    "Atmospheric Aerosol Loading": 1.2357948677082107e-14,
+    "Freshwater Use": 2.6507724404369154e-11,
+    "Stratospheric Ozone Depletion": 2.2391883757922842e-14,
+    "Land-system Change": 3.3640667274873694e-14,
+    "Nitrogen Cycle": 3.9336241575869875e-14
+   },
+   "sut_plastic__TPE||incineration_efw_heat_electricity": {
+    "Climate Change": 1.5840073056361677e-12,
+    "Ocean Acidification": 3.599014555504371e-13,
+    "Change in Biosphere Integrity": 1.5507512374079244e-12,
+    "Phosphorus Cycle": 7.281581996692588e-13,
+    "Atmospheric Aerosol Loading": 1.1436818899600817e-14,
+    "Freshwater Use": 2.5525106155570256e-11,
+    "Stratospheric Ozone Depletion": 2.1232401278305487e-14,
+    "Land-system Change": 3.2408365908858054e-14,
+    "Nitrogen Cycle": 3.8044679822319946e-14
+   },
+   "sut_plastic__TPE||landfill_all": {
+    "Climate Change": 1.1322662479598578e-12,
+    "Ocean Acidification": 2.5369766339456583e-13,
+    "Change in Biosphere Integrity": 1.2074678406034519e-12,
+    "Phosphorus Cycle": 7.576895750331502e-13,
+    "Atmospheric Aerosol Loading": 1.3480448999499477e-14,
+    "Freshwater Use": 2.3793719931264604e-11,
+    "Stratospheric Ozone Depletion": 1.0986039863589723e-14,
+    "Land-system Change": 3.83673874769744e-14,
+    "Nitrogen Cycle": 4.066769828481225e-14
+   },
+   "sut_plastic__TPE||mechanical_recycling_main_residual_incineration": {
+    "Climate Change": 6.6231658503579e-13,
+    "Ocean Acidification": 1.4748079039493953e-13,
+    "Change in Biosphere Integrity": 7.094000935800167e-13,
+    "Phosphorus Cycle": 5.069182922434671e-13,
+    "Atmospheric Aerosol Loading": 8.177684552955977e-15,
+    "Freshwater Use": 1.4606979393735877e-11,
+    "Stratospheric Ozone Depletion": 8.295177411745991e-15,
+    "Land-system Change": 2.0713208703522845e-14,
+    "Nitrogen Cycle": 2.3065570854114342e-14
+   },
+   "sut_plastic__Other||incineration_all": {
+    "Climate Change": 1.2471533724359666e-12,
+    "Ocean Acidification": 2.8264036324397177e-13,
+    "Change in Biosphere Integrity": 1.230299404726958e-12,
+    "Phosphorus Cycle": 4.866895258747709e-13,
+    "Atmospheric Aerosol Loading": 9.030749483105415e-15,
+    "Freshwater Use": 4.739950812145624e-11,
+    "Stratospheric Ozone Depletion": 2.0122236103586223e-14,
+    "Land-system Change": 2.553053620312172e-14,
+    "Nitrogen Cycle": 2.6104535478172387e-14
+   },
+   "sut_plastic__Other||incineration_efw_heat_electricity": {
+    "Climate Change": 1.2040218240971839e-12,
+    "Ocean Acidification": 2.732919643892392e-13,
+    "Change in Biosphere Integrity": 1.1777493215546503e-12,
+    "Phosphorus Cycle": 4.714161025611442e-13,
+    "Atmospheric Aerosol Loading": 8.109619705939662e-15,
+    "Freshwater Use": 4.641688987268712e-11,
+    "Stratospheric Ozone Depletion": 1.896275362392801e-14,
+    "Land-system Change": 2.4298234099576682e-14,
+    "Nitrogen Cycle": 2.481297371951521e-14
+   },
+   "sut_plastic__Other||landfill_all": {
+    "Climate Change": 7.522807664651277e-13,
+    "Ocean Acidification": 1.6708817224334347e-13,
+    "Change in Biosphere Integrity": 8.344659249886002e-13,
+    "Phosphorus Cycle": 5.009474780283934e-13,
+    "Atmospheric Aerosol Loading": 1.0153249808165223e-14,
+    "Freshwater Use": 4.4685503650574015e-11,
+    "Stratospheric Ozone Depletion": 8.716392209888667e-15,
+    "Land-system Change": 3.025725588323053e-14,
+    "Nitrogen Cycle": 2.7435992193894093e-14
+   },
+   "sut_plastic__Other||mechanical_recycling_main_residual_incineration": {
+    "Climate Change": 1.2994416818551056e-12,
+    "Ocean Acidification": 2.9391102097344567e-13,
+    "Change in Biosphere Integrity": 1.2954303907492348e-12,
+    "Phosphorus Cycle": 5.066477539055801e-13,
+    "Atmospheric Aerosol Loading": 1.0241705399953154e-14,
+    "Freshwater Use": 4.867239846468293e-11,
+    "Stratospheric Ozone Depletion": 2.160390137217874e-14,
+    "Land-system Change": 2.7136306206918756e-14,
+    "Nitrogen Cycle": 2.7799573859685696e-14
+   }
+  },
+  "E-SBR alone (screen)": {
+   "sut_plastic__TPE||incineration_all": {
+    "Climate Change": 1.4442258879085004e-12,
+    "Ocean Acidification": 3.273049417339397e-13,
+    "Change in Biosphere Integrity": 1.4839436275564638e-12,
+    "Phosphorus Cycle": 6.223362293998342e-13,
+    "Atmospheric Aerosol Loading": 1.1337876591962029e-14,
+    "Freshwater Use": 3.348852412557228e-11,
+    "Stratospheric Ozone Depletion": 2.5437144699818426e-14,
+    "Land-system Change": 1.1573619698908233e-13,
+    "Nitrogen Cycle": 8.045954799371769e-14
+   },
+   "sut_plastic__TPE||incineration_efw_heat_electricity": {
+    "Climate Change": 1.4010943395686462e-12,
+    "Ocean Acidification": 3.179565428789818e-13,
+    "Change in Biosphere Integrity": 1.4313935449260637e-12,
+    "Phosphorus Cycle": 6.070628061055574e-13,
+    "Atmospheric Aerosol Loading": 1.041674681448074e-14,
+    "Freshwater Use": 3.250590587677338e-11,
+    "Stratospheric Ozone Depletion": 2.427766222020107e-14,
+    "Land-system Change": 1.145038956230667e-13,
+    "Nitrogen Cycle": 7.916798624016776e-14
+   },
+   "sut_plastic__TPE||landfill_all": {
+    "Climate Change": 9.493532818923363e-13,
+    "Ocean Acidification": 2.1175275072311055e-13,
+    "Change in Biosphere Integrity": 1.0881101481215912e-12,
+    "Phosphorus Cycle": 6.365941814694487e-13,
+    "Atmospheric Aerosol Loading": 1.2460376914379399e-14,
+    "Freshwater Use": 3.077451965246773e-11,
+    "Stratospheric Ozone Depletion": 1.4031300805485307e-14,
+    "Land-system Change": 1.2046291719118305e-13,
+    "Nitrogen Cycle": 8.179100470266006e-14
+   },
+   "sut_plastic__TPE||mechanical_recycling_main_residual_incineration": {
+    "Climate Change": 5.831152707285532e-13,
+    "Ocean Acidification": 1.2931864320819937e-13,
+    "Change in Biosphere Integrity": 6.577182127353711e-13,
+    "Phosphorus Cycle": 4.5448398683038425e-13,
+    "Atmospheric Aerosol Loading": 7.735993340098984e-15,
+    "Freshwater Use": 1.762966567301683e-11,
+    "Stratospheric Ozone Depletion": 9.613775399586774e-15,
+    "Land-system Change": 5.62605730697752e-14,
+    "Nitrogen Cycle": 4.0871962533042446e-14
+   },
+   "sut_plastic__Other||incineration_all": {
+    "Climate Change": 1.181286324278173e-12,
+    "Ocean Acidification": 2.675359797642062e-13,
+    "Change in Biosphere Integrity": 1.187318641538176e-12,
+    "Phosphorus Cycle": 4.4308301568017436e-13,
+    "Atmospheric Aerosol Loading": 8.663421028488248e-15,
+    "Freshwater Use": 4.9913297500644715e-11,
+    "Stratospheric Ozone Depletion": 2.1218836051776007e-14,
+    "Land-system Change": 5.5093176432952315e-14,
+    "Nitrogen Cycle": 4.091305814589944e-14
+   },
+   "sut_plastic__Other||incineration_efw_heat_electricity": {
+    "Climate Change": 1.1381547759393903e-12,
+    "Ocean Acidification": 2.581875809094736e-13,
+    "Change in Biosphere Integrity": 1.1347685583658684e-12,
+    "Phosphorus Cycle": 4.278095923665476e-13,
+    "Atmospheric Aerosol Loading": 7.742291251322495e-15,
+    "Freshwater Use": 4.8930679251875595e-11,
+    "Stratospheric Ozone Depletion": 2.0059353572117795e-14,
+    "Land-system Change": 5.386087432940728e-14,
+    "Nitrogen Cycle": 3.962149638724226e-14
+   },
+   "sut_plastic__Other||landfill_all": {
+    "Climate Change": 6.864137183073342e-13,
+    "Ocean Acidification": 1.519837887635779e-13,
+    "Change in Biosphere Integrity": 7.914851617998184e-13,
+    "Phosphorus Cycle": 4.573409678337968e-13,
+    "Atmospheric Aerosol Loading": 9.785921353548056e-15,
+    "Freshwater Use": 4.719929302976249e-11,
+    "Stratospheric Ozone Depletion": 9.81299215807845e-15,
+    "Land-system Change": 5.981989611306113e-14,
+    "Nitrogen Cycle": 4.2244514861621144e-14
+   },
+   "sut_plastic__Other||mechanical_recycling_main_residual_incineration": {
+    "Climate Change": 1.233574633697312e-12,
+    "Ocean Acidification": 2.788066374936801e-13,
+    "Change in Biosphere Integrity": 1.252449627560453e-12,
+    "Phosphorus Cycle": 4.630412437109835e-13,
+    "Atmospheric Aerosol Loading": 9.874376945335987e-15,
+    "Freshwater Use": 5.118618784387141e-11,
+    "Stratospheric Ozone Depletion": 2.2700501320368523e-14,
+    "Land-system Change": 5.669894643674935e-14,
+    "Nitrogen Cycle": 4.2608096527412746e-14
+   }
+  },
+  "SEBS proxy (S-SBR + H2) alone": {
+   "sut_plastic__TPE||incineration_all": {
+    "Climate Change": 1.688778610673726e-12,
+    "Ocean Acidification": 3.834291038180097e-13,
+    "Change in Biosphere Integrity": 1.6606162534149405e-12,
+    "Phosphorus Cycle": 7.497906468925847e-13,
+    "Atmospheric Aerosol Loading": 1.2526988463066125e-14,
+    "Freshwater Use": 2.760588768202794e-11,
+    "Stratospheric Ozone Depletion": 2.2611741017136116e-14,
+    "Land-system Change": 3.404459294437704e-14,
+    "Nitrogen Cycle": 3.984792661940342e-14
+   },
+   "sut_plastic__TPE||incineration_efw_heat_electricity": {
+    "Climate Change": 1.6456470623338717e-12,
+    "Ocean Acidification": 3.740807049630518e-13,
+    "Change in Biosphere Integrity": 1.6080661707845404e-12,
+    "Phosphorus Cycle": 7.345172235983079e-13,
+    "Atmospheric Aerosol Loading": 1.1605858685584835e-14,
+    "Freshwater Use": 2.6623269433229042e-11,
+    "Stratospheric Ozone Depletion": 2.145225853751876e-14,
+    "Land-system Change": 3.28122915783614e-14,
+    "Nitrogen Cycle": 3.855636486585349e-14
+   },
+   "sut_plastic__TPE||landfill_all": {
+    "Climate Change": 1.1939060046575618e-12,
+    "Ocean Acidification": 2.678769128071805e-13,
+    "Change in Biosphere Integrity": 1.264782773980068e-12,
+    "Phosphorus Cycle": 7.640485989621993e-13,
+    "Atmospheric Aerosol Loading": 1.3649488785483495e-14,
+    "Freshwater Use": 2.489188320892339e-11,
+    "Stratospheric Ozone Depletion": 1.1205897122802997e-14,
+    "Land-system Change": 3.877131314647774e-14,
+    "Nitrogen Cycle": 4.1179383328345793e-14
+   },
+   "sut_plastic__TPE||mechanical_recycling_main_residual_incineration": {
+    "Climate Change": 6.890065996858958e-13,
+    "Ocean Acidification": 1.536204053906017e-13,
+    "Change in Biosphere Integrity": 7.342174597320915e-13,
+    "Phosphorus Cycle": 5.096717496047453e-13,
+    "Atmospheric Aerosol Loading": 8.250878780287058e-15,
+    "Freshwater Use": 1.508248409296213e-11,
+    "Stratospheric Ozone Depletion": 8.390375604985334e-15,
+    "Land-system Change": 2.088810851841779e-14,
+    "Nitrogen Cycle": 2.3287130477964367e-14
+   },
+   "sut_plastic__Other||incineration_all": {
+    "Climate Change": 1.2693498788407864e-12,
+    "Ocean Acidification": 2.8774631786261424e-13,
+    "Change in Biosphere Integrity": 1.250938540147706e-12,
+    "Phosphorus Cycle": 4.889794134884059e-13,
+    "Atmospheric Aerosol Loading": 9.091620792359032e-15,
+    "Freshwater Use": 4.7794957252536266e-11,
+    "Stratospheric Ozone Depletion": 2.020140680969732e-14,
+    "Land-system Change": 2.567599003341784e-14,
+    "Nitrogen Cycle": 2.6288793511534586e-14
+   },
+   "sut_plastic__Other||incineration_efw_heat_electricity": {
+    "Climate Change": 1.2262183305020036e-12,
+    "Ocean Acidification": 2.7839791900788165e-13,
+    "Change in Biosphere Integrity": 1.1983884569753984e-12,
+    "Phosphorus Cycle": 4.737059901747791e-13,
+    "Atmospheric Aerosol Loading": 8.17049101519328e-15,
+    "Freshwater Use": 4.6812339003767146e-11,
+    "Stratospheric Ozone Depletion": 1.9041924330039108e-14,
+    "Land-system Change": 2.4443687929872802e-14,
+    "Nitrogen Cycle": 2.4997231752877407e-14
+   },
+   "sut_plastic__Other||landfill_all": {
+    "Climate Change": 7.744772728699476e-13,
+    "Ocean Acidification": 1.7219412686198594e-13,
+    "Change in Biosphere Integrity": 8.551050604093484e-13,
+    "Phosphorus Cycle": 5.032373656420284e-13,
+    "Atmospheric Aerosol Loading": 1.021412111741884e-14,
+    "Freshwater Use": 4.508095278165404e-11,
+    "Stratospheric Ozone Depletion": 8.795562915999764e-15,
+    "Land-system Change": 3.040270971352665e-14,
+    "Nitrogen Cycle": 2.7620250227256292e-14
+   },
+   "sut_plastic__Other||mechanical_recycling_main_residual_incineration": {
+    "Climate Change": 1.3216381882599253e-12,
+    "Ocean Acidification": 2.9901697559208814e-13,
+    "Change in Biosphere Integrity": 1.316069526169983e-12,
+    "Phosphorus Cycle": 5.089376415192151e-13,
+    "Atmospheric Aerosol Loading": 1.0302576709206771e-14,
+    "Freshwater Use": 4.906784759576296e-11,
+    "Stratospheric Ozone Depletion": 2.1683072078289836e-14,
+    "Land-system Change": 2.7281760037214876e-14,
+    "Nitrogen Cycle": 2.7983831893047894e-14
+   }
+  },
+  "SEBS compound, claim mid-points (central)": {
+   "sut_plastic__TPE||incineration_all": {
+    "Climate Change": 1.3491374131141293e-12,
+    "Ocean Acidification": 3.0576380467029165e-13,
+    "Change in Biosphere Integrity": 1.3473025425991864e-12,
+    "Phosphorus Cycle": 5.869583741218249e-13,
+    "Atmospheric Aerosol Loading": 1.1329937663679048e-14,
+    "Freshwater Use": 2.569731449241979e-11,
+    "Stratospheric Ozone Depletion": 5.502639494904124e-13,
+    "Land-system Change": 3.0356197638433126e-14,
+    "Nitrogen Cycle": 8.328654779993208e-14
+   },
+   "sut_plastic__TPE||incineration_efw_heat_electricity": {
+    "Climate Change": 1.306005864774275e-12,
+    "Ocean Acidification": 2.9641540581533374e-13,
+    "Change in Biosphere Integrity": 1.2947524599687862e-12,
+    "Phosphorus Cycle": 5.716849508275481e-13,
+    "Atmospheric Aerosol Loading": 1.0408807886197758e-14,
+    "Freshwater Use": 2.4714696243620893e-11,
+    "Stratospheric Ozone Depletion": 5.49104467010795e-13,
+    "Land-system Change": 2.9123896272417487e-14,
+    "Nitrogen Cycle": 8.199498604638215e-14
+   },
+   "sut_plastic__TPE||landfill_all": {
+    "Climate Change": 8.542648070979651e-13,
+    "Ocean Acidification": 1.9021161365946248e-13,
+    "Change in Biosphere Integrity": 9.514690631643137e-13,
+    "Phosphorus Cycle": 6.012163261914395e-13,
+    "Atmospheric Aerosol Loading": 1.2452437986096418e-14,
+    "Freshwater Use": 2.298331001931524e-11,
+    "Stratospheric Ozone Depletion": 5.388581055960793e-13,
+    "Land-system Change": 3.508291784053383e-14,
+    "Nitrogen Cycle": 8.461800450887446e-14
+   },
+   "sut_plastic__TPE||mechanical_recycling_main_residual_incineration": {
+    "Climate Change": 5.419419611425904e-13,
+    "Ocean Acidification": 1.1999133085963975e-13,
+    "Change in Biosphere Integrity": 5.985526229488699e-13,
+    "Phosphorus Cycle": 4.391653754950063e-13,
+    "Atmospheric Aerosol Loading": 7.732555784152453e-15,
+    "Freshwater Use": 1.4256071901861798e-11,
+    "Stratospheric Ozone Depletion": 2.3686378187391403e-13,
+    "Land-system Change": 1.9291033350944075e-14,
+    "Nitrogen Cycle": 4.209605344913329e-14
+   },
+   "sut_plastic__Other||incineration_all": {
+    "Climate Change": 1.1470449181975348e-12,
+    "Ocean Acidification": 2.5977900581725717e-13,
+    "Change in Biosphere Integrity": 1.1381141203021485e-12,
+    "Phosphorus Cycle": 4.3034343276588337e-13,
+    "Atmospheric Aerosol Loading": 8.660562216547365e-15,
+    "Freshwater Use": 4.710767911750133e-11,
+    "Stratospheric Ozone Depletion": 2.102092240425434e-13,
+    "Land-system Change": 2.4347797087533916e-14,
+    "Nitrogen Cycle": 4.193106215283933e-14
+   },
+   "sut_plastic__Other||incineration_efw_heat_electricity": {
+    "Climate Change": 1.103913369858752e-12,
+    "Ocean Acidification": 2.504306069625246e-13,
+    "Change in Biosphere Integrity": 1.0855640371298409e-12,
+    "Phosphorus Cycle": 4.150700094522566e-13,
+    "Atmospheric Aerosol Loading": 7.73943243938161e-15,
+    "Freshwater Use": 4.612506086873221e-11,
+    "Stratospheric Ozone Depletion": 2.090497415628852e-13,
+    "Land-system Change": 2.311549498398888e-14,
+    "Nitrogen Cycle": 4.063950039418215e-14
+   },
+   "sut_plastic__Other||landfill_all": {
+    "Climate Change": 6.52172312226696e-13,
+    "Ocean Acidification": 1.4422681481662887e-13,
+    "Change in Biosphere Integrity": 7.422806405637908e-13,
+    "Phosphorus Cycle": 4.4460138491950586e-13,
+    "Atmospheric Aerosol Loading": 9.783062541607173e-15,
+    "Freshwater Use": 4.439367464661911e-11,
+    "Stratospheric Ozone Depletion": 1.9880338014884583e-13,
+    "Land-system Change": 2.907451676764273e-14,
+    "Nitrogen Cycle": 4.3262518868561035e-14
+   },
+   "sut_plastic__Other||mechanical_recycling_main_residual_incineration": {
+    "Climate Change": 1.1993332276166737e-12,
+    "Ocean Acidification": 2.710496635467311e-13,
+    "Change in Biosphere Integrity": 1.2032451063244254e-12,
+    "Phosphorus Cycle": 4.5030166079669255e-13,
+    "Atmospheric Aerosol Loading": 9.871518133395102e-15,
+    "Freshwater Use": 4.8380569460728025e-11,
+    "Stratospheric Ozone Depletion": 2.1169088931113592e-13,
+    "Land-system Change": 2.5953567091330953e-14,
+    "Nitrogen Cycle": 4.362610053435264e-14
+   }
+  },
+  "SEBS compound, claim mid-points (central) [oil=paraffin]": {
+   "sut_plastic__TPE||incineration_all": {
+    "Climate Change": 1.2848753034726748e-12,
+    "Ocean Acidification": 2.9241053748136387e-13,
+    "Change in Biosphere Integrity": 1.2628685317913812e-12,
+    "Phosphorus Cycle": 5.16473027023449e-13,
+    "Atmospheric Aerosol Loading": 9.55112006103072e-15,
+    "Freshwater Use": 2.220881956857799e-11,
+    "Stratospheric Ozone Depletion": 5.488565038807547e-13,
+    "Land-system Change": 2.46413130543721e-14,
+    "Nitrogen Cycle": 2.8113004145705974e-14
+   },
+   "sut_plastic__TPE||incineration_efw_heat_electricity": {
+    "Climate Change": 1.2417437551328206e-12,
+    "Ocean Acidification": 2.8306213862640596e-13,
+    "Change in Biosphere Integrity": 1.2103184491609811e-12,
+    "Phosphorus Cycle": 5.011996037291722e-13,
+    "Atmospheric Aerosol Loading": 8.629990283549431e-15,
+    "Freshwater Use": 2.1226201319779092e-11,
+    "Stratospheric Ozone Depletion": 5.476970214011374e-13,
+    "Land-system Change": 2.340901168835646e-14,
+    "Nitrogen Cycle": 2.6821442392156045e-14
+   },
+   "sut_plastic__TPE||landfill_all": {
+    "Climate Change": 7.900026974565107e-13,
+    "Ocean Acidification": 1.768583464705347e-13,
+    "Change in Biosphere Integrity": 8.670350523565086e-13,
+    "Phosphorus Cycle": 5.307309790930636e-13,
+    "Atmospheric Aerosol Loading": 1.067362038344809e-14,
+    "Freshwater Use": 1.949481509547344e-11,
+    "Stratospheric Ozone Depletion": 5.374506599864217e-13,
+    "Land-system Change": 2.9368033256472804e-14,
+    "Nitrogen Cycle": 2.944446085464835e-14
+   },
+   "sut_plastic__TPE||mechanical_recycling_main_residual_incineration": {
+    "Climate Change": 5.141164676678407e-13,
+    "Ocean Acidification": 1.1420936616683404e-13,
+    "Change in Biosphere Integrity": 5.619926962690904e-13,
+    "Phosphorus Cycle": 4.086452202014095e-13,
+    "Atmospheric Aerosol Loading": 6.962327762205727e-15,
+    "Freshwater Use": 1.2745553599838302e-11,
+    "Stratospheric Ozone Depletion": 2.3625435792493226e-13,
+    "Land-system Change": 1.6816488326045652e-14,
+    "Nitrogen Cycle": 1.8205909046853368e-14
+   },
+   "sut_plastic__Other||incineration_all": {
+    "Climate Change": 1.1239041012206094e-12,
+    "Ocean Acidification": 2.5497048779960983e-13,
+    "Change in Biosphere Integrity": 1.1077093918916957e-12,
+    "Phosphorus Cycle": 4.049616249500629e-13,
+    "Atmospheric Aerosol Loading": 8.020009131566406e-15,
+    "Freshwater Use": 4.5851470396561977e-11,
+    "Stratospheric Ozone Depletion": 2.0970240219309302e-13,
+    "Land-system Change": 2.2289864365718968e-14,
+    "Nitrogen Cycle": 2.2063042213960223e-14
+   },
+   "sut_plastic__Other||incineration_efw_heat_electricity": {
+    "Climate Change": 1.0807725528818267e-12,
+    "Ocean Acidification": 2.4562208894487724e-13,
+    "Change in Biosphere Integrity": 1.0551593087193881e-12,
+    "Phosphorus Cycle": 3.8968820163643613e-13,
+    "Atmospheric Aerosol Loading": 7.0988793544006535e-15,
+    "Freshwater Use": 4.4868852147792857e-11,
+    "Stratospheric Ozone Depletion": 2.085429197134348e-13,
+    "Land-system Change": 2.105756226217393e-14,
+    "Nitrogen Cycle": 2.0771480455303044e-14
+   },
+   "sut_plastic__Other||landfill_all": {
+    "Climate Change": 6.290314952497706e-13,
+    "Ocean Acidification": 1.3941829679898153e-13,
+    "Change in Biosphere Integrity": 7.118759121533381e-13,
+    "Phosphorus Cycle": 4.192195771036854e-13,
+    "Atmospheric Aerosol Loading": 9.142509456626214e-15,
+    "Freshwater Use": 4.313746592567975e-11,
+    "Stratospheric Ozone Depletion": 1.9829655829939546e-13,
+    "Land-system Change": 2.701658404582778e-14,
+    "Nitrogen Cycle": 2.339449892968193e-14
+   },
+   "sut_plastic__Other||mechanical_recycling_main_residual_incineration": {
+    "Climate Change": 1.1761924106397484e-12,
+    "Ocean Acidification": 2.6624114552908373e-13,
+    "Change in Biosphere Integrity": 1.1728403779139726e-12,
+    "Phosphorus Cycle": 4.249198529808721e-13,
+    "Atmospheric Aerosol Loading": 9.230965048414145e-15,
+    "Freshwater Use": 4.712436073978867e-11,
+    "Stratospheric Ozone Depletion": 2.1118406746168552e-13,
+    "Land-system Change": 2.3895634369516005e-14,
+    "Nitrogen Cycle": 2.375808059547353e-14
+   }
+  },
+  "SEBS compound, patent-described (oil 50/PP 5/PDMS 3)": {
+   "sut_plastic__TPE||incineration_all": {
+    "Climate Change": 1.2618387443762986e-12,
+    "Ocean Acidification": 2.8593038545076797e-13,
+    "Change in Biosphere Integrity": 1.256913271965049e-12,
+    "Phosphorus Cycle": 5.341025417208232e-13,
+    "Atmospheric Aerosol Loading": 1.0451803595351715e-14,
+    "Freshwater Use": 2.3654990808127815e-11,
+    "Stratospheric Ozone Depletion": 4.173143317816998e-13,
+    "Land-system Change": 2.846773697351452e-14,
+    "Nitrogen Cycle": 9.82778510341643e-14
+   },
+   "sut_plastic__TPE||incineration_efw_heat_electricity": {
+    "Climate Change": 1.2187071960364443e-12,
+    "Ocean Acidification": 2.7658198659581006e-13,
+    "Change in Biosphere Integrity": 1.2043631893346488e-12,
+    "Phosphorus Cycle": 5.188291184265464e-13,
+    "Atmospheric Aerosol Loading": 9.530673817870426e-15,
+    "Freshwater Use": 2.2672372559328916e-11,
+    "Stratospheric Ozone Depletion": 4.161548493020825e-13,
+    "Land-system Change": 2.723543560749888e-14,
+    "Nitrogen Cycle": 9.698628928061438e-14
+   },
+   "sut_plastic__TPE||landfill_all": {
+    "Climate Change": 7.669661383601345e-13,
+    "Ocean Acidification": 1.7037819443993878e-13,
+    "Change in Biosphere Integrity": 8.610797925301763e-13,
+    "Phosphorus Cycle": 5.483604937904378e-13,
+    "Atmospheric Aerosol Loading": 1.1574303917769085e-14,
+    "Freshwater Use": 2.0940986335023265e-11,
+    "Stratospheric Ozone Depletion": 4.0590848788736667e-13,
+    "Land-system Change": 3.3194457175615225e-14,
+    "Nitrogen Cycle": 9.960930774310668e-14
+   },
+   "sut_plastic__TPE||mechanical_recycling_main_residual_incineration": {
+    "Climate Change": 5.041416375791097e-13,
+    "Ocean Acidification": 1.11403460337586e-13,
+    "Change in Biosphere Integrity": 5.594140687642883e-13,
+    "Phosphorus Cycle": 4.1627880006537255e-13,
+    "Atmospheric Aerosol Loading": 7.352323732566718e-15,
+    "Freshwater Use": 1.3371745746563374e-11,
+    "Stratospheric Ozone Depletion": 1.7929659740604145e-13,
+    "Land-system Change": 1.847332988303432e-14,
+    "Nitrogen Cycle": 4.8587287749555835e-14
+   },
+   "sut_plastic__Other||incineration_all": {
+    "Climate Change": 1.1156086250714186e-12,
+    "Ocean Acidification": 2.526369818976197e-13,
+    "Change in Biosphere Integrity": 1.1055648999280783e-12,
+    "Phosphorus Cycle": 4.113100217779938e-13,
+    "Atmospheric Aerosol Loading": 8.344345710899731e-15,
+    "Freshwater Use": 4.6372237364195535e-11,
+    "Stratospheric Ozone Depletion": 1.6233400196043356e-13,
+    "Land-system Change": 2.3667761482434306e-14,
+    "Nitrogen Cycle": 4.732943774810879e-14
+   },
+   "sut_plastic__Other||incineration_efw_heat_electricity": {
+    "Climate Change": 1.0724770767326358e-12,
+    "Ocean Acidification": 2.432885830428871e-13,
+    "Change in Biosphere Integrity": 1.0530148167557707e-12,
+    "Phosphorus Cycle": 3.96036598464367e-13,
+    "Atmospheric Aerosol Loading": 7.42321593373398e-15,
+    "Freshwater Use": 4.5389619115426415e-11,
+    "Stratospheric Ozone Depletion": 1.6117451948077534e-13,
+    "Land-system Change": 2.243545937888927e-14,
+    "Nitrogen Cycle": 4.6037875989451613e-14
+   },
+   "sut_plastic__Other||landfill_all": {
+    "Climate Change": 6.207360191005797e-13,
+    "Ocean Acidification": 1.3708479089699139e-13,
+    "Change in Biosphere Integrity": 7.097314201897206e-13,
+    "Phosphorus Cycle": 4.255679739316163e-13,
+    "Atmospheric Aerosol Loading": 9.466846035959539e-15,
+    "Freshwater Use": 4.365823289331331e-11,
+    "Stratospheric Ozone Depletion": 1.50928158066736e-13,
+    "Land-system Change": 2.8394481162543118e-14,
+    "Nitrogen Cycle": 4.86608944638305e-14
+   },
+   "sut_plastic__Other||mechanical_recycling_main_residual_incineration": {
+    "Climate Change": 1.1678969344905575e-12,
+    "Ocean Acidification": 2.639076396270936e-13,
+    "Change in Biosphere Integrity": 1.1706958859503552e-12,
+    "Phosphorus Cycle": 4.31268249808803e-13,
+    "Atmospheric Aerosol Loading": 9.555301627747472e-15,
+    "Freshwater Use": 4.764512770742223e-11,
+    "Stratospheric Ozone Depletion": 1.6381566722902607e-13,
+    "Land-system Change": 2.5273531486231342e-14,
+    "Nitrogen Cycle": 4.90244761296221e-14
+   }
+  },
+  "SEBS compound, oil-lean/PP-rich (oil 25/PP 20/PDMS 3)": {
+   "sut_plastic__TPE||incineration_all": {
+    "Climate Change": 1.3636677526484131e-12,
+    "Ocean Acidification": 3.0912380289142677e-13,
+    "Change in Biosphere Integrity": 1.3567293508179023e-12,
+    "Phosphorus Cycle": 5.808534821156181e-13,
+    "Atmospheric Aerosol Loading": 1.0988258911141129e-14,
+    "Freshwater Use": 2.765424232748824e-11,
+    "Stratospheric Ozone Depletion": 4.178265234603059e-13,
+    "Land-system Change": 2.966570052938084e-14,
+    "Nitrogen Cycle": 6.545194061048857e-14
+   },
+   "sut_plastic__TPE||incineration_efw_heat_electricity": {
+    "Climate Change": 1.3205362043085588e-12,
+    "Ocean Acidification": 2.9977540403646886e-13,
+    "Change in Biosphere Integrity": 1.3041792681875022e-12,
+    "Phosphorus Cycle": 5.655800588213414e-13,
+    "Atmospheric Aerosol Loading": 1.0067129133659839e-14,
+    "Freshwater Use": 2.667162407868934e-11,
+    "Stratospheric Ozone Depletion": 4.1666704098068856e-13,
+    "Land-system Change": 2.8433399163365204e-14,
+    "Nitrogen Cycle": 6.416037885693864e-14
+   },
+   "sut_plastic__TPE||landfill_all": {
+    "Climate Change": 8.68795146632249e-13,
+    "Ocean Acidification": 1.935716118805976e-13,
+    "Change in Biosphere Integrity": 9.608958713830297e-13,
+    "Phosphorus Cycle": 5.951114341852327e-13,
+    "Atmospheric Aerosol Loading": 1.2110759233558498e-14,
+    "Freshwater Use": 2.494023785438369e-11,
+    "Stratospheric Ozone Depletion": 4.0642067956597275e-13,
+    "Land-system Change": 3.439242073148155e-14,
+    "Nitrogen Cycle": 6.678339731943094e-14
+   },
+   "sut_plastic__TPE||mechanical_recycling_main_residual_incineration": {
+    "Climate Change": 5.482335981609353e-13,
+    "Ocean Acidification": 1.2144621008939126e-13,
+    "Change in Biosphere Integrity": 6.026344309075738e-13,
+    "Phosphorus Cycle": 4.3652195725631874e-13,
+    "Atmospheric Aerosol Loading": 7.584608884303534e-15,
+    "Freshwater Use": 1.510342165444644e-11,
+    "Stratospheric Ozone Depletion": 1.7951837640287787e-13,
+    "Land-system Change": 1.899204810272444e-14,
+    "Nitrogen Cycle": 3.4373668536104234e-14
+   },
+   "sut_plastic__Other||incineration_all": {
+    "Climate Change": 1.152277300539968e-12,
+    "Ocean Acidification": 2.609889428129752e-13,
+    "Change in Biosphere Integrity": 1.1415087185324742e-12,
+    "Phosphorus Cycle": 4.2814505818142384e-13,
+    "Atmospheric Aerosol Loading": 8.537523531364149e-15,
+    "Freshwater Use": 4.781236978391477e-11,
+    "Stratospheric Ozone Depletion": 1.625184424333321e-13,
+    "Land-system Change": 2.409914874229865e-14,
+    "Nitrogen Cycle": 3.5508811418636225e-14
+   },
+   "sut_plastic__Other||incineration_efw_heat_electricity": {
+    "Climate Change": 1.1091457522011853e-12,
+    "Ocean Acidification": 2.516405439582426e-13,
+    "Change in Biosphere Integrity": 1.0889586353601666e-12,
+    "Phosphorus Cycle": 4.1287163486779706e-13,
+    "Atmospheric Aerosol Loading": 7.616393754198396e-15,
+    "Freshwater Use": 4.682975153514565e-11,
+    "Stratospheric Ozone Depletion": 1.6135895995367386e-13,
+    "Land-system Change": 2.2866846638753613e-14,
+    "Nitrogen Cycle": 3.4217249659979046e-14
+   },
+   "sut_plastic__Other||landfill_all": {
+    "Climate Change": 6.574046945691291e-13,
+    "Ocean Acidification": 1.4543675181234687e-13,
+    "Change in Biosphere Integrity": 7.456752387941166e-13,
+    "Phosphorus Cycle": 4.4240301033504633e-13,
+    "Atmospheric Aerosol Loading": 9.660023856423957e-15,
+    "Freshwater Use": 4.509836531303254e-11,
+    "Stratospheric Ozone Depletion": 1.5111259853963453e-13,
+    "Land-system Change": 2.882586842240746e-14,
+    "Nitrogen Cycle": 3.684026813435793e-14
+   },
+   "sut_plastic__Other||mechanical_recycling_main_residual_incineration": {
+    "Climate Change": 1.204565609959107e-12,
+    "Ocean Acidification": 2.722596005424491e-13,
+    "Change in Biosphere Integrity": 1.2066397045547511e-12,
+    "Phosphorus Cycle": 4.48103286212233e-13,
+    "Atmospheric Aerosol Loading": 9.748479448211888e-15,
+    "Freshwater Use": 4.908526012714146e-11,
+    "Stratospheric Ozone Depletion": 1.640001077019246e-13,
+    "Land-system Change": 2.5704918746095687e-14,
+    "Nitrogen Cycle": 3.720384980014953e-14
+   }
+  }
+ },
+ "tpe_route_original": {
+  "sut_plastic__TPE||incineration_all": {
+   "Climate Change": 1.6038629432170159e-12,
+   "Ocean Acidification": 3.5441976928797303e-13,
+   "Change in Biosphere Integrity": 1.6781053615668261e-12,
+   "Phosphorus Cycle": 1.3419631884674163e-12,
+   "Atmospheric Aerosol Loading": 1.641830295164445e-14,
+   "Freshwater Use": 8.435567946354964e-11,
+   "Stratospheric Ozone Depletion": 1.2553205039081501e-13,
+   "Land-system Change": 1.1235320680413121e-13,
+   "Nitrogen Cycle": 2.1048686212558667e-13
+  },
+  "sut_plastic__TPE||incineration_efw_heat_electricity": {
+   "Climate Change": 1.5607313948771616e-12,
+   "Ocean Acidification": 3.450713704330151e-13,
+   "Change in Biosphere Integrity": 1.625555278936426e-12,
+   "Phosphorus Cycle": 1.3266897651731395e-12,
+   "Atmospheric Aerosol Loading": 1.549717317416316e-14,
+   "Freshwater Use": 8.337306121475074e-11,
+   "Stratospheric Ozone Depletion": 1.2437256791119766e-13,
+   "Land-system Change": 1.1112090543811557e-13,
+   "Nitrogen Cycle": 2.0919530037203674e-13
+  },
+  "sut_plastic__TPE||landfill_all": {
+   "Climate Change": 1.1089903372008517e-12,
+   "Ocean Acidification": 2.3886757827714387e-13,
+   "Change in Biosphere Integrity": 1.2822718821319535e-12,
+   "Phosphorus Cycle": 1.3562211405370309e-12,
+   "Atmospheric Aerosol Loading": 1.754080327406182e-14,
+   "Freshwater Use": 8.164167499044509e-11,
+   "Stratospheric Ozone Depletion": 1.141262064964819e-13,
+   "Land-system Change": 1.170799270062319e-13,
+   "Nitrogen Cycle": 2.1181831883452905e-13
+  },
+  "sut_plastic__TPE||mechanical_recycling_main_residual_incineration": {
+   "Climate Change": 6.522381156771403e-13,
+   "Ocean Acidification": 1.410593635390958e-13,
+   "Change in Biosphere Integrity": 7.41790243561858e-13,
+   "Phosphorus Cycle": 7.660824601066474e-13,
+   "Atmospheric Aerosol Loading": 9.935817953841472e-15,
+   "Freshwater Use": 3.965514393436103e-11,
+   "Stratospheric Ozone Depletion": 5.295486956378831e-14,
+   "Land-system Change": 5.4795738319691355e-14,
+   "Nitrogen Cycle": 9.717378955214173e-14
+  },
+  "sut_plastic__Other||incineration_all": {
+   "Climate Change": 1.2387717056365007e-12,
+   "Ocean Acidification": 2.7730004237107736e-13,
+   "Change in Biosphere Integrity": 1.2572363765102298e-12,
+   "Phosphorus Cycle": 7.022210340919121e-13,
+   "Atmospheric Aerosol Loading": 1.0492885034729323e-14,
+   "Freshwater Use": 6.82305849096724e-11,
+   "Stratospheric Ozone Depletion": 5.726306033637327e-14,
+   "Land-system Change": 5.387496001986729e-14,
+   "Nitrogen Cycle": 8.773595728685377e-14
+  },
+  "sut_plastic__Other||incineration_efw_heat_electricity": {
+   "Climate Change": 1.195640157297718e-12,
+   "Ocean Acidification": 2.679516435163448e-13,
+   "Change in Biosphere Integrity": 1.2046862933379222e-12,
+   "Phosphorus Cycle": 6.869476107782853e-13,
+   "Atmospheric Aerosol Loading": 9.57175525756357e-15,
+   "Freshwater Use": 6.724796666090328e-11,
+   "Stratospheric Ozone Depletion": 5.610357785671506e-14,
+   "Land-system Change": 5.264265791632225e-14,
+   "Nitrogen Cycle": 8.644439552819659e-14
+  },
+  "sut_plastic__Other||landfill_all": {
+   "Climate Change": 7.438990996656619e-13,
+   "Ocean Acidification": 1.6174785137044906e-13,
+   "Change in Biosphere Integrity": 8.614028967718721e-13,
+   "Phosphorus Cycle": 7.164789862455346e-13,
+   "Atmospheric Aerosol Loading": 1.1615385359789131e-14,
+   "Freshwater Use": 6.551658043879017e-11,
+   "Stratospheric Ozone Depletion": 4.585721644267572e-14,
+   "Land-system Change": 5.86016796999761e-14,
+   "Nitrogen Cycle": 8.906741400257548e-14
+  },
+  "sut_plastic__Other||mechanical_recycling_main_residual_incineration": {
+   "Climate Change": 1.2910600150556397e-12,
+   "Ocean Acidification": 2.8857070010055127e-13,
+   "Change in Biosphere Integrity": 1.3223673625325067e-12,
+   "Phosphorus Cycle": 7.221792621227213e-13,
+   "Atmospheric Aerosol Loading": 1.1703840951577062e-14,
+   "Freshwater Use": 6.950347525289909e-11,
+   "Stratospheric Ozone Depletion": 5.874472560496579e-14,
+   "Land-system Change": 5.548073002366433e-14,
+   "Nitrogen Cycle": 8.943099566836708e-14
+  }
+ },
+ "mixed_recycling_exchanges": [
+  [
+   "aluminium scrap, post-consumer, Recycled Content cut-off",
+   "GLO",
+   -0.0002757571247239583,
+   "kilogram"
+  ],
+  [
+   "market for cake from sorting of waste plastic",
+   "RER",
+   -0.08347242694346846,
+   "kilogram"
+  ],
+  [
+   "market group for electricity, low voltage",
+   "RER",
+   0.8249420164748552,
+   "kilowatt hour"
+  ],
+  [
+   "iron scrap, unsorted, Recycled Content cut-off",
+   "GLO",
+   -0.024125021965714984,
+   "kilogram"
+  ],
+  [
+   "market for magnesium sulfate",
+   "GLO",
+   0.0014905790525619378,
+   "kilogram"
+  ],
+  [
+   "market group for tap water",
+   "RER",
+   0.009286307497460865,
+   "kilogram"
+  ],
+  [
+   "market for waste plastic, mixed, for recycling, unsorted",
+   "RER",
+   1.1407848662972264,
+   "kilogram"
+  ],
+  [
+   "market group for waste plastic, mixture",
+   "RER",
+   -0.2563795970406527,
+   "kilogram"
+  ],
+  [
+   "market for waste preparation facility",
+   "GLO",
+   3.5837610849826213e-10,
+   "unit"
+  ],
+  [
+   "market for wastewater, average",
+   "Europe without Switzerland",
+   -9.058650210022609e-06,
+   "cubic meter"
+  ],
+  [
+   "market for wastewater, average",
+   "CH",
+   -2.276572874382556e-07,
+   "cubic meter"
+  ]
+ ],
+ "residual_incineration_per_kg_TPE": [
+  1.670734903616209e-13,
+  3.857850876050911e-14,
+  1.453254406525111e-13,
+  2.0108625731304766e-15,
+  5.856836186454181e-17,
+  1.27540876722561e-12,
+  3.8925239672884015e-15,
+  2.1622497944323174e-16,
+  1.341170953367048e-16
+ ],
+ "chilled_water": {
+  "kwh_per_MJ_ecoinvent": 0.197222222222222,
+  "electricity_input": "market group for electricity, medium voltage [GLO]",
+  "COP_ecoinvent": 1.4084507042253538,
+  "eta2": 0.3273563519408144,
+  "COP_carnot_scaled_5C": 2.2763542323084383,
+  "duty_MJ_per_batch": 3639.38842975,
+  "original_factor": [
+   3.208392385465836e-14,
+   6.900074044476779e-15,
+   4.5917882796291626e-14,
+   5.41871562556508e-14,
+   1.857910069935236e-15,
+   1.4979982236648902e-11,
+   8.470753726443887e-16,
+   2.3353175598262935e-15,
+   1.6705509422569466e-15
+  ],
+  "non_electric_factor": [
+   1.210146328155573e-16,
+   1.88187710631439e-17,
+   1.4672270265409075e-14,
+   6.945901102114053e-17,
+   2.4581048029965735e-18,
+   1.3976193828966784e-11,
+   2.4585950789499883e-16,
+   3.909015077659686e-18,
+   5.593816554607063e-18
+  ],
+  "electricity_share_of_original": {
+   "Climate Change": 0.996228184764315,
+   "Ocean Acidification": 0.9972726711421006,
+   "Change in Biosphere Integrity": 0.6804671868147627,
+   "Phosphorus Cycle": 0.9987181646755287,
+   "Atmospheric Aerosol Loading": 0.9986769516766318,
+   "Freshwater Use": 0.06700865140055534,
+   "Stratospheric Ozone Depletion": 0.709754862631081,
+   "Land-system Change": 0.998326131253023,
+   "Nitrogen Cycle": 0.9966515139328528
+  },
+  "scenarios": {
+   "COP 4.5 (central)": {
+    "COP": 4.5,
+    "kwh_per_batch": 224.65360677469135
+   },
+   "COP Carnot-scaled": {
+    "COP": 2.2763542323084383,
+    "kwh_per_batch": 444.1054103696863
+   },
+   "COP ecoinvent -15C": {
+    "COP": 1.4084507042253538,
+    "kwh_per_batch": 717.7682736451379
+   },
+   "COP 6.0": {
+    "COP": 6.0,
+    "kwh_per_batch": 168.4902050810185
+   }
+  }
+ },
+ "bev": {
+  "current_proxy (1.8 kWh x wind generation)": [
+   5.6955907900113404e-15,
+   1.280790108569431e-15,
+   7.260845982779707e-15,
+   1.1040613575760833e-14,
+   2.626290471499607e-16,
+   3.4787265570045085e-13,
+   9.636280552899516e-17,
+   2.329484655240368e-15,
+   1.055477009273292e-15
+  ],
+  "BEV central (NMC811 600 kWh, wind)": [
+   1.2490402102084434e-13,
+   2.7494171316770108e-14,
+   2.346127306024063e-13,
+   1.8626445663124648e-13,
+   8.757337090815586e-15,
+   9.48078496624347e-12,
+   2.764510613150797e-15,
+   1.550453300589689e-13,
+   4.062423286224565e-14
+  ],
+  "BEV LFP 600 kWh, wind": [
+   1.2328154294539923e-13,
+   2.7410327251312516e-14,
+   2.3388100913452317e-13,
+   1.8623384962089827e-13,
+   8.638906772676011e-15,
+   5.311399377403364e-12,
+   2.7308023029545496e-15,
+   1.5488580518466987e-13,
+   4.078205263596126e-14
+  ],
+  "BEV NMC811 400 kWh, wind": [
+   1.145150709936612e-13,
+   2.530052269499595e-14,
+   2.2345581434048145e-13,
+   1.596340415771318e-13,
+   8.280112225878796e-15,
+   7.619677360516802e-12,
+   2.352737139220152e-15,
+   1.5326392921355865e-13,
+   3.723597917669218e-14
+  ],
+  "BEV NMC811 800 kWh + 1 replacement, wind, GVW road": [
+   1.8787482877329942e-13,
+   4.0916033318198953e-14,
+   3.1984034139774737e-13,
+   3.277725661364295e-13,
+   1.1628854782604564e-14,
+   1.9174164647437845e-11,
+   5.015908133651421e-15,
+   1.8988045758384038e-13,
+   5.867265665222903e-14
+  ],
+  "BEV central, GB grid MV": [
+   2.3685712613726825e-13,
+   5.157236103478878e-14,
+   3.7389658118352985e-13,
+   2.2012985525638302e-13,
+   1.121935884337173e-14,
+   1.1996915560747374e-11,
+   6.0018946620214176e-15,
+   1.5632879780458068e-13,
+   4.338259212673639e-14
+  ],
+  "BEV central, GB grid LV": [
+   2.404029085393923e-13,
+   5.218744962182977e-14,
+   3.802346976845805e-13,
+   2.555690853882555e-13,
+   1.1531825029349585e-14,
+   1.2665535202217267e-11,
+   6.090221079610948e-15,
+   1.6165332554624672e-13,
+   4.9754321614450374e-14
+  ],
+  "BEV central, wind, no glider (lower bound)": [
+   1.0877914828810487e-13,
+   2.3863148044236732e-14,
+   2.1736591027742471e-13,
+   1.5360801663817355e-13,
+   8.104132724386473e-15,
+   8.644142769292476e-12,
+   2.5619694021547627e-15,
+   1.5324489907298758e-13,
+   3.378305112892193e-14
+  ]
+ },
+ "diesel": [
+  3.557037288400433e-13,
+  8.037257559730257e-14,
+  4.516343385722953e-13,
+  1.0268573900805558e-13,
+  8.030324378176887e-15,
+  4.1284205145040205e-12,
+  9.358794826935545e-15,
+  1.5025200656038103e-13,
+  2.984124117783761e-14
+ ]
+}

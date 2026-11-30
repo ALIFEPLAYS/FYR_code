@@ -1,0 +1,200 @@
+{
+ "description": "Independent recomputation from raw sources (no pb_allocation, no committed extracts).",
+ "sector_factors": {
+  "total_gva_eq7": 0.00019729321876321468,
+  "total_gva_pbaesa_formula": 0.00041614135659878547,
+  "ability_to_pay_eq7": 8.343632857644542e-05,
+  "total_fce_published_formula": 0.0008533198626938313,
+  "total_fce_corr_FR": 0.0005952921663594335,
+  "total_fce_corr_FR_f": 0.0005511610628168157,
+  "total_fce_oosterhoff": 0.00043526310550937004,
+  "direct_fce": 0.0001600290608500635,
+  "ability_to_pay_fce_corr_FR": 0.0006243818835219201,
+  "ability_to_pay_fce_oosterhoff": 0.000443076791992603
+ },
+ "workbook": {
+  "tGVA": 0.0004161413565987638,
+  "tFCE": 0.000853319862693829,
+  "dFCE": 0.0001600290608500635
+ },
+ "checks": {
+  "vL_target": 0.9999999501920593,
+  "m_eq7": 2.7563702798398895,
+  "m_pbaesa": 5.8138828832114475,
+  "alpha_GB": 0.7445161375407778,
+  "pbaesa_tgva_formula_vs_workbook": 5.218048215738236e-14,
+  "pbaesa_tfce_formula_vs_workbook": 2.6645352591003757e-15,
+  "direct_fce_vs_workbook": 0.0,
+  "corr_FR_minus_oosterhoff_over_direct_fce": -3.3306690738754696e-16,
+  "sectors_with_output_zero_direct_and_total_fce": 146,
+  "sos_code_vs_workbook": {
+   "Climate Change": [
+    1.0,
+    1.0
+   ],
+   "Ocean Acidification": [
+    0.688,
+    0.688
+   ],
+   "Change in Biosphere Integrity": [
+    10.0,
+    10.0
+   ],
+   "Phosphorus Cycle": [
+    10.0,
+    10.0
+   ],
+   "Nitrogen Cycle": [
+    62.0,
+    null
+   ],
+   "Atmospheric Aerosol Loading": [
+    0.11,
+    0.11
+   ],
+   "Freshwater Use": [
+    4000.0,
+    4000.0
+   ],
+   "Stratospheric Ozone Depletion": [
+    14.5,
+    14.5
+   ],
+   "Land-system Change": [
+    85.1,
+    85.1
+   ]
+  },
+  "atp_alpha_2022": 0.22107256081350898,
+  "atp_countries": 218,
+  "atp_weight_GB": 0.0005120683170894143
+ },
+ "network": {
+  "usd_per_kg": 92098.02,
+  "mass_kg": 4003.65,
+  "eur2022_per_usd2019": 1.0261850479108974,
+  "value_eur_m": 378.38340434518676,
+  "share_of_sector_output": 0.0084565781461587
+ },
+ "climate_utilisation_pct": {
+  "total_gva_eq7": 39.5316716263225,
+  "ability_to_pay_eq7": 93.47643731832909,
+  "total_fce_published_formula": 9.139984991824793,
+  "total_fce_corr_FR": 13.101685489908542,
+  "total_fce_corr_FR_f": 14.150728823962304,
+  "ability_to_pay_fce_corr_FR": 12.4912828896545,
+  "total_gva_pbaesa_formula": 18.7420226674735,
+  "total_fce_oosterhoff": 17.918658024369844,
+  "ability_to_pay_fce_oosterhoff": 17.602661387820596
+ },
+ "utilisation_pct": {
+  "total_gva_eq7": {
+   "Climate Change": 39.5316716263225,
+   "Ocean Acidification": 12.626966425223724,
+   "Change in Biosphere Integrity": 4.795736549318909,
+   "Phosphorus Cycle": 7.82168022137431,
+   "Nitrogen Cycle": 0.07365747912441922,
+   "Atmospheric Aerosol Loading": 11.301359272814414,
+   "Freshwater Use": 1.4619327122741612,
+   "Stratospheric Ozone Depletion": 0.10194736125197536,
+   "Land-system Change": 0.07947053685563113
+  },
+  "ability_to_pay_eq7": {
+   "Climate Change": 93.47643731832909,
+   "Ocean Acidification": 29.857675808025853,
+   "Change in Biosphere Integrity": 11.339980033860554,
+   "Phosphorus Cycle": 18.495114698121505,
+   "Nitrogen Cycle": 0.17417018929741673,
+   "Atmospheric Aerosol Loading": 26.723150279679388,
+   "Freshwater Use": 3.4568804181687254,
+   "Stratospheric Ozone Depletion": 0.24106433479260994,
+   "Land-system Change": 0.18791572305009624
+  },
+  "total_fce_published_formula": {
+   "Climate Change": 9.139984991824793,
+   "Ocean Acidification": 2.919438487442395,
+   "Change in Biosphere Integrity": 1.108806136503823,
+   "Phosphorus Cycle": 1.8084244073962148,
+   "Nitrogen Cycle": 0.017030098299323247,
+   "Atmospheric Aerosol Loading": 2.612949311052264,
+   "Freshwater Use": 0.3380085511068122,
+   "Stratospheric Ozone Depletion": 0.023570906907431407,
+   "Land-system Change": 0.018374115848647166
+  },
+  "total_fce_corr_FR": {
+   "Climate Change": 13.101685489908542,
+   "Ocean Acidification": 4.184860796140986,
+   "Change in Biosphere Integrity": 1.5894150026228144,
+   "Phosphorus Cycle": 2.592280823127376,
+   "Nitrogen Cycle": 0.024411745968897162,
+   "Atmospheric Aerosol Loading": 3.7455247579837825,
+   "Freshwater Use": 0.484517396195088,
+   "Stratospheric Ozone Depletion": 0.03378764946433721,
+   "Land-system Change": 0.026338324102221214
+  },
+  "total_fce_corr_FR_f": {
+   "Climate Change": 14.150728823962304,
+   "Ocean Acidification": 4.519939845742357,
+   "Change in Biosphere Integrity": 1.716678415779143,
+   "Phosphorus Cycle": 2.7998430424763128,
+   "Nitrogen Cycle": 0.026366378401572372,
+   "Atmospheric Aerosol Loading": 4.045426460167266,
+   "Freshwater Use": 0.5233123852140994,
+   "Stratospheric Ozone Depletion": 0.03649300431896328,
+   "Land-system Change": 0.028447216378017674
+  },
+  "ability_to_pay_fce_corr_FR": {
+   "Climate Change": 12.4912828896545,
+   "Ocean Acidification": 3.9898897053120086,
+   "Change in Biosphere Integrity": 1.5153647553297451,
+   "Phosphorus Cycle": 2.4715074343718295,
+   "Nitrogen Cycle": 0.023274411903930235,
+   "Atmospheric Aerosol Loading": 3.571022167965867,
+   "Freshwater Use": 0.46194391290291176,
+   "Stratospheric Ozone Depletion": 0.03221349558120599,
+   "Land-system Change": 0.025111231486487716
+  },
+  "total_gva_pbaesa_formula": {
+   "Climate Change": 18.7420226674735,
+   "Ocean Acidification": 5.986463036523636,
+   "Change in Biosphere Integrity": 2.273665631046009,
+   "Phosphorus Cycle": 3.708269900459144,
+   "Nitrogen Cycle": 0.03492111733670302,
+   "Atmospheric Aerosol Loading": 5.357990769186546,
+   "Freshwater Use": 0.6931044123496944,
+   "Stratospheric Ozone Depletion": 0.048333391350983905,
+   "Land-system Change": 0.037677096410787037
+  },
+  "total_fce_oosterhoff": {
+   "Climate Change": 17.918658024369844,
+   "Ocean Acidification": 5.723468903554477,
+   "Change in Biosphere Integrity": 2.173780153151877,
+   "Phosphorus Cycle": 3.54536014534384,
+   "Nitrogen Cycle": 0.033386981249960604,
+   "Atmospheric Aerosol Loading": 5.1226063480013,
+   "Freshwater Use": 0.6626553153000853,
+   "Stratospheric Ozone Depletion": 0.04621003432459648,
+   "Land-system Change": 0.03602188610665651
+  },
+  "ability_to_pay_fce_oosterhoff": {
+   "Climate Change": 17.602661387820596,
+   "Ocean Acidification": 5.622535177353684,
+   "Change in Biosphere Integrity": 2.1354454064281385,
+   "Phosphorus Cycle": 3.4828375010832744,
+   "Nitrogen Cycle": 0.032798199781774104,
+   "Atmospheric Aerosol Loading": 5.032268869930526,
+   "Freshwater Use": 0.6509693480506672,
+   "Stratospheric Ozone Depletion": 0.04539511752661203,
+   "Land-system Change": 0.0353866379292326
+  }
+ },
+ "source_sha256": {
+  "x.txt": "569fbfef627b42c504d586d9bb7f24319b5b38bac4c3028af31081ec93ea01c8",
+  "A.txt": "f847a530a3bbbcc85eb63c447829b3bde301b93d327b95e74770b77ea623b16d",
+  "Y.txt": "465b6d39e8bea57a18df7d4d1306286b37b758e362002a76190700ac2c771c14",
+  "F.txt": "069800d421c4c4c70c61e9e58e678e274be40a8c86a77c04682c2fbf1fca62e3",
+  "mab_fedbatch_1000_sut_ICR.xls": "0abeda42cd701be608056b3a956989d173fe6de046114882724af57c3959d544",
+  "annual_impacts.csv": "4105bad8512fb919e2c079c6c5dc27a962d4f92ba9712d36cbf557f8144c4cd5"
+ },
+ "full_supply_chain_value_added_share_GB": 0.6841029208852712
+}

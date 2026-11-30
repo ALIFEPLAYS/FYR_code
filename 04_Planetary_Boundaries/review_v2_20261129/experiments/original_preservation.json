@@ -1,0 +1,57 @@
+{
+  "protected_hashes_before": {
+    "11_Collaboration/4_Joint_MILP/with_PB/PB Analysis/v2/pb_analysis_v2.py": "8c043d77627230c98d591980d954b579689a8dafd5e0faf294fe4b3ef2144937",
+    "11_Collaboration/4_Joint_MILP/with_PB/PB Analysis/v2/runs_v2.json": "e45cb759adb54e57c479d2a1bf4295874e5a1cb84e20fb9bee1baa96465abb51",
+    "11_Collaboration/2a_PB-LCIA/PB_LCIA_perkg.xlsx": "9fa1333c5a408a6595cf5a7b7d0dee58266a39dc6b82604d1068f3eef6f8165d",
+    "11_Collaboration/2a_PB-LCIA/FYR_Economic_Allocation.xlsx": "d315c6a2363c80f20b2d87e9f60ff16a2e984948a5c5d917dddc5f059e6de12e",
+    "11_Collaboration/4_Joint_MILP/without_LCA/testjoint_PB.py": "a295f8615c60e5306edfb110f605319664426732c95be47ff29e803606335c85",
+    "11_Collaboration/3_Sequential_Supply_Chain_MILP/MILP/inputs/polymer_route_eligibility_20260722.xlsx": "818b84837a8d3fb62640f78b33acae1c48703c2284ed0fec87c1e07fae6673de",
+    "11_Collaboration/2_LCA/outputs/master_lca_route_factor_database_ecoinvent_3_12.xlsx": "7700c3575d016f2c5d20e194caa9ecd7dffc6cc94a7077783320b872ad82cb5b",
+    "11_Collaboration/3_Sequential_Supply_Chain_MILP/parameters/MILP_central_params.json": "7ff22afb71303a8a7db8781be8ddd00d353fd078cd4ab07e6f8e79020d644ed9",
+    "11_Collaboration/1_SuperPro_Results/data/processed/itemised_costs_20261110.csv": "28d11387e9d8ad478742b2743c723cf2374b182e7b1434da17195adea9f0642e"
+  },
+  "protected_hashes_after": {
+    "11_Collaboration/4_Joint_MILP/with_PB/PB Analysis/v2/pb_analysis_v2.py": "8c043d77627230c98d591980d954b579689a8dafd5e0faf294fe4b3ef2144937",
+    "11_Collaboration/4_Joint_MILP/with_PB/PB Analysis/v2/runs_v2.json": "e45cb759adb54e57c479d2a1bf4295874e5a1cb84e20fb9bee1baa96465abb51",
+    "11_Collaboration/2a_PB-LCIA/PB_LCIA_perkg.xlsx": "9fa1333c5a408a6595cf5a7b7d0dee58266a39dc6b82604d1068f3eef6f8165d",
+    "11_Collaboration/2a_PB-LCIA/FYR_Economic_Allocation.xlsx": "d315c6a2363c80f20b2d87e9f60ff16a2e984948a5c5d917dddc5f059e6de12e",
+    "11_Collaboration/4_Joint_MILP/without_LCA/testjoint_PB.py": "a295f8615c60e5306edfb110f605319664426732c95be47ff29e803606335c85",
+    "11_Collaboration/3_Sequential_Supply_Chain_MILP/MILP/inputs/polymer_route_eligibility_20260722.xlsx": "818b84837a8d3fb62640f78b33acae1c48703c2284ed0fec87c1e07fae6673de",
+    "11_Collaboration/2_LCA/outputs/master_lca_route_factor_database_ecoinvent_3_12.xlsx": "7700c3575d016f2c5d20e194caa9ecd7dffc6cc94a7077783320b872ad82cb5b",
+    "11_Collaboration/3_Sequential_Supply_Chain_MILP/parameters/MILP_central_params.json": "7ff22afb71303a8a7db8781be8ddd00d353fd078cd4ab07e6f8e79020d644ed9",
+    "11_Collaboration/1_SuperPro_Results/data/processed/itemised_costs_20261110.csv": "28d11387e9d8ad478742b2743c723cf2374b182e7b1434da17195adea9f0642e"
+  },
+  "originals_unchanged": true,
+  "original_model_modified": false,
+  "new_experimental_expressions_only": true,
+  "runs": [
+    {
+      "label": "original_bau",
+      "status": "optimal"
+    },
+    {
+      "label": "original_cost",
+      "status": "optimal"
+    },
+    {
+      "label": "original_peak",
+      "status": "optimal"
+    },
+    {
+      "label": "original_stage2",
+      "status": "optimal"
+    },
+    {
+      "label": "original_min_land",
+      "status": "optimal"
+    },
+    {
+      "label": "original_min_nitrogen",
+      "status": "optimal"
+    },
+    {
+      "label": "original_hard_one",
+      "status": "infeasible"
+    }
+  ]
+}

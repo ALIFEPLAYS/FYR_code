@@ -1,0 +1,91 @@
+method_id,status,category,unit,annual_impact,allocated_budget,utilisation_percent,budget_exceeded
+A_published,PUBLISHED FACTOR (implementation error),Climate Change,Energy imbalance at top-of-atmosphere [W/m²],1.0827868784809166e-06,3.5191319019261237e-06,30.768578975066994,no
+A_published,PUBLISHED FACTOR (implementation error),Change in Biosphere Integrity,Biodiversity Intactness Index [%],1.3012011163993518e-06,3.519131901926124e-05,3.6975059550543317,no
+A_published,PUBLISHED FACTOR (implementation error),Ocean Acidification,Aragonite saturation state [Ωarag],2.373420523224554e-07,2.421162748525173e-06,9.802812820700712,no
+A_published,PUBLISHED FACTOR (implementation error),Stratospheric Ozone Depletion,Stratospheric ozone concentration [DU],4.584296057523533e-08,5.1027412577928796e-05,0.08983986892383423,no
+A_published,PUBLISHED FACTOR (implementation error),Phosphorus Cycle,P-flow from freshwater systems into the ocean [Tg P/year],1.850229021853358e-06,3.519131901926124e-05,5.25762907846868,no
+A_published,PUBLISHED FACTOR (implementation error),Nitrogen Cycle,Tg N/year,1.2197301289171814e-07,0.00021818617791941966,0.05590318051071279,no
+A_published,PUBLISHED FACTOR (implementation error),Freshwater Use,Consumptive bluewater use [km³/year],0.00013806410619022173,0.014076527607704495,0.9808108223696818,no
+A_published,PUBLISHED FACTOR (implementation error),Atmospheric Aerosol Loading,Aerosol optical depth (AOD) [-],3.022891751400617e-08,3.871045092118736e-07,7.808980984373138,no
+A_published,PUBLISHED FACTOR (implementation error),Land-system Change,Land available for anthropogenic occupation [millon km2],1.518641482483184e-07,0.0002994781248539131,0.050709596342770766,no
+A_eq7,RECOMMENDED PRIMARY (pending author confirmation),Climate Change,Energy imbalance at top-of-atmosphere [W/m²],1.0827868784809166e-06,1.6684256052791533e-06,64.89872098910575,no
+A_eq7,RECOMMENDED PRIMARY (pending author confirmation),Change in Biosphere Integrity,Biodiversity Intactness Index [%],1.3012011163993518e-06,1.6684256052791534e-05,7.798975946438085,no
+A_eq7,RECOMMENDED PRIMARY (pending author confirmation),Ocean Acidification,Aragonite saturation state [Ωarag],2.373420523224554e-07,1.1478768164320573e-06,20.67661345928957,no
+A_eq7,RECOMMENDED PRIMARY (pending author confirmation),Stratospheric Ozone Depletion,Stratospheric ozone concentration [DU],4.584296057523533e-08,2.4192171276547722e-05,0.18949502320891812,no
+A_eq7,RECOMMENDED PRIMARY (pending author confirmation),Phosphorus Cycle,P-flow from freshwater systems into the ocean [Tg P/year],1.850229021853358e-06,1.6684256052791534e-05,11.089670501333417,no
+A_eq7,RECOMMENDED PRIMARY (pending author confirmation),Nitrogen Cycle,Tg N/year,1.2197301289171814e-07,0.0001034423875273075,0.11791395752492544,no
+A_eq7,RECOMMENDED PRIMARY (pending author confirmation),Freshwater Use,Consumptive bluewater use [km³/year],0.00013806410619022173,0.006673702421116613,2.068778280454427,no
+A_eq7,RECOMMENDED PRIMARY (pending author confirmation),Atmospheric Aerosol Loading,Aerosol optical depth (AOD) [-],3.022891751400617e-08,1.8352681658070686e-07,16.47111745149944,no
+A_eq7,RECOMMENDED PRIMARY (pending author confirmation),Land-system Change,Land available for anthropogenic occupation [millon km2],1.518641482483184e-07,0.00014198301900925593,0.10695937395049919,no
+A_eq7_price200,CONDITIONAL (unsourced price),Climate Change,Energy imbalance at top-of-atmosphere [W/m²],1.0827868784809166e-06,3.6231519532757664e-06,29.88521851814541,no
+A_eq7_price200,CONDITIONAL (unsourced price),Change in Biosphere Integrity,Biodiversity Intactness Index [%],1.3012011163993518e-06,3.623151953275766e-05,3.5913512134728687,no
+A_eq7_price200,CONDITIONAL (unsourced price),Ocean Acidification,Aragonite saturation state [Ωarag],2.373420523224554e-07,2.4927285438537272e-06,9.5213757995296,no
+A_eq7_price200,CONDITIONAL (unsourced price),Stratospheric Ozone Depletion,Stratospheric ozone concentration [DU],4.584296057523533e-08,5.2535703322498614e-05,0.08726058218697705,no
+A_eq7_price200,CONDITIONAL (unsourced price),Phosphorus Cycle,P-flow from freshwater systems into the ocean [Tg P/year],1.850229021853358e-06,3.623151953275766e-05,5.106683478126077,no
+A_eq7_price200,CONDITIONAL (unsourced price),Nitrogen Cycle,Tg N/year,1.2197301289171814e-07,0.0002246354211030975,0.05429821009204868,no
+A_eq7_price200,CONDITIONAL (unsourced price),Freshwater Use,Consumptive bluewater use [km³/year],0.00013806410619022173,0.014492607813103065,0.9526519172442873,no
+A_eq7_price200,CONDITIONAL (unsourced price),Atmospheric Aerosol Loading,Aerosol optical depth (AOD) [-],3.022891751400617e-08,3.985467148603343e-07,7.584786522352722,no
+A_eq7_price200,CONDITIONAL (unsourced price),Land-system Change,Land available for anthropogenic occupation [millon km2],1.518641482483184e-07,0.0003083302312237677,0.04925373280640277,no
+B_alt,"COMPANION, lower confidence",Climate Change,Energy imbalance at top-of-atmosphere [W/m²],1.0827868784809166e-06,5.034134724614654e-06,21.508897510958057,no
+B_alt,"COMPANION, lower confidence",Change in Biosphere Integrity,Biodiversity Intactness Index [%],1.3012011163993518e-06,5.0341347246146535e-05,2.5847562442798044,no
+B_alt,"COMPANION, lower confidence",Ocean Acidification,Aragonite saturation state [Ωarag],2.373420523224554e-07,3.4634846905348815e-06,6.852695291856525,no
+B_alt,"COMPANION, lower confidence",Stratospheric Ozone Depletion,Stratospheric ozone concentration [DU],4.584296057523533e-08,7.299495350691248e-05,0.06280291769881612,no
+B_alt,"COMPANION, lower confidence",Phosphorus Cycle,P-flow from freshwater systems into the ocean [Tg P/year],1.850229021853358e-06,5.0341347246146535e-05,3.67536651891053,no
+B_alt,"COMPANION, lower confidence",Nitrogen Cycle,Tg N/year,1.2197301289171814e-07,0.0003121163529261085,0.03907934068439997,no
+B_alt,"COMPANION, lower confidence",Freshwater Use,Consumptive bluewater use [km³/year],0.00013806410619022173,0.020136538898458615,0.6856397064382801,no
+B_alt,"COMPANION, lower confidence",Atmospheric Aerosol Loading,Aerosol optical depth (AOD) [-],3.022891751400617e-08,5.537548197076119e-07,5.458899216437944,no
+B_alt,"COMPANION, lower confidence",Land-system Change,Land available for anthropogenic occupation [millon km2],1.518641482483184e-07,0.000428404865064707,0.035448745014924274,no
+GVA1_valuechain,EQUIVALENT TO A_eq7,Climate Change,Energy imbalance at top-of-atmosphere [W/m²],1.0827868784809166e-06,1.6684256052791533e-06,64.89872098910575,no
+GVA1_valuechain,EQUIVALENT TO A_eq7,Change in Biosphere Integrity,Biodiversity Intactness Index [%],1.3012011163993518e-06,1.6684256052791534e-05,7.798975946438085,no
+GVA1_valuechain,EQUIVALENT TO A_eq7,Ocean Acidification,Aragonite saturation state [Ωarag],2.373420523224554e-07,1.1478768164320573e-06,20.67661345928957,no
+GVA1_valuechain,EQUIVALENT TO A_eq7,Stratospheric Ozone Depletion,Stratospheric ozone concentration [DU],4.584296057523533e-08,2.4192171276547722e-05,0.18949502320891812,no
+GVA1_valuechain,EQUIVALENT TO A_eq7,Phosphorus Cycle,P-flow from freshwater systems into the ocean [Tg P/year],1.850229021853358e-06,1.6684256052791534e-05,11.089670501333417,no
+GVA1_valuechain,EQUIVALENT TO A_eq7,Nitrogen Cycle,Tg N/year,1.2197301289171814e-07,0.0001034423875273075,0.11791395752492544,no
+GVA1_valuechain,EQUIVALENT TO A_eq7,Freshwater Use,Consumptive bluewater use [km³/year],0.00013806410619022173,0.006673702421116613,2.068778280454427,no
+GVA1_valuechain,EQUIVALENT TO A_eq7,Atmospheric Aerosol Loading,Aerosol optical depth (AOD) [-],3.022891751400617e-08,1.8352681658070686e-07,16.47111745149944,no
+GVA1_valuechain,EQUIVALENT TO A_eq7,Land-system Change,Land available for anthropogenic occupation [millon km2],1.518641482483184e-07,0.00014198301900925593,0.10695937395049919,no
+GVA2_direct_low,INVALID (key/factor mismatch),Climate Change,Energy imbalance at top-of-atmosphere [W/m²],1.0827868784809166e-06,6.727970559204787e-07,160.9381118648796,YES
+GVA2_direct_low,INVALID (key/factor mismatch),Change in Biosphere Integrity,Biodiversity Intactness Index [%],1.3012011163993518e-06,6.727970559204787e-06,19.340172566883933,no
+GVA2_direct_low,INVALID (key/factor mismatch),Ocean Acidification,Aragonite saturation state [Ωarag],2.373420523224554e-07,4.628843744732893e-07,51.274587221166,no
+GVA2_direct_low,INVALID (key/factor mismatch),Stratospheric Ozone Depletion,Stratospheric ozone concentration [DU],4.584296057523533e-08,9.75555731084694e-06,0.46991636781492513,no
+GVA2_direct_low,INVALID (key/factor mismatch),Phosphorus Cycle,P-flow from freshwater systems into the ocean [Tg P/year],1.850229021853358e-06,6.727970559204787e-06,27.50055169789634,no
+GVA2_direct_low,INVALID (key/factor mismatch),Nitrogen Cycle,Tg N/year,1.2197301289171814e-07,4.171341746706968e-05,0.29240714450694133,no
+GVA2_direct_low,INVALID (key/factor mismatch),Freshwater Use,Consumptive bluewater use [km³/year],0.00013806410619022173,0.0026911882236819147,5.130228535309622,no
+GVA2_direct_low,INVALID (key/factor mismatch),Atmospheric Aerosol Loading,Aerosol optical depth (AOD) [-],3.022891751400617e-08,7.400767615125266e-08,40.84565154055916,no
+GVA2_direct_low,INVALID (key/factor mismatch),Land-system Change,Land available for anthropogenic occupation [millon km2],1.518641482483184e-07,5.725502945883273e-05,0.2652415860819897,no
+GVA2_direct_high,INVALID (key/factor mismatch),Climate Change,Energy imbalance at top-of-atmosphere [W/m²],1.0827868784809166e-06,3.1281446509204776e-06,34.61434809807466,no
+GVA2_direct_high,INVALID (key/factor mismatch),Change in Biosphere Integrity,Biodiversity Intactness Index [%],1.3012011163993518e-06,3.1281446509204774e-05,4.15965775756714,no
+GVA2_direct_high,INVALID (key/factor mismatch),Ocean Acidification,Aragonite saturation state [Ωarag],2.373420523224554e-07,2.1521635198332884e-06,11.028067808752768,no
+GVA2_direct_high,INVALID (key/factor mismatch),Stratospheric Ozone Depletion,Stratospheric ozone concentration [DU],4.584296057523533e-08,4.535809743834692e-05,0.10106896709578142,no
+GVA2_direct_high,INVALID (key/factor mismatch),Phosphorus Cycle,P-flow from freshwater systems into the ocean [Tg P/year],1.850229021853358e-06,3.1281446509204774e-05,5.914780895151111,no
+GVA2_direct_high,INVALID (key/factor mismatch),Nitrogen Cycle,Tg N/year,1.2197301289171814e-07,0.00019394496835706962,0.06289052710413975,no
+GVA2_direct_high,INVALID (key/factor mismatch),Freshwater Use,Consumptive bluewater use [km³/year],0.00013806410619022173,0.01251257860368191,1.1034025084932968,no
+GVA2_direct_high,INVALID (key/factor mismatch),Atmospheric Aerosol Loading,Aerosol optical depth (AOD) [-],3.022891751400617e-08,3.4409591160125253e-07,8.785026643686555,no
+GVA2_direct_high,INVALID (key/factor mismatch),Land-system Change,Land available for anthropogenic occupation [millon km2],1.518641482483184e-07,0.0002662051097933326,0.0570477961021175,no
+AtP_gva,SENSITIVITY (normative),Climate Change,Energy imbalance at top-of-atmosphere [W/m²],1.0827868784809166e-06,7.314941524407298e-07,148.02399648282227,YES
+AtP_gva,SENSITIVITY (normative),Change in Biosphere Integrity,Biodiversity Intactness Index [%],1.3012011163993518e-06,7.314941524407299e-06,17.788264090119068,no
+AtP_gva,SENSITIVITY (normative),Ocean Acidification,Aragonite saturation state [Ωarag],2.373420523224554e-07,5.032679768792221e-07,47.16017374962335,no
+AtP_gva,SENSITIVITY (normative),Stratospheric Ozone Depletion,Stratospheric ozone concentration [DU],4.584296057523533e-08,1.0606665210390582e-05,0.4322089899691215,no
+AtP_gva,SENSITIVITY (normative),Phosphorus Cycle,P-flow from freshwater systems into the ocean [Tg P/year],1.850229021853358e-06,7.314941524407299e-06,25.29383202421806,no
+AtP_gva,SENSITIVITY (normative),Nitrogen Cycle,Tg N/year,1.2197301289171814e-07,4.535263745132525e-05,0.26894359346273033,no
+AtP_gva,SENSITIVITY (normative),Freshwater Use,Consumptive bluewater use [km³/year],0.00013806410619022173,0.0029259766097629192,4.718564930750029,no
+AtP_gva,SENSITIVITY (normative),Atmospheric Aerosol Loading,Aerosol optical depth (AOD) [-],3.022891751400617e-08,8.046435676848028e-08,37.56808446376287,no
+AtP_gva,SENSITIVITY (normative),Land-system Change,Land available for anthropogenic occupation [millon km2],1.518641482483184e-07,6.225015237270611e-05,0.24395787393269738,no
+AtP_fce,SENSITIVITY (normative),Climate Change,Energy imbalance at top-of-atmosphere [W/m²],1.0827868784809166e-06,3.7101707306537294e-06,29.184287114736907,no
+AtP_fce,SENSITIVITY (normative),Change in Biosphere Integrity,Biodiversity Intactness Index [%],1.3012011163993518e-06,3.71017073065373e-05,3.5071192429198024,no
+AtP_fce,SENSITIVITY (normative),Ocean Acidification,Aragonite saturation state [Ωarag],2.373420523224554e-07,2.5525974626897654e-06,9.298060340166577,no
+AtP_fce,SENSITIVITY (normative),Stratospheric Ozone Depletion,Stratospheric ozone concentration [DU],4.584296057523533e-08,5.3797475594479076e-05,0.0852139623070714,no
+AtP_fce,SENSITIVITY (normative),Phosphorus Cycle,P-flow from freshwater systems into the ocean [Tg P/year],1.850229021853358e-06,3.71017073065373e-05,4.986910727764133,no
+AtP_fce,SENSITIVITY (normative),Nitrogen Cycle,Tg N/year,1.2197301289171814e-07,0.00023003058530053123,0.053024693534715124,no
+AtP_fce,SENSITIVITY (normative),Freshwater Use,Consumptive bluewater use [km³/year],0.00013806410619022173,0.014840682922614918,0.9303083079811191,no
+AtP_fce,SENSITIVITY (normative),Atmospheric Aerosol Loading,Aerosol optical depth (AOD) [-],3.022891751400617e-08,4.0811878037191025e-07,7.406892053940566,no
+AtP_fce,SENSITIVITY (normative),Land-system Change,Land available for anthropogenic occupation [millon km2],1.518641482483184e-07,0.0003157355291786324,0.04809853000813186,no
+GF_climate,SENSITIVITY (normative; climate only),Climate Change,Energy imbalance at top-of-atmosphere [W/m²],1.0827868784809166e-06,1.8202102719049724e-06,59.4869117702378,no
+GF_climate,SENSITIVITY (normative; climate only),Change in Biosphere Integrity,Biodiversity Intactness Index [%],1.3012011163993518e-06,,,
+GF_climate,SENSITIVITY (normative; climate only),Ocean Acidification,Aragonite saturation state [Ωarag],2.373420523224554e-07,,,
+GF_climate,SENSITIVITY (normative; climate only),Stratospheric Ozone Depletion,Stratospheric ozone concentration [DU],4.584296057523533e-08,,,
+GF_climate,SENSITIVITY (normative; climate only),Phosphorus Cycle,P-flow from freshwater systems into the ocean [Tg P/year],1.850229021853358e-06,,,
+GF_climate,SENSITIVITY (normative; climate only),Nitrogen Cycle,Tg N/year,1.2197301289171814e-07,,,
+GF_climate,SENSITIVITY (normative; climate only),Freshwater Use,Consumptive bluewater use [km³/year],0.00013806410619022173,,,
+GF_climate,SENSITIVITY (normative; climate only),Atmospheric Aerosol Loading,Aerosol optical depth (AOD) [-],3.022891751400617e-08,,,
+GF_climate,SENSITIVITY (normative; climate only),Land-system Change,Land available for anthropogenic occupation [millon km2],1.518641482483184e-07,,,

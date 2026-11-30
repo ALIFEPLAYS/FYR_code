@@ -1,0 +1,13 @@
+{
+ "manufacturing__chilled_water||baseline_supply": {
+  "Climate Change": 1.210146328155573e-16,
+  "Ocean Acidification": 1.88187710631439e-17,
+  "Change in Biosphere Integrity": 1.4672270265409075e-14,
+  "Phosphorus Cycle": 6.945901102114053e-17,
+  "Atmospheric Aerosol Loading": 2.4581048029965735e-18,
+  "Freshwater Use": 1.3976193828966784e-11,
+  "Stratospheric Ozone Depletion": 2.4585950789499883e-16,
+  "Land-system Change": 3.909015077659686e-18,
+  "Nitrogen Cycle": 5.593816554607063e-18
+ }
+}

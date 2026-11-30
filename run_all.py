@@ -14,22 +14,22 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parent
-EXTRACTION = ROOT / "SuperPro_Reports_Data_Extraction"
+EXTRACTION = ROOT / "01_SuperPro"
 PROCESSED = EXTRACTION / "data" / "processed"
-LCA_OUTPUT = ROOT / "LCA" / "outputs" / "master_lca_route_factor_database_ecoinvent_3_12.xlsx"
-SUPPLY_OUTPUT = ROOT / "mAb_SupplyChain_model" / "results" / "mab_supply_chain_superpro_v2_results.csv"
-SUPPLY_SUPPLIED = ROOT / "mAb_SupplyChain_model" / "mab_supply_chain_superpro_v2_results.csv"
+LCA_OUTPUT = ROOT / "02_LCA" / "outputs" / "master_lca_route_factor_database_ecoinvent_3_12.xlsx"
+SUPPLY_OUTPUT = ROOT / "03_Sequential_Modelling/Supply_Chain" / "results" / "mab_supply_chain_superpro_v2_results.csv"
+SUPPLY_SUPPLIED = ROOT / "03_Sequential_Modelling/Supply_Chain" / "mab_supply_chain_superpro_v2_results.csv"
 
 
 def required_inputs(args: argparse.Namespace) -> list[Path]:
     paths = [
         PROCESSED / "SP_master_dataset.xlsx",  # curated input; neither notebook builds it
-        ROOT / "MILP" / "inputs" / "polymer_route_eligibility_20260722.xlsx",
-        ROOT / "parameters" / "MILP_central_params.json",
-        ROOT / "parameters" / "MILP_scenarios.json",
-        ROOT / "parameters" / "MILP_stochastic_optimisation_parameters.json",
-        ROOT / "parameters" / "MILP_OAT_sensitivity_analysis_parameters.json",
-        ROOT / "parameters" / "lca_parameters.json",
+        ROOT / "03_Sequential_Modelling/Industrial_Symbiosis" / "inputs" / "polymer_route_eligibility_20260722.xlsx",
+        ROOT / "03_Sequential_Modelling/parameters" / "MILP_central_params.json",
+        ROOT / "03_Sequential_Modelling/parameters" / "MILP_scenarios.json",
+        ROOT / "03_Sequential_Modelling/parameters" / "MILP_stochastic_optimisation_parameters.json",
+        ROOT / "03_Sequential_Modelling/parameters" / "MILP_OAT_sensitivity_analysis_parameters.json",
+        ROOT / "02_LCA" / "lca_parameters.json",
         SUPPLY_SUPPLIED,  # the reviewed high/high/low allocation used by the downstream MILP
     ]
     if args.skip_extraction:
@@ -44,10 +44,10 @@ def required_inputs(args: argparse.Namespace) -> list[Path]:
                 paths.append(EXTRACTION / "rawSP_reports" / f"*{report}*.xls[x]")
     if args.electricity:
         paths.extend([
-            ROOT / "electricity" / "input_data" / "Annex_M_assumptions_growth_price.ods",
-            ROOT / "electricity" / "input_data" / "fes2025_es1_v006.csv",
-            ROOT / "electricity" / "inputs" / "polymer_value_scenarios.csv",
-            ROOT / "electricity" / "inputs" / "technology_mapping.csv",
+            ROOT / "05_Joint_MILP/electricity_scenarios/Annex_M_assumptions_growth_price.ods",
+            ROOT / "02_LCA/Electricity" / "input_data" / "fes2025_es1_v006.csv",
+            ROOT / "05_Joint_MILP/electricity_scenarios/polymer_value_scenarios.csv",
+            ROOT / "02_LCA/Electricity" / "inputs" / "technology_mapping.csv",
         ])
     return paths
 
@@ -200,14 +200,14 @@ def main() -> int:
     if missing:
         return 2
 
-    log_dir = ROOT / "run_logs" / datetime.now().strftime("%Y%m%d_%H%M%S_%f")
+    log_dir = ROOT / "06_Archive/Run_Logs" / datetime.now().strftime("%Y%m%d_%H%M%S_%f")
     log_dir.mkdir(parents=True, exist_ok=False)
     print(f"Logs: {log_dir}")
     env = os.environ.copy()
     env["IS_MILP_BACKEND"] = args.backend
     env["IS_SUPPLY_CHAIN_FILE"] = str(supply)
-    env["IS_MAIN_RESULT_DIR"] = str(ROOT / "MILP/results/ecosystem_master_20261015")
-    env["IS_ROUTING_OUTPUT_DIR"] = str(ROOT / "MILP/results/ecosystem_routing_20261015")
+    env["IS_MAIN_RESULT_DIR"] = str(ROOT / "03_Sequential_Modelling/Industrial_Symbiosis/results/ecosystem_master_20261015")
+    env["IS_ROUTING_OUTPUT_DIR"] = str(ROOT / "03_Sequential_Modelling/Industrial_Symbiosis/results/ecosystem_routing_20261015")
     env["IS_SCENARIO_RUN_TAG"] = "20260729"
     py = sys.executable
 
@@ -232,13 +232,13 @@ def main() -> int:
         )
 
         def lca_work() -> None:
-            command("lca_validate", "LCA/run_lca_pipeline.py", "--validate-inputs", *lca_args)
-            command("lca", "LCA/run_lca_pipeline.py", *lca_args)
+            command("lca_validate", "02_LCA/run_lca_pipeline.py", "--validate-inputs", *lca_args)
+            command("lca", "02_LCA/run_lca_pipeline.py", *lca_args)
             require_output(LCA_OUTPUT, "LCA")
 
         def supply_work() -> None:
             if not args.skip_supply_chain:
-                command("supply_chain", "mAb_SupplyChain_model/mAb_SupplyChain_v1.py")
+                command("supply_chain", "03_Sequential_Modelling/Supply_Chain/mAb_SupplyChain_v1.py")
                 require_output(SUPPLY_OUTPUT, "fresh supply-chain solve")
             require_output(SUPPLY_SUPPLIED, "canonical supply-chain allocation")
 
@@ -271,10 +271,10 @@ def main() -> int:
                     "see supply_allocation_comparison.txt. The central MILP was not started."
                 )
 
-        command("milp_central", "MILP/code/run_master_MILP.py")
-        require_output(ROOT / "MILP/results/ecosystem_master_20261015/case_summary.csv", "central MILP")
-        command("milp_routing", "MILP/code/routing_comparison.py")
-        command("milp_pareto", "MILP/code/run_epsilon_constraint_pareto.py")
+        command("milp_central", "03_Sequential_Modelling/Industrial_Symbiosis/code/run_master_MILP.py")
+        require_output(ROOT / "03_Sequential_Modelling/Industrial_Symbiosis/results/ecosystem_master_20261015/case_summary.csv", "central MILP")
+        command("milp_routing", "03_Sequential_Modelling/Industrial_Symbiosis/code/routing_comparison.py")
+        command("milp_pareto", "03_Sequential_Modelling/Industrial_Symbiosis/code/run_epsilon_constraint_pareto.py")
 
         if args.electricity:
             for name, script, extra in (
@@ -283,25 +283,25 @@ def main() -> int:
                 ("electricity_refinement", "run_publication_refinement.py", ()),
                 ("electricity_roadmap", "run_transition_roadmap.py", ()),
                 ("electricity_extend_policy", "extend_central_to_2050.py", (
-                    "--module", str(ROOT / "electricity"), "--output", str(ROOT / "electricity/outputs"), "--force",
+                    "--module", str(ROOT / "02_LCA/Electricity"), "--output", str(ROOT / "02_LCA/Electricity/outputs"), "--force",
                 )),
                 ("electricity_extend_private", "extend_central_to_2050.py", (
-                    "--module", str(ROOT / "electricity"), "--output", str(ROOT / "electricity/outputs"),
+                    "--module", str(ROOT / "02_LCA/Electricity"), "--output", str(ROOT / "02_LCA/Electricity/outputs"),
                     "--objective", "cost", "--force",
                 )),
                 ("electricity_export_efw", "export_efw_2050.py", (
-                    "--module", str(ROOT / "electricity"), "--output", str(ROOT / "electricity/outputs"),
+                    "--module", str(ROOT / "02_LCA/Electricity"), "--output", str(ROOT / "02_LCA/Electricity/outputs"),
                 )),
                 ("electricity_validate_results", "validate_results.py", ()),
                 ("electricity_validate_roadmap", "validate_roadmap.py", ()),
             ):
-                command(name, f"electricity/code/{script}", *extra)
+                command(name, f"02_LCA/Electricity/code/{script}", *extra)
 
         quick = ("--quick",) if args.quick else ()
-        command("milp_oat", "MILP/code/run_oat_decision_boundaries.py", "--backend", args.backend, *quick)
-        command("milp_sobol_qmc", "MILP/code/run_stochastic_optimisation.py", "--backend", args.backend, *quick)
-        command("milp_scenarios", "MILP/code/run_scenario_MILP.py")
-        command("milp_figure_data", "MILP/code/export_figure_data.py")
+        command("milp_oat", "03_Sequential_Modelling/Industrial_Symbiosis/code/run_oat_decision_boundaries.py", "--backend", args.backend, *quick)
+        command("milp_sobol_qmc", "03_Sequential_Modelling/Industrial_Symbiosis/code/run_stochastic_optimisation.py", "--backend", args.backend, *quick)
+        command("milp_scenarios", "03_Sequential_Modelling/Industrial_Symbiosis/code/run_scenario_MILP.py")
+        command("milp_figure_data", "03_Sequential_Modelling/Industrial_Symbiosis/code/export_figure_data.py")
     except (Exception, KeyboardInterrupt) as exc:
         print(f"\nRun stopped: {exc}\nLogs: {log_dir}", file=sys.stderr)
         return 1

@@ -1,0 +1,12 @@
+{
+  "factors": {
+    "file": "07_PB/lcia/PB_LCIA_perkg.xlsx",
+    "sha256": "2ce5c7557accf6f6bc99465e9d4f9cdb6a254444ef0ad5e79ad845e7ad8c0d52"
+  },
+  "master_workbook_sha256": "7700c3575d016f2c5d20e194caa9ecd7dffc6cc94a7077783320b872ad82cb5b",
+  "decisions_sha256": {
+    "site_decisions.csv": "d1597f803fd24f568be42c57bb1b4eaa75181c8bb793df91cd8cda4156a8dc0d",
+    "polymer_routing.csv": "5c4ed2d6222cb7c9e3e87f48b943a53172a23e5df4c9637af5ebee33a8389ff1"
+  },
+  "accounting": "Alfie jointmodel_MILP calculate_planetary_boundary_impacts (a183674), saved decisions"
+}

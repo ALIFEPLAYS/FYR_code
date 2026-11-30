@@ -1,0 +1,12 @@
+.runtime/
+__pycache__/
+results/private/
+
+# Local licensed-data derivatives and audit outputs
+results_v2/
+
+# Existing spreadsheet exports and their local licensed-data derivatives.
+exports/
+
+# Archived characterisation pipeline outputs (were ignored at 07_PB/results/ before the 24 Nov 2026 move)
+archive/lcia_ahmed_20261124/results/

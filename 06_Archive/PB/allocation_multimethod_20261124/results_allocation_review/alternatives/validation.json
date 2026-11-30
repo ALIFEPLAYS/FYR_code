@@ -1,0 +1,104 @@
+{
+ "passed": true,
+ "checks": [
+  {
+   "check": "published_tgva_reproduced_by_implementation",
+   "passed": true,
+   "detail": "all sectors, max rel error 3.30e-12"
+  },
+  {
+   "check": "published_tgva_not_eq7",
+   "passed": true,
+   "detail": "Eq. 7 differs from published by up to 257435878980497120.00 (relative); median Eq.7/published 1.762"
+  },
+  {
+   "check": "published_tfce_reproduced_by_implementation",
+   "passed": true,
+   "detail": "max rel error 1.25e-13"
+  },
+  {
+   "check": "target_factor_matches_workbook",
+   "passed": true,
+   "detail": "regional reconstruction of GB Chemicals nec equals Allocation Factors_2022.xlsx"
+  },
+  {
+   "check": "eq7_total_gva_equals_output",
+   "passed": true,
+   "detail": "m_eq7 x GVA = 44744.27 vs output 44744.27"
+  },
+  {
+   "check": "alpha_sums_to_one",
+   "passed": true,
+   "detail": "input-origin shares"
+  },
+  {
+   "check": "eq7_factor_sum_equals_output_to_gva",
+   "passed": true,
+   "detail": "sum of Eq.7 factors 1.968 vs world output/GVA 2.007"
+  },
+  {
+   "check": "population_weights_sum_to_one",
+   "passed": true,
+   "detail": "sum 1.000089"
+  }
+ ],
+ "extra": {
+  "gva_low": 55.35689676211642,
+  "gva_high": 257.3798130865168,
+  "plant_scale": 7.115702479338842,
+  "atp_weight_GB": 0.0007391103162007775,
+  "gf_weight_GB": 0.009153206463675687,
+  "pop_weight_GB": 0.008525459,
+  "atp_alpha": 0.33265121213883003
+ },
+ "all_sector_checks": {
+  "tgva_implemented_vs_published_max_rel_error": 3.3002489630007403e-12,
+  "tgva_eq7_vs_published_max_rel_error": 2.5743587898049712e+17,
+  "tgva_implemented_worst": [
+   {
+    "region": "LU",
+    "sector": "Manufacture of wearing apparel; dressing and dyeing of fur (18)",
+    "published": 2.059750401487613e-09,
+    "model": 2.059750401480815e-09,
+    "gross_output": 9.79122829921
+   },
+   {
+    "region": "GB",
+    "sector": "Manufacture of tobacco products (16)",
+    "published": 1.375914257961704e-05,
+    "model": 1.375914257965385e-05,
+    "gross_output": 1494.34568164
+   },
+   {
+    "region": "NO",
+    "sector": "Steam and hot water supply",
+    "published": 5.014443278279029e-10,
+    "model": 5.014443278267555e-10,
+    "gross_output": 139.67391582
+   },
+   {
+    "region": "MX",
+    "sector": "Mining of lead, zinc and tin ores and concentrates",
+    "published": 3.69328226233187e-13,
+    "model": 3.693282262339563e-13,
+    "gross_output": 0.221001926365
+   },
+   {
+    "region": "ES",
+    "sector": "Extraction of natural gas and services related to natural gas extraction, excluding surveying",
+    "published": 4.991112777531771e-08,
+    "model": 4.9911127775217285e-08,
+    "gross_output": 39.3014881545
+   }
+  ],
+  "tgva_eq7_over_published_median": 1.7616583992532138,
+  "tfce_implemented_vs_published_max_rel_error": 1.254552017826427e-13,
+  "sectors_with_output_but_zero_direct_FCE": 146,
+  "sectors_zero_published_tFCE_but_positive_alternative": 141,
+  "sum_tgva_published": 8.861770742045648,
+  "sum_tgva_eq7": 1.9680060017734102,
+  "world_output_over_gva": 2.0071505697819316,
+  "sum_tfce_published": 4.61631521867785,
+  "sum_tfce_alternative": 2.751788509234753
+ }
+}

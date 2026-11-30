@@ -1,0 +1,10 @@
+category,unit,global_sos,annual_impact,total_gva_budget,total_gva_pct,exceeded
+Climate Change,Energy imbalance at top-of-atmosphere [W/m²],1.0,6.59556e-07,1.66843e-06,39.5317,no
+Ocean Acidification,Aragonite saturation state [Ωₐᵣₐ],0.688,1.44942e-07,1.14788e-06,12.627,no
+Atmospheric Aerosol Loading,Aerosol optical depth (AOD) [-],0.11,2.0741e-08,1.83527e-07,11.3014,no
+Phosphorus Cycle,P-flow from freshwater systems into the ocean [Tg P/year],10.0,1.30499e-06,1.66843e-05,7.8217,no
+Change in Biosphere Integrity,Biodiversity Intactness Index [%],10.0,8.00133e-07,1.66843e-05,4.7957,no
+Freshwater Use,Consumptive bluewater use [km³/year],4000.0,9.7565e-05,0.0066737,1.4619,no
+Stratospheric Ozone Depletion,Stratospheric ozone concentration [DU],14.5,2.46633e-08,2.41922e-05,0.1019,no
+Land-system Change,Land available for anthropogenic occupation [millon km²],85.1,1.12835e-07,0.000141983,0.0795,no
+Nitrogen Cycle,Industrial and intentional biological fixation of N [Tg N/year],62.0,7.61931e-08,0.000103442,0.0737,no

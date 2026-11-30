@@ -1,0 +1,90 @@
+{
+ "sut_plastic__TPE||incineration_all": {
+  "Climate Change": 1.0803872885096523e-12,
+  "Ocean Acidification": 2.415073991657818e-13,
+  "Change in Biosphere Integrity": 1.0812617225462523e-12,
+  "Phosphorus Cycle": 6.743330312415301e-13,
+  "Atmospheric Aerosol Loading": 8.306765407375038e-15,
+  "Freshwater Use": 4.4303520985035464e-11,
+  "Stratospheric Ozone Depletion": 6.92535651004371e-14,
+  "Land-system Change": 5.6536942691706935e-14,
+  "Nitrogen Cycle": 1.0546695942827365e-13
+ },
+ "sut_plastic__TPE||incineration_efw_heat_electricity": {
+  "Climate Change": 1.037255740169798e-12,
+  "Ocean Acidification": 2.321590003108239e-13,
+  "Change in Biosphere Integrity": 1.0287116399158522e-12,
+  "Phosphorus Cycle": 6.590596079472533e-13,
+  "Atmospheric Aerosol Loading": 7.385635629893749e-15,
+  "Freshwater Use": 4.3320902736236566e-11,
+  "Stratospheric Ozone Depletion": 6.809408262081975e-14,
+  "Land-system Change": 5.5304641325691296e-14,
+  "Nitrogen Cycle": 1.0417539767472372e-13
+ },
+ "sut_plastic__TPE||landfill_all": {
+  "Climate Change": 5.855146824934881e-13,
+  "Ocean Acidification": 1.2595520815495263e-13,
+  "Change in Biosphere Integrity": 6.854282431113797e-13,
+  "Phosphorus Cycle": 6.885909833111447e-13,
+  "Atmospheric Aerosol Loading": 9.429265729792408e-15,
+  "Freshwater Use": 4.1589516511930915e-11,
+  "Stratospheric Ozone Depletion": 5.784772120610399e-14,
+  "Land-system Change": 6.126366289380765e-14,
+  "Nitrogen Cycle": 1.0679841613721602e-13
+ },
+ "sut_plastic__TPE||mechanical_recycling_main_residual_incineration": {
+  "Climate Change": 4.255731571888518e-13,
+  "Ocean Acidification": 9.2168307276187e-14,
+  "Change in Biosphere Integrity": 4.833569478659495e-13,
+  "Phosphorus Cycle": 4.769986020278386e-13,
+  "Atmospheric Aerosol Loading": 6.423522197172817e-15,
+  "Freshwater Use": 2.231255931316439e-11,
+  "Stratospheric Ozone Depletion": 2.858628543305467e-14,
+  "Land-system Change": 3.062729595901164e-14,
+  "Nitrogen Cycle": 5.170017168420518e-14
+ },
+ "sut_plastic__Other||incineration_all": {
+  "Climate Change": 1.0502678674487018e-12,
+  "Ocean Acidification": 2.3664024290282335e-13,
+  "Change in Biosphere Integrity": 1.0423126914417317e-12,
+  "Phosphorus Cycle": 4.618070893453182e-13,
+  "Atmospheric Aerosol Loading": 7.571916414796085e-15,
+  "Freshwater Use": 5.380778313653827e-11,
+  "Stratospheric Ozone Depletion": 3.699715037621981e-14,
+  "Land-system Change": 3.377549613099226e-14,
+  "Nitrogen Cycle": 4.9918239181855144e-14
+ },
+ "sut_plastic__Other||incineration_efw_heat_electricity": {
+  "Climate Change": 1.007136319109919e-12,
+  "Ocean Acidification": 2.2729184404809076e-13,
+  "Change in Biosphere Integrity": 9.89762608269424e-13,
+  "Phosphorus Cycle": 4.4653366603169146e-13,
+  "Atmospheric Aerosol Loading": 6.650786637630332e-15,
+  "Freshwater Use": 5.282516488776915e-11,
+  "Stratospheric Ozone Depletion": 3.58376678965616e-14,
+  "Land-system Change": 3.254319402744722e-14,
+  "Nitrogen Cycle": 4.8626677423197965e-14
+ },
+ "sut_plastic__Other||landfill_all": {
+  "Climate Change": 5.55395261477863e-13,
+  "Ocean Acidification": 1.2108805190219505e-13,
+  "Change in Biosphere Integrity": 6.46479211703374e-13,
+  "Phosphorus Cycle": 4.760650414989407e-13,
+  "Atmospheric Aerosol Loading": 8.694416739855893e-15,
+  "Freshwater Use": 5.1093778665656044e-11,
+  "Stratospheric Ozone Depletion": 2.5591306482522253e-14,
+  "Land-system Change": 3.8502215811101077e-14,
+  "Nitrogen Cycle": 5.124969589757685e-14
+ },
+ "sut_plastic__Other||mechanical_recycling_main_residual_incineration": {
+  "Climate Change": 1.1025561768678408e-12,
+  "Ocean Acidification": 2.4791090063229725e-13,
+  "Change in Biosphere Integrity": 1.1074436774640086e-12,
+  "Phosphorus Cycle": 4.817653173761274e-13,
+  "Atmospheric Aerosol Loading": 8.782872331643824e-15,
+  "Freshwater Use": 5.508067347976496e-11,
+  "Stratospheric Ozone Depletion": 3.8478815644812325e-14,
+  "Land-system Change": 3.53812661347893e-14,
+  "Nitrogen Cycle": 5.161327756336845e-14
+ }
+}

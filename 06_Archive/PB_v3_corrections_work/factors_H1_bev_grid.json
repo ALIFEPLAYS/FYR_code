@@ -1,0 +1,13 @@
+{
+ "battery_electric_articulated_hgv||BEV central, GB grid MV": {
+  "Climate Change": 2.3685712613726825e-13,
+  "Ocean Acidification": 5.157236103478878e-14,
+  "Change in Biosphere Integrity": 3.7389658118352985e-13,
+  "Phosphorus Cycle": 2.2012985525638302e-13,
+  "Atmospheric Aerosol Loading": 1.121935884337173e-14,
+  "Freshwater Use": 1.1996915560747374e-11,
+  "Stratospheric Ozone Depletion": 6.0018946620214176e-15,
+  "Land-system Change": 1.5632879780458068e-13,
+  "Nitrogen Cycle": 4.338259212673639e-14
+ }
+}

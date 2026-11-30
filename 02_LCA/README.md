@@ -7,3 +7,5 @@ Run the two commands in the root README. The runner loads `../parameters/lca_par
 The functional unit is one 1,000 L single-use mAb batch. The background model is the configured ecoinvent 3.12 cut-off project. The parameter JSON retains the source references and scientific settings. Positive route factors are burdens and negative values are credits. The stage breakdown must not be added to the net factors again.
 
 `--validate-inputs` passed on the supplied workbooks during packaging. It found 873.168 kg modelled SUT polymer per batch, 12.83 kg residual biomass per batch, and three unmapped SUT rows. Those rows need scientific review before claiming complete inventory coverage.
+
+The canonical LCA settings are `lca_parameters.json` in this folder. `Electricity` holds power supply datasets, mappings, generated factors and the scripts that couple the existing electricity scenarios to the model. Prospective market and scenario inputs are linked from `05_Joint_MILP/electricity_scenarios`.

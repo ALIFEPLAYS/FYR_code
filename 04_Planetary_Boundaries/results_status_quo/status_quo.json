@@ -1,0 +1,60 @@
+{
+  "method": "Ehrenstein et al. 2020 Eq. 2, incumbent = GB Chemicals nec at network output value",
+  "V_net_EUR_M": 378.4,
+  "eq7_share_for_comparison": 1.6684986982577334e-06,
+  "indicators": {
+    "Climate Change": {
+      "sq_share": 2.4643866211164528e-06,
+      "share_vs_eq7": 1.4770084170217186,
+      "sq_budget": 2.4643866211164528e-06,
+      "I_net": 6.595564987572855e-07,
+      "sq_util_pct": 26.76351563937981,
+      "status": "computed",
+      "global_transgression_T": 9.478380410786349,
+      "network_over_incumbent": 0.02823638056236176
+    },
+    "Ocean Acidification": {
+      "sq_share": 2.535212317020671e-06,
+      "share_vs_eq7": 1.5194571740858835,
+      "sq_budget": 1.7442260741102215e-06,
+      "I_net": 1.4494201299453923e-07,
+      "sq_util_pct": 8.309818041705299,
+      "status": "computed",
+      "global_transgression_T": 2.9499531557174152,
+      "network_over_incumbent": 0.028169322030079456
+    },
+    "Freshwater Use": {
+      "sq_share": 1.837689071137795e-06,
+      "share_vs_eq7": 1.1014027598923104,
+      "sq_budget": 0.0073507562845511795,
+      "I_net": 9.756503395462276e-05,
+      "sq_util_pct": 1.3272788564582352,
+      "status": "computed",
+      "global_transgression_T": 0.4810890996976681,
+      "network_over_incumbent": 0.02758904446790293
+    },
+    "Phosphorus Cycle": {
+      "sq_share": 1.468163698376567e-06,
+      "share_vs_eq7": 0.8799309822115182,
+      "sq_budget": 1.468163698376567e-05,
+      "I_net": 1.3049890907658186e-06,
+      "sq_util_pct": 8.88858028712207,
+      "status": "indicative proxy"
+    },
+    "Nitrogen Cycle": {
+      "sq_share": 2.1041344875758415e-06,
+      "share_vs_eq7": 1.2610944735965357,
+      "sq_budget": 0.00013045633822970218,
+      "I_net": 7.619305120370817e-08,
+      "sq_util_pct": 0.05840502058976281,
+      "status": "indicative proxy"
+    }
+  },
+  "source_sha256": {
+    "x.txt": "569fbfef627b42c504d586d9bb7f24319b5b38bac4c3028af31081ec93ea01c8",
+    "A.txt": "f847a530a3bbbcc85eb63c447829b3bde301b93d327b95e74770b77ea623b16d",
+    "air_emissions/F.txt": "69de055c5a73571c2750ee891378e1a6bf85fbebcd57fa476419d7b3c522b64b",
+    "water/F.txt": "f13a676ad8442aa4ab9a94e02bc71bc97d8b185c9d6d3f6cd7f90924d3fc6c47",
+    "nutrients/F.txt": "d83df82709fd400adf3696b9de968cf22e1fe29c9fd7437a01db901c92275ff5"
+  }
+}

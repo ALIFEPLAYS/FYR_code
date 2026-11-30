@@ -1,0 +1,90 @@
+{
+ "sut_plastic__TPE||incineration_all": {
+  "Climate Change": 2.1273385979243794e-12,
+  "Ocean Acidification": 4.673321394101643e-13,
+  "Change in Biosphere Integrity": 2.2749490005874e-12,
+  "Phosphorus Cycle": 2.0095933456933028e-12,
+  "Atmospheric Aerosol Loading": 2.4529840495913856e-14,
+  "Freshwater Use": 1.244078379420638e-10,
+  "Stratospheric Ozone Depletion": 1.8181053568119292e-13,
+  "Land-system Change": 1.6816947091655546e-13,
+  "Nitrogen Cycle": 3.155067648228997e-13
+ },
+ "sut_plastic__TPE||incineration_efw_heat_electricity": {
+  "Climate Change": 2.084207049584525e-12,
+  "Ocean Acidification": 4.579837405552064e-13,
+  "Change in Biosphere Integrity": 2.222398917957e-12,
+  "Phosphorus Cycle": 1.9943199223990258e-12,
+  "Atmospheric Aerosol Loading": 2.360871071843257e-14,
+  "Freshwater Use": 1.234252196932649e-10,
+  "Stratospheric Ozone Depletion": 1.8065105320157557e-13,
+  "Land-system Change": 1.6693716955053983e-13,
+  "Nitrogen Cycle": 3.1421520306934974e-13
+ },
+ "sut_plastic__TPE||landfill_all": {
+  "Climate Change": 1.6324659919082154e-12,
+  "Ocean Acidification": 3.517799483993351e-13,
+  "Change in Biosphere Integrity": 1.8791155211525273e-12,
+  "Phosphorus Cycle": 2.023851297762917e-12,
+  "Atmospheric Aerosol Loading": 2.5652340818331226e-14,
+  "Freshwater Use": 1.2169383346895925e-10,
+  "Stratospheric Ozone Depletion": 1.704046917868598e-13,
+  "Land-system Change": 1.7289619111865618e-13,
+  "Nitrogen Cycle": 3.1683822153184205e-13
+ },
+ "sut_plastic__TPE||mechanical_recycling_main_residual_incineration": {
+  "Climate Change": 8.789030741654289e-13,
+  "Ocean Acidification": 1.8995041980200464e-13,
+  "Change in Biosphere Integrity": 1.0002235392577665e-12,
+  "Phosphorus Cycle": 1.0551663181854562e-12,
+  "Atmospheric Aerosol Loading": 1.3448113710510127e-14,
+  "Freshwater Use": 5.699772855555767e-11,
+  "Stratospheric Ozone Depletion": 7.732345369452195e-14,
+  "Land-system Change": 7.896418068037106e-14,
+  "Nitrogen Cycle": 1.4264740742007827e-13
+ },
+ "sut_plastic__Other||incineration_all": {
+  "Climate Change": 1.4272755438242996e-12,
+  "Ocean Acidification": 3.179598418393314e-13,
+  "Change in Biosphere Integrity": 1.4721600615787279e-12,
+  "Phosphorus Cycle": 9.42634978838506e-13,
+  "Atmospheric Aerosol Loading": 1.3413853654662561e-14,
+  "Freshwater Use": 8.265338668280652e-11,
+  "Stratospheric Ozone Depletion": 7.752897029652674e-14,
+  "Land-system Change": 7.397442390874232e-14,
+  "Nitrogen Cycle": 1.2555367539185239e-13
+ },
+ "sut_plastic__Other||incineration_efw_heat_electricity": {
+  "Climate Change": 1.3841439954855169e-12,
+  "Ocean Acidification": 3.086114429845988e-13,
+  "Change in Biosphere Integrity": 1.4196099784064203e-12,
+  "Phosphorus Cycle": 9.273615555248791e-13,
+  "Atmospheric Aerosol Loading": 1.2492723877496806e-14,
+  "Freshwater Use": 8.16707684340374e-11,
+  "Stratospheric Ozone Depletion": 7.636948781686853e-14,
+  "Land-system Change": 7.274212180519728e-14,
+  "Nitrogen Cycle": 1.242621136331952e-13
+ },
+ "sut_plastic__Other||landfill_all": {
+  "Climate Change": 9.324029378534608e-13,
+  "Ocean Acidification": 2.0240765083870308e-13,
+  "Change in Biosphere Integrity": 1.0763265818403702e-12,
+  "Phosphorus Cycle": 9.568929309921285e-13,
+  "Atmospheric Aerosol Loading": 1.453635397972237e-14,
+  "Freshwater Use": 7.99393822119243e-11,
+  "Stratospheric Ozone Depletion": 6.612312640282919e-14,
+  "Land-system Change": 7.870114358885113e-14,
+  "Nitrogen Cycle": 1.268851321075741e-13
+ },
+ "sut_plastic__Other||mechanical_recycling_main_residual_incineration": {
+  "Climate Change": 1.4795638532434386e-12,
+  "Ocean Acidification": 3.292304995688053e-13,
+  "Change in Biosphere Integrity": 1.5372910476010048e-12,
+  "Phosphorus Cycle": 9.625932068693152e-13,
+  "Atmospheric Aerosol Loading": 1.4624809571510298e-14,
+  "Freshwater Use": 8.392627702603321e-11,
+  "Stratospheric Ozone Depletion": 7.901063556511925e-14,
+  "Land-system Change": 7.558019391253935e-14,
+  "Nitrogen Cycle": 1.272487137733657e-13
+ }
+}

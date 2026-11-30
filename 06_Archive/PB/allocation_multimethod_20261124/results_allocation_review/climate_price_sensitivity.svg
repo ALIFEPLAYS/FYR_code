@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+<style>.bg{fill:#fcfcfb}.t1{fill:#0b0b0b}.t2{fill:#52514e}.grid{stroke:#e4e3df}.ref{stroke:#0b0b0b}.ring{stroke:#fcfcfb;stroke-width:2}.l0{stroke:#2a78d6;fill:none}.s0{fill:#2a78d6;}.l1{stroke:#1baf7a;fill:none}.s1{fill:#1baf7a;}@media (prefers-color-scheme: dark){.bg{fill:#1a1a19}.t1{fill:#f0efec}.t2{fill:#c3c2b7}.grid{stroke:#34332f}.ref{stroke:#f0efec}.ring{stroke:#1a1a19}.l0{stroke:#2a78d6;fill:none}.s0{fill:#3987e5;}.l1{stroke:#1baf7a;fill:none}.s1{fill:#199e70;}}</style>
+<rect class="bg" width="900" height="460"/>
+<title id="t">Climate utilisation versus assumed mAb value</title>
+<desc id="d">Climate-change budget utilisation falls in inverse proportion to the assumed ex-works mAb value. Values are in price_sensitivity.csv.</desc>
+<text class="t1" x="20" y="30" font-size="17" font-weight="600">Climate utilisation versus assumed mAb value</text>
+<text class="t2" x="20" y="50" font-size="12">Turnover-type allocation scales the budget linearly with price, so utilisation is inversely proportional to price.</text>
+<circle class="s0" cx="26.0" cy="70.0" r="5.5"/>
+<text class="t1" x="38" y="74" font-size="12">Climate, output share × total GVA</text>
+<path class="s1" d="M356.0 63.5 L362.5 70.0 L356.0 76.5 L349.5 70.0 Z"/>
+<text class="t1" x="368" y="74" font-size="12">Climate, output share × total FCE</text>
+<line class="grid" x1="90.0" y1="100" x2="90.0" y2="400"/>
+<text class="t2" x="90.0" y="418" font-size="11" text-anchor="middle">$20</text>
+<line class="grid" x1="214.5" y1="100" x2="214.5" y2="400"/>
+<text class="t2" x="214.5" y="418" font-size="11" text-anchor="middle">$50</text>
+<line class="grid" x1="308.6" y1="100" x2="308.6" y2="400"/>
+<text class="t2" x="308.6" y="418" font-size="11" text-anchor="middle">$100</text>
+<line class="grid" x1="402.8" y1="100" x2="402.8" y2="400"/>
+<text class="t2" x="402.8" y="418" font-size="11" text-anchor="middle">$200</text>
+<line class="grid" x1="527.2" y1="100" x2="527.2" y2="400"/>
+<text class="t2" x="527.2" y="418" font-size="11" text-anchor="middle">$500</text>
+<line class="grid" x1="621.4" y1="100" x2="621.4" y2="400"/>
+<text class="t2" x="621.4" y="418" font-size="11" text-anchor="middle">$1,000</text>
+<line class="grid" x1="715.5" y1="100" x2="715.5" y2="400"/>
+<text class="t2" x="715.5" y="418" font-size="11" text-anchor="middle">$2,000</text>
+<line class="grid" x1="840.0" y1="100" x2="840.0" y2="400"/>
+<text class="t2" x="840.0" y="418" font-size="11" text-anchor="middle">$5,000</text>
+<line class="grid" x1="90" y1="400.0" x2="840" y2="400.0"/>
+<text class="t2" x="82" y="404.0" font-size="11" text-anchor="end">0.1%</text>
+<line class="grid" x1="90" y1="325.0" x2="840" y2="325.0"/>
+<text class="t2" x="82" y="329.0" font-size="11" text-anchor="end">1%</text>
+<line class="grid" x1="90" y1="250.0" x2="840" y2="250.0"/>
+<text class="t2" x="82" y="254.0" font-size="11" text-anchor="end">10%</text>
+<line class="grid" x1="90" y1="175.0" x2="840" y2="175.0"/>
+<text class="t2" x="82" y="179.0" font-size="11" text-anchor="end">100%</text>
+<line class="grid" x1="90" y1="100.0" x2="840" y2="100.0"/>
+<text class="t2" x="82" y="104.0" font-size="11" text-anchor="end">1000%</text>
+<text class="t2" x="465.0" y="440" font-size="12" text-anchor="middle">Ex-works unit value of bulk mAb (USD2019 per g, log scale)</text>
+<line class="ref" x1="90" y1="175.0" x2="840" y2="175.0" stroke-width="2" stroke-dasharray="5 3"/>
+<text class="t1" x="836" y="169.0" font-size="11" font-weight="600" text-anchor="end">100% limit</text>
+<line class="ref" x1="297.4" y1="100" x2="297.4" y2="400" stroke-width="1" stroke-dasharray="2 3"/>
+<text class="t2" x="293.4" y="112" font-size="11" text-anchor="end">SuperPro cost $92.10/g (verified)</text>
+<line class="ref" x1="402.8" y1="100" x2="402.8" y2="400" stroke-width="1" stroke-dasharray="2 3"/>
+<text class="t2" x="406.8" y="112" font-size="11" text-anchor="start">$200/g (unsourced)</text>
+<path class="l0" d="M120.3 170.9 L214.5 193.5 L297.4 213.4 L363.7 229.3 L402.8 238.7 L457.8 251.9 L527.2 268.5 L621.4 291.1 L715.5 313.7 L840.0 343.5" stroke-width="2"/>
+<g><title>Climate, output share × total GVA at $92.10/g: 30.8%</title><circle class="s0 ring" cx="297.4" cy="213.4" r="5.5"/></g>
+<text class="t1" x="306.4" y="207.4" font-size="11">30.8%</text>
+<g><title>Climate, output share × total GVA at $200.00/g: 14.2%</title><circle class="s0 ring" cx="402.8" cy="238.7" r="5.5"/></g>
+<text class="t1" x="411.8" y="232.7" font-size="11">14.2%</text>
+<path class="l1" d="M120.3 194.3 L214.5 216.9 L297.4 236.8 L363.7 252.7 L402.8 262.0 L457.8 275.2 L527.2 291.9 L621.4 314.5 L715.5 337.0 L840.0 366.9" stroke-width="2"/>
+<g><title>Climate, output share × total FCE at $92.10/g: 15%</title><path class="s1 ring" d="M297.4 230.3 L303.9 236.8 L297.4 243.3 L290.9 236.8 Z"/></g>
+<text class="t1" x="306.4" y="250.8" font-size="11">15%</text>
+<g><title>Climate, output share × total FCE at $200.00/g: 6.91%</title><path class="s1 ring" d="M402.8 255.5 L409.3 262.0 L402.8 268.5 L396.3 262.0 Z"/></g>
+<text class="t1" x="411.8" y="276.0" font-size="11">6.91%</text>
+</svg>

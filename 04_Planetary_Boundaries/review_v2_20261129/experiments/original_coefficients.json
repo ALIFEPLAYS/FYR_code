@@ -1,0 +1,37 @@
+{
+  "units": {
+    "Atmospheric Aerosol Loading": "AOD (dimensionless)",
+    "Change in Biosphere Integrity": "BII percentage points",
+    "Climate Change": "W/m\u00b2",
+    "Freshwater Use": "km\u00b3/year",
+    "Land-system Change": "million km\u00b2",
+    "Nitrogen Cycle": "Tg N/year",
+    "Ocean Acidification": "\u03a9arag",
+    "Phosphorus Cycle": "Tg P/year",
+    "Stratospheric Ozone Depletion": "DU"
+  },
+  "coefficients": {
+    "diesel": {
+      "Climate Change": 3.55703729000821e-13,
+      "Ocean Acidification": 8.037257563354315e-14,
+      "Change in Biosphere Integrity": 4.516343387867741e-13,
+      "Phosphorus Cycle": 1.0268573936503787e-13,
+      "Nitrogen Cycle": 2.984124121193697e-14,
+      "Atmospheric Aerosol Loading": 8.030324386844406e-15,
+      "Freshwater Use": 4.128420523587972e-12,
+      "Stratospheric Ozone Depletion": 9.358794828594261e-15,
+      "Land-system Change": 1.5025200655495307e-13
+    },
+    "electric": {
+      "Climate Change": 5.6955907902440765e-15,
+      "Ocean Acidification": 1.280790108627127e-15,
+      "Change in Biosphere Integrity": 7.26084595986229e-15,
+      "Phosphorus Cycle": 1.1040613574918804e-14,
+      "Nitrogen Cycle": 1.0554770085190615e-15,
+      "Atmospheric Aerosol Loading": 2.6262904723755984e-16,
+      "Freshwater Use": 3.4787265570587346e-13,
+      "Stratospheric Ozone Depletion": 9.636280550700857e-17,
+      "Land-system Change": 2.3294846235521733e-15
+    }
+  }
+}

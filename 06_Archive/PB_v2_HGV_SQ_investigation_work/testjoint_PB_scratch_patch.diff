@@ -1,0 +1,13 @@
+1382a1383,1390
+>     # SCRATCH EXPERIMENT: append battery-electric HGV per-vkm rows from JSON (not in repository).
+>     _bev_json = os.environ.get('HGV_BEV_FACTORS_JSON')
+>     if _bev_json:
+>         _rows = json.loads(Path(_bev_json).read_text())
+>         _extra = pd.DataFrame([{'Material or service': 'Battery-electric articulated HGV', 'Environmental pathway': k,
+>                                 'Per-unit basis': 'vehicle-km', **v, 'Source module': 'waste transport',
+>                                 'Optimisation flow': 'battery_electric_articulated_hgv'} for k, v in _rows.items()])
+>         factors = pd.concat([factors, _extra], ignore_index=True)
+1510a1519,1521
+>                 elif l == 'battery_electric_articulated_hgv' and os.environ.get('HGV_BEV_VARIANT'):
+>                     add(j, f'transport_{r}_{l}', 'battery_electric_articulated_hgv',
+>                         os.environ['HGV_BEV_VARIANT'], vkm, 'vehicle-km', supplemental=True)

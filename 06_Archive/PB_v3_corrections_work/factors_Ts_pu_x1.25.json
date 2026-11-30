@@ -1,0 +1,90 @@
+{
+ "sut_plastic__TPE||incineration_all": {
+  "Climate Change": 1.8656007705706975e-12,
+  "Ocean Acidification": 4.108759543490686e-13,
+  "Change in Biosphere Integrity": 1.976527181077113e-12,
+  "Phosphorus Cycle": 1.6757782670803593e-12,
+  "Atmospheric Aerosol Loading": 2.0474071723779154e-14,
+  "Freshwater Use": 1.0438175870280672e-10,
+  "Stratospheric Ozone Depletion": 1.5367129303600397e-13,
+  "Land-system Change": 1.4026133886034334e-13,
+  "Nitrogen Cycle": 2.629968134742432e-13
+ },
+ "sut_plastic__TPE||incineration_efw_heat_electricity": {
+  "Climate Change": 1.8224692222308432e-12,
+  "Ocean Acidification": 4.015275554941107e-13,
+  "Change in Biosphere Integrity": 1.9239770984467127e-12,
+  "Phosphorus Cycle": 1.6605048437860825e-12,
+  "Atmospheric Aerosol Loading": 1.9552941946297865e-14,
+  "Freshwater Use": 1.0339914045400782e-10,
+  "Stratospheric Ozone Depletion": 1.5251181055638661e-13,
+  "Land-system Change": 1.3902903749432771e-13,
+  "Nitrogen Cycle": 2.6170525172069323e-13
+ },
+ "sut_plastic__TPE||landfill_all": {
+  "Climate Change": 1.3707281645545336e-12,
+  "Ocean Acidification": 2.9532376333823946e-13,
+  "Change in Biosphere Integrity": 1.5806937016422404e-12,
+  "Phosphorus Cycle": 1.690036219149974e-12,
+  "Atmospheric Aerosol Loading": 2.1596572046196524e-14,
+  "Freshwater Use": 1.0166775422970217e-10,
+  "Stratospheric Ozone Depletion": 1.4226544914167085e-13,
+  "Land-system Change": 1.4498805906244406e-13,
+  "Nitrogen Cycle": 2.6432827018318553e-13
+ },
+ "sut_plastic__TPE||mechanical_recycling_main_residual_incineration": {
+  "Climate Change": 7.655705949212846e-13,
+  "Ocean Acidification": 1.655048916705502e-13,
+  "Change in Biosphere Integrity": 8.710068914098122e-13,
+  "Phosphorus Cycle": 9.106243891460518e-13,
+  "Atmospheric Aerosol Loading": 1.16919658321758e-14,
+  "Freshwater Use": 4.8326436244959354e-11,
+  "Stratospheric Ozone Depletion": 6.513916162915513e-14,
+  "Land-system Change": 6.687995950003121e-14,
+  "Nitrogen Cycle": 1.1991059848611e-13
+ },
+ "sut_plastic__Other||incineration_all": {
+  "Climate Change": 1.3330236247304e-12,
+  "Ocean Acidification": 2.9762994210520435e-13,
+  "Change in Biosphere Integrity": 1.3646982190444787e-12,
+  "Phosphorus Cycle": 8.22428006465209e-13,
+  "Atmospheric Aerosol Loading": 1.1953369344695942e-14,
+  "Freshwater Use": 7.544198579623946e-11,
+  "Stratospheric Ozone Depletion": 6.739601531645e-14,
+  "Land-system Change": 6.392469196430481e-14,
+  "Nitrogen Cycle": 1.0664481633935307e-13
+ },
+ "sut_plastic__Other||incineration_efw_heat_electricity": {
+  "Climate Change": 1.2898920763916173e-12,
+  "Ocean Acidification": 2.8828154325047176e-13,
+  "Change in Biosphere Integrity": 1.3121481358721711e-12,
+  "Phosphorus Cycle": 8.071545831515822e-13,
+  "Atmospheric Aerosol Loading": 1.1032239567530189e-14,
+  "Freshwater Use": 7.445936754747034e-11,
+  "Stratospheric Ozone Depletion": 6.623653283679179e-14,
+  "Land-system Change": 6.269238986075977e-14,
+  "Nitrogen Cycle": 1.0535325458069589e-13
+ },
+ "sut_plastic__Other||landfill_all": {
+  "Climate Change": 8.381510187595613e-13,
+  "Ocean Acidification": 1.8207775110457607e-13,
+  "Change in Biosphere Integrity": 9.68864739306121e-13,
+  "Phosphorus Cycle": 8.366859586188314e-13,
+  "Atmospheric Aerosol Loading": 1.307586966975575e-14,
+  "Freshwater Use": 7.272798132535723e-11,
+  "Stratospheric Ozone Depletion": 5.599017142275245e-14,
+  "Land-system Change": 6.865141164441361e-14,
+  "Nitrogen Cycle": 1.0797627305507478e-13
+ },
+ "sut_plastic__Other||mechanical_recycling_main_residual_incineration": {
+  "Climate Change": 1.385311934149539e-12,
+  "Ocean Acidification": 3.0890059983467825e-13,
+  "Change in Biosphere Integrity": 1.4298292050667556e-12,
+  "Phosphorus Cycle": 8.423862344960181e-13,
+  "Atmospheric Aerosol Loading": 1.3164325261543681e-14,
+  "Freshwater Use": 7.671487613946615e-11,
+  "Stratospheric Ozone Depletion": 6.887768058504252e-14,
+  "Land-system Change": 6.553046196810184e-14,
+  "Nitrogen Cycle": 1.0833985472086638e-13
+ }
+}

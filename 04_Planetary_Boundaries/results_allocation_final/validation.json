@@ -1,0 +1,95 @@
+{
+ "passed": true,
+ "checks": [
+  {
+   "check": "eq7_factor_two_independent_routes",
+   "passed": true,
+   "detail": "A-based extract 1.9729321876e-04 vs Z/solve-based 1.9729321876e-04"
+  },
+  {
+   "check": "pbaesa_formula_reproduces_published",
+   "passed": true,
+   "detail": "broadcasting formula 4.1614136523e-04 vs workbook 4.1614135660e-04"
+  },
+  {
+   "check": "published_factor_differs_from_eq7",
+   "passed": true,
+   "detail": "Eq.7 / published = 0.4741"
+  },
+  {
+   "check": "published_multiplier_reproduces_workbook",
+   "passed": true,
+   "detail": "4.1614135660e-04"
+  },
+  {
+   "check": "total_gva_equals_output_for_target",
+   "passed": true,
+   "detail": "(vL)_j = 0.999999950; m_j GVA_j = 44744.27 vs x_j 44744.27 M EUR"
+  },
+  {
+   "check": "country_mapping_matches_pbaesa_population",
+   "passed": true,
+   "detail": "worst regional population-share deviation 5.9%, GB -0.69%"
+  },
+  {
+   "check": "population_weights_sum_to_one",
+   "passed": true,
+   "detail": "sum 1.000088926"
+  },
+  {
+   "check": "budget_equals_hand_arithmetic",
+   "passed": true,
+   "detail": "1.668426e-06 W/m2"
+  },
+  {
+   "check": "network_value_matches_previous_review",
+   "passed": true,
+   "detail": "378.383 M EUR2022"
+  },
+  {
+   "check": "input_shares_sum_to_one_sector_average",
+   "passed": true,
+   "detail": "foreign share 0.2555"
+  },
+  {
+   "check": "input_shares_sum_to_one_network_costs",
+   "passed": true,
+   "detail": "foreign share 0.1194"
+  },
+  {
+   "check": "input_shares_sum_to_one_network_costs_high_income_suppliers",
+   "passed": true,
+   "detail": "foreign share 0.1194"
+  },
+  {
+   "check": "input_shares_sum_to_one_network_costs_all_purchases_imported",
+   "passed": true,
+   "detail": "foreign share 0.2978"
+  },
+  {
+   "check": "input_shares_sum_to_one_domestic_only",
+   "passed": true,
+   "detail": "foreign share 0.0000"
+  },
+  {
+   "check": "input_shares_sum_to_one_full_supply_chain",
+   "passed": true,
+   "detail": "foreign share 0.3159"
+  },
+  {
+   "check": "independent_raw_audit_agrees",
+   "passed": true,
+   "detail": "climate result recomputed from raw EXIOBASE/World Bank/SuperPro; rel. deviation 3.1e-15"
+  },
+  {
+   "check": "sos_matches_pbaesa_code_and_cf_workbook",
+   "passed": true,
+   "detail": "nine SOS values (nitrogen from PBAESA code; eight also in the CF workbook)"
+  },
+  {
+   "check": "impacts_unchanged",
+   "passed": true,
+   "detail": "lcia/results/annual_impacts.csv hash"
+  }
+ ]
+}
