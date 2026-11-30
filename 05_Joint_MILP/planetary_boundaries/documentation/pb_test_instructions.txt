@@ -1,0 +1,366 @@
+FYR CODEX TASK BRIEF
+
+Fill in the task fields for each batch. Use "none" where appropriate.
+Leave unknowns explicit. The operating instructions below apply to each batch.
+
+TASK FIELDS
+
+Goal: Compare BAU, minimum cost, and method-specific SOS caps using the
+  shared MILP, including single-boundary, minimum-transgression and minimum-peak
+  runs with full mAb demand. Produce one 15-sheet workbook and a decision CSV for the all-boundary sweep.
+Mode: [Implement this batch / Plan only]
+Start here: [Exact path to testjoint_PB.py, example inputs, and baseline outputs]
+Allowed paths: [Directories or files Codex may create or edit]
+Deliverables: Shared-model changes if needed, one parameterised runner,
+  the master .xlsx workbook, and one CSV for all-boundary sweep decisions.
+Required changes: Follow the ordered first batch below.
+Preserve: [Baseline behavior, inputs, outputs, and interfaces to keep]
+Sources and assumptions: [Use these files, parameter values, units, and references]
+Acceptance checks: [Commands and expected results, baseline or fixture, and
+  approved tolerance if comparing numbers]
+Run limits: [Which checks or runs are allowed, runtime per solve, sample count,
+  and whether existing output files may be replaced]
+Batch boundary: The initial five runs, all-boundary sweeps, and Sets 5, 6 and 7 below.
+
+Definitions:
+
+SQ = status Quo method (The value of the impacts found from the BAU run will be equal to the same usage of the allocated SOS as the impacts current global impacts usage is of the global SOS. From this the value of 100% of the allocated SOS should be calculated and the value stay constant for all future runs)
+    the value of the  current global SOS utilisation is as follows: Climate Change - 310% , Atmospheric Aerosol Loading - 50%, Ocean Acidification - 101.41%, Change in Biosphere Integrity - 230%, Phosphorus Cycle - 40%, Freshwater Use - 65%, Stratospheric Ozone Depletion - 42%, Land-system Change - 163.64%, Nitrogen Cycle - 266.13%
+    The value of 0% allocated SOS utilisation should be taken as 0
+
+GVA = use the same allocation method used to calculate high Total GVA from fileoutput of testjoint_PB.py
+
+GVA/SQ = The same as the GVA method but find the PB that is utilising the most of their allocated SOS and multiply all of the PB allocated SOS by the same value which gets that highest utilisation value to now equal the same utilisation it does in the SQ method
+        ie: if Climate change was highest at 40% SOS utilisation and the status quo value for that is 310% multiply the SOS of all the PBs by 4/31 so that same climate change impact is now utilising 310% of the allocated SOS
+
+These values of the allocated SOS should all be calculated after the BAU test and then those impact value that corresponds to 100% utilisation stays constant throughout the rest of the runs
+
+OPERATING INSTRUCTIONS
+
+1. Start with the nearest AGENTS.md, if present, the relevant README, and the
+   named entry point or files. Follow dependencies only as needed. Skip broad
+   scans of virtual environments, raw data, logs, and generated outputs.
+   Use targeted searches and compact command output.
+
+2. Keep edits inside the batch and preserve existing user changes. Reuse the
+   project's existing entry points, helpers, and file conventions. Make any
+   needed assumption explicit. Ask one focused question if a missing choice
+   would change the scientific result, output contract, or authorized scope.
+   Continue with independent work when possible.
+
+3. Follow the shared MILP instructions below for the baseline and variations.
+
+4. Preserve equations, units, sign conventions, coefficients, and boundary
+   definitions unless the task explicitly changes them. Use the supplied
+   sources. Flag missing or ambiguous data rather than silently substituting
+   values. For objective or constraint changes, check that the baseline still
+   behaves as expected and that the intended scenario settings take effect.
+
+5. Run the smallest check that demonstrates the requested behavior. Prefer an
+   existing focused check, input validation, or a representative solve, as
+   appropriate. For generated files, verify the requested names, count, and
+   schema without dumping entire tables. Report solver status if you solve.
+   Use the stated run limits. If none are supplied, keep checks lightweight and
+   leave full LCA, stochastic, Pareto, and end-to-end runs pending. If a check
+   fails, inspect the relevant output before retrying.
+
+6. Finish this batch, then stop. Give a short handoff with changed files,
+   generated outputs, checks and actual results, plus unresolved assumptions,
+   blockers, or pending expensive checks. Keep code and bulk output in files.
+   If Mode is Plan only, give the affected files, deliverables, assumptions,
+   and checks without making edits or running solves.
+
+SHARED PLANETARY-BOUNDARY MILP
+
+Use the existing testjoint_PB.py as the shared model for the baseline and all
+variations. Confirm its location before implementation. If it is unavailable,
+ask for the exact file or path. Do not silently substitute testjoint.py.
+
+- Reuse the existing model builder, solver, and result writer. If the script
+  currently builds, solves, or writes on import, move that orchestration behind
+  an explicit entry point. Preserve the existing baseline invocation and its
+  default objective, constraints, solver settings, and outputs.
+- For each variation, build a fresh model through the shared builder. Apply
+  only that variation's constraint changes before solving. If it replaces
+  the objective, activate the requested objective and deactivate the default.
+  Check the model has exactly one active objective, with the specified sense.
+  Keep objective and constraint expressions linear.
+- Run the common reporting for every case. Save only the additional fields
+  specified for that case through the variation runner. Write each run to its designated
+  worksheet or labelled section, with all-boundary sweep decisions in the CSV and Set 5 changes on the boundary sheets. Record solve status and only export
+  solution-dependent values when a valid solution is available.
+- Use configuration for changes that differ only in values or switches. Use
+  a small Python runner or function when a variation introduces a new
+  expression or export. Reuse existing project conventions for both.
+- Verify the baseline against an existing trusted result or a pre-change
+  reference run when one is available within the run limits. Check that one
+  representative variation uses the intended objective and constraints and
+  writes the expected outputs before expanding the batch. Verify that a
+  fresh baseline built after a variation has the baseline settings.
+
+FIRST BATCH: BAU, COST MINIMISATION AND SOS-CONSTRAINED RUNS
+
+Use testjoint_PB.py for all runs. Run them in this order with the same
+input data, cost definition, LCIA setup, and reporting basis.
+
+1. BAU. Build a fresh model. Fix the designated decision variables to the
+   documented business-as-usual (BAU) values and solve. Use the existing
+   baseline objective. Verify the solved choices match the BAU source.
+   Save the resulting decisions, total cost, and the impacts for all nine
+   planetary boundaries covered by the LCIA. Identify any choices left
+   free that could materially affect the reported BAU results.
+
+2. Cost minimisation. Build another fresh model. Apply no BAU choice fixes
+   or other run-specific choice fixes. Keep the shared feasibility
+   constraints and intrinsic variable bounds. Set the active objective
+   to minimise total cost. Save the same results as in Run 1.
+
+3. GVA-constrained cost minimisation.
+4. GVA/SQ-constrained cost minimisation.
+5. SQ-constrained cost minimisation.
+
+For each of Runs 3-5, start from a fresh instance of Run 2 with its free
+choices and total-cost objective. Before solving, add limits for all nine
+LCIA boundaries simultaneously. For each boundary, require its unrounded
+SOS usage under this run's selected method to be <= 100% (ratio <= 1).
+Equality is allowed. Implement this once and pass the method and cap as parameters.
+The other two methods are calculated for reporting only in that run.
+
+Use the documented usage calculation in both the MILP and workbook. If
+usage is impact divided by a strictly positive allocation, the equivalent
+MILP inequality is impact <= allocated SOS in matching units. If allocation
+depends on decisions, evaluate it for the candidate decisions. Check any
+linear reformulation against the method definition before using it.
+
+SOS CAP SWEEPS AFTER RUN 5
+
+Use Run 2 (free choices, minimum total cost) as the reference solution.
+For each method separately, take the maximum of its nine unrounded SOS
+usage percentages in Run 2. Record the method, reference run, maximum
+and limiting boundary on the sweep sheet. If any reference usage is
+missing or undefined, flag that method's endpoint as unresolved.
+
+Reuse the 100% run for each method. Solve a fresh minimum-cost model at
+110%, 120%, 130%, and so on in steps of 10 percentage points up to that
+method's maximum. Include the exact maximum once, even if it falls between
+steps. For example, a 126.4% maximum gives 110%, 120%, and 126.4%.
+If the maximum is at or below 100%, record it and skip that method's
+sweep. Use unrounded values for enforcement and a numerical tolerance
+only to recognise a duplicate endpoint caused by floating-point noise.
+
+At each cap, apply the same percentage to each of the nine boundary
+usage limits under the selected method. Keep all other model constraints
+and the Run 2 objective. For example, at 110% and a strictly positive
+allocation the limit is impact <= 1.10 times the selected allocation.
+Continue to higher caps after an infeasible solve.
+
+Write all sweep results to the fourth worksheet, "SOS cap sweep". Include
+the run ID, enforced method, cap, solver status, total cost, nine LCIA
+impacts with units, and Excel-calculated GVA, GVA/SQ, and SQ usage.
+Keep usage expressed relative to the original 100% allocation at every
+cap. Save the sweep decisions in one CSV, suggested name
+SOS_cap_sweep_decisions.csv, keyed by the same run ID, method and cap.
+Include decision names, indices, values, and applicable units.
+Record failed runs on the worksheet and export decisions only for runs
+with a valid solution.
+
+Check all nine usages against each run's selected cap. For proven optima,
+minimum cost should stay level or fall as the cap rises. At the exact
+endpoint it should match Run 2 within the solver tolerance if both solves
+reached optimality. Alternative optimal decisions may give the same cost.
+
+SET 5: MEET mAb DEMAND AND TIGHTEN ONE PLANETARY BOUNDARY
+
+After the all-boundary sweeps, run one series for each (LCIA boundary,
+downscaling method) pair: nine boundaries times GVA, GVA/SQ and SQ.
+Start each solve from the shared model with free choices and minimise
+the same total cost as Run 2. Enforce the project's full mAb demand at
+the existing demand indices and in the model's units. Reuse the demand
+balance if it already guarantees fulfilment. Where that balance permits
+unmet demand, fix the unmet quantity to zero. If the required demand or
+its mapping is ambiguous, resolve it before solving this set.
+
+For each pair, use its own unrounded SOS utilisation in the fixed-choice
+BAU solution (Run 1) as the first cap. Activate exactly one PB SOS cap:
+usage of the selected boundary under the selected method <= current cap.
+All other PB usages are observations. Keep demand and the shared process
+constraints active throughout. Confirm that each feasible solution meets
+the demand at every required index and respects the selected cap.
+
+Solve at the starting cap, then subtract 10 percentage points per step.
+Clamp the final step to exactly 100% and include that endpoint once.
+Example: a BAU usage of 127.3% gives 127.3%, 117.3%, 107.3%, 100%.
+At a BAU usage of 100%, solve once. Below 100%, record the BAU usage and
+mark the series as already below 100%. Flag a missing BAU usage for that
+pair and continue with the other pairs.
+
+Add one worksheet per target boundary to the master workbook. Give each
+sheet an identifiable, unique Excel-compatible boundary name and include
+the full LCIA name on the sheet. On each sheet report all three method
+series. For each solve show the run ID, method, BAU starting usage,
+imposed cap, solver status, total cost, and the achieved SOS usage for
+each of the nine named boundaries under the selected method. The target
+usage verifies the cap and the eight other usages show the trade-offs.
+Use the same SOS formula and percentage basis as the earlier sheets.
+
+On the same sheet, use a decision-change table keyed by run ID. The first
+solve at the BAU cap establishes the demand-constrained reference choices.
+For each tighter cap compare the same indexed decisions with the preceding
+feasible solve in that boundary/method series. Write only changed choices,
+with decision name, indices, previous and new values, and comparison run ID.
+Use exact discrete choices after applying the solver integrality tolerance,
+and the project's numerical tolerance for continuous choices. Keep the run
+summary when no choice changes. A run without a feasible solution has a
+status only and cannot serve as a decision reference. After proven
+infeasibility, every tighter cap in that series is also infeasible under
+the same constraints: mark any skipped caps as inferred infeasible.
+
+SET 6: MINIMISE TOTAL SOS TRANSGRESSION
+
+Run three fresh optimisations in order, one each for GVA, GVA/SQ and SQ.
+Keep choices free and enforce full mAb demand as in Set 5. Keep the shared
+process constraints. Remove previous test-specific PB caps. In this set
+100% SOS usage is the threshold for measuring excess. Deactivate the cost
+objective and minimise total excess for the selected method. Report total
+cost for the solution returned. No cost tie-break is specified.
+
+For each of the nine LCIA boundaries, let u be its SOS usage under the
+selected method, expressed as a ratio (1 = 100%). Its transgression in
+percentage points is 100 * max(0, u - 1). Sum these nine terms with equal
+weight. For example, usages of 125%, 90% and 110% contribute 25, 0 and
+10 percentage points respectively. Use the approved allocations and units.
+
+When u is a linear expression in the decisions, introduce one nonnegative
+excess variable t per boundary with t >= 100 * (u - 1) and minimise sum(t).
+If a method has a decision-dependent denominator, verify whether the exact
+normalised objective admits a supported formulation before implementation.
+If unresolved, flag that method explicitly. Changing to a sum of absolute
+impact excesses or freezing a variable allocation would change the objective.
+
+Append one worksheet named "Minimum transgression" to the master workbook.
+Use one labelled block per optimised method. Save solver status, decisions,
+total cost, and total transgression in percentage points. For each of the
+nine boundaries, show LCIA impact and unit, SOS usage for all three methods,
+and the excess contribution for the optimised method. Use Excel formulas
+to compute contributions from unrounded usage and sum them. Check this sum
+against the reported objective within numerical tolerance. Check demand
+fulfilment and distinguish a feasible incumbent from a proven optimum.
+
+SET 7: MINIMISE THE HIGHEST PB SOS UTILISATION
+
+Run three independent optimisations using GVA, GVA/SQ and SQ in turn.
+Keep full mAb demand, free choices and the shared process constraints as
+in Set 6. Use the highest actual SOS utilisation as the sole objective,
+including when all nine boundaries are below 100%. Apply no run-specific
+SOS caps. Report cost for the solution obtained.
+
+For the selected method, let u[i] be boundary i's unrounded SOS utilisation
+as a ratio (1 = 100%). Include all nine in the objective using a binary
+selector z[i] and selected contribution w[i] = z[i] * u[i]. Use the
+following exact linear formulation when valid finite bounds L[i] <= u[i]
+<= U[i] are available. Derive the bounds from the feasible model and
+document their source. Account for negative usage if permitted by the model.
+
+  sum_i z[i] = 1,  z[i] binary
+  L[i] * z[i] <= w[i] <= U[i] * z[i]                     for each i
+  u[i] - U[i] * (1 - z[i]) <= w[i]                       for each i
+  w[i] <= u[i] - L[i] * (1 - z[i])                       for each i
+  peak = sum_i w[i]
+  peak >= u[i]                                            for each i
+  minimise peak
+
+The dominance constraints ensure that only a boundary attaining the maximum
+can be selected. In a tie, select one of the maximisers. Use variable bounds
+on w and peak that allow their full feasible ranges. If the existing backend
+supports indicator constraints, the implications z[i] = 0 => w[i] = 0 and
+z[i] = 1 => w[i] = u[i] may replace the three lines bounding w[i]. Retain
+the one-selector, sum and dominance constraints. Verify each method's usage
+expression admits the required formulation, especially for a decision-
+dependent allocation. Do not use observed BAU usages as upper bounds.
+
+Append one worksheet named "Peak SOS utilisation" with a labelled block
+for each optimised method. Save solver status, decisions, total cost,
+the peak SOS utilisation as a percentage, and the selected boundary. For
+each of the nine boundaries report LCIA impact and unit, SOS usage under
+all three methods, and the binary selector for the optimised method.
+Recompute the maximum of that method's nine usages in Excel. For every
+valid solution, verify exactly one selector is active and its boundary's
+usage, the recomputed maximum and the objective agree in matching units
+within tolerance. Identify any boundaries tied at the peak within the
+reporting tolerance.
+
+
+SET 8:
+
+Ok I would like to add a new section of tests: it will also be indivdual constraints o PBs for wach of the downscaling methods. This time it takes the PB from its current SOS utilisation value and decreases by 10% of its starting untilisation until it reaches 0. So for this if Climate change is at 40% for GVA then next test constraint at 36% then 32% then 28% etc..
+
+WORKBOOK DELIVERABLE
+
+Write one .xlsx workbook with 15 worksheets. Start with "BAU", "Cost minimisation",
+"SOS constrained", and "SOS cap sweep", then append the nine Set 5 sheets,
+"Minimum transgression" (Set 6) and "Peak SOS utilisation" (Set 7).
+On the third sheet, use three clearly labelled result blocks in run order,
+headed GVA, GVA/SQ, and SQ. Use the same result fields, decision keys,
+boundary order, units, and formulas for the first four sheets. For the all-boundary sweep, place the decisions in the CSV.
+Use the Set 5 layout for the nine boundary sheets and the Set 6 and Set 7 layouts for the final two sheets.
+
+For the first four worksheets:
+
+- Include the solver status, the resulting decision values with identifiers
+  and units where applicable, and total cost with currency and reporting basis.
+- Include one row per LCIA boundary. Show its name, impact value and unit,
+  and three calculated SOS usage columns labelled GVA, GVA/SQ, and SQ.
+  Keep impacts and SOS usage in separate columns.
+- Calculate SOS usage using visible Excel formulas backed by the supplied
+  method definitions and input values. For each method, identify the inputs,
+  their units and sources, the allocated SOS where the method uses it,
+  and the usage display convention (for example, a ratio or percentage).
+  Use the same formula logic for all runs, with the relevant inputs for
+  each run. Confirm whether any allocation inputs depend on the run.
+  Flag missing inputs or undefined calculations explicitly. Do not infer
+  a formula from the method label or fill missing impacts with zero.
+- Use one common exporter for the initial runs and the sweep. If a run is infeasible
+  or returns no valid solution, record its status in its own block, leave
+  solution values empty, and continue with the remaining runs. Keep its specified cap in force.
+- Verify the first four sheets, five initial run labels, and each expected sweep cap. For each feasible solution,
+  verify all nine boundary rows and all three usage columns. For Runs 3-5,
+  compare every unrounded usage under the enforced method to 100% using
+  the stated numerical tolerance. An overage under a reporting-only method
+  is a valid result.
+  Check that BAU fixes apply only in Run 1 and that Run 2 minimises the total
+  cost reported in the workbook. Check one boundary calculation per method
+  against the documented formula and source inputs. When the first two solves use the
+  same feasible model apart from the BAU fixes and Run 2 reaches optimality,
+  check that its total cost is no higher than BAU within the stated tolerance.
+
+BATCH DETAILS TO SUPPLY OR LOCATE IN PROJECT INPUTS
+
+- Exact path to testjoint_PB.py and its required inputs.
+- Set 5 mAb demand values, units, indices, and model fulfilment expression.
+- BAU decision source and the mapping from BAU choices to model variables.
+- The nine LCIA indicators, boundary mapping, impact units and reporting basis.
+- Formulas and required inputs for GVA, GVA/SQ, and SQ, including whether
+  their inputs are common across runs or calculated for each run.
+- Output directory and workbook filename (suggested: BAU_vs_Cost_Minimisation.xlsx).
+- Solver settings, accepted solution status, and comparison tolerance.
+
+FILL IN FOR FUTURE VARIATIONS
+
+Run ID: [Stable name]
+Constraints: [Add, replace, or deactivate. State expressions, indices,
+  comparison operators, bounds, units, and source. Use "baseline" if shared.]
+Objective: [Expression, min/max sense, coefficients and units. State any
+  tie-break rule if required. Use "baseline" if shared.]
+Additional saved results: [Fields, definitions, units, level of aggregation,
+  filenames, format, and directory. Use "none" if common reporting suffices.]
+Expected checks: [Solver status, objective or selected decisions and
+  tolerances, constraint checks, and expected output files.]
+
+FYR STARTING MAP
+
+In this workspace the project README is in the inner Journal_Submission
+folder. Start with that README and the relevant module. MILP/ holds the
+optimisation and analyses, LCA/ the inventory and route factors, parameters/
+the input JSON, and electricity/ the prospective calculations. The root
+run_all.py coordinates the full pipeline. Use the existing module entry point
+for a focused check when one is available.

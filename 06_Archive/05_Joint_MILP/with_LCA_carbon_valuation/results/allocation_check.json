@@ -1,0 +1,25 @@
+{
+  "allocations_checked": 741,
+  "site_order": [
+    "j1",
+    "j2",
+    "j3"
+  ],
+  "site_capacity_batches": [
+    328,
+    328,
+    242
+  ],
+  "best_split": [
+    320,
+    320,
+    221
+  ],
+  "minimum_gbp": 481277104.33625567,
+  "second_best_split": [
+    320,
+    319,
+    222
+  ],
+  "margin_to_next_allocation_gbp": 43.99253982305527
+}

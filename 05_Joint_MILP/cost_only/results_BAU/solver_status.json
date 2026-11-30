@@ -1,0 +1,13 @@
+{
+  "MODELSTAT": 1.0,
+  "SOLVESTAT": 1.0,
+  "OBJEST": 480066835.29315835,
+  "OBJVAL": 480066835.29315835,
+  "NUMVAR": 355.0,
+  "NUMEQU": 541.0,
+  "NUMDVAR": 165.0,
+  "NUMNZ": 1388.0,
+  "ETSOLVE": 0.430999975651503,
+  "relative_gap": 0.0,
+  "max_constraint_violation": 5.960464477539063e-08
+}

@@ -1,18 +1,59 @@
-# FYR project layout
+# FYR repository layout
 
-This guide describes [Alfie’s GitHub repository](https://github.com/ALIFEPLAYS/FYR_code/tree/main) on `main`, verified on 30 November 2026 at commit [`e42de43`](https://github.com/ALIFEPLAYS/FYR_code/commit/e42de43). The eight numbered folders follow the research workflow from SuperPro inputs through optimisation, with separate space for the archive, documentation and reports.
+Updated 30 November 2026, after the final-report cleanup on branch `cleanup/final-report-structure`. The repository has eight numbered folders that follow the research workflow, from SuperPro inputs through optimisation, followed by the archive, documentation and reports. Internal folders use snake_case. Two kinds of name were kept as they were, because code locates them by name:
+- `rawSP_reports/` is located by the SuperPro notebooks;
+- the v1 per-category folders in `pb_analysis_v1/` are the workbook sheet keys.
 
-| Folder | What it contains |
-|---|---|
-| [`01_SuperPro`](https://github.com/ALIFEPLAYS/FYR_code/tree/main/01_SuperPro) | The original SuperPro project and reports in `rawSP_reports/`, extraction notebooks in `notebooks/`, and interim and processed inputs in `data/`. These include material balances, physical electricity and water demand, waste generation, and manufacturing costs. |
-| [`02_LCA`](https://github.com/ALIFEPLAYS/FYR_code/tree/main/02_LCA) | The LCA runner, inventory-processing code in `lca_pipeline/`, method and data settings in `parameters/`, and a PBAESA audit script. This is where the model builds environmental factors for manufacturing, utilities, electricity supply and waste routes. Licensed inventory databases and locally generated master factor workbooks are supplied separately. |
-| [`03_Sequential_Modelling`](https://github.com/ALIFEPLAYS/FYR_code/tree/main/03_Sequential_Modelling) | The original supply-chain MILP in `mAb_SupplyChain_model/` and the industrial symbiosis MILP in `MILP/`. This section holds the shared optimisation settings, route inputs, and scripts for sequential, scenario and sensitivity analysis. Central electricity tariffs sit in the shared model parameters. |
-| [`04_Planetary_Boundaries`](https://github.com/ALIFEPLAYS/FYR_code/tree/main/04_Planetary_Boundaries) | The per-unit PB characterisation pipeline, PB factor workbooks including the diesel transport variant, and the economic allocation workbook. PB-LCIA audit and SuperPro flow-gap notes are maintained in `07_MD/` and linked from here. |
-| [`05_Joint_MILP`](https://github.com/ALIFEPLAYS/FYR_code/tree/main/05_Joint_MILP) | Alfie’s integrated supply-chain and industrial symbiosis model in `without_LCA/` and the PB optimisation scripts and saved analyses in `with_PB/`. The results include BAU and cost comparisons, category analyses, budget caps and sweeps, and transgression analyses. Model-specific scenario settings and sourcing choices stay with these runs. |
-| [`06_Archive`](https://github.com/ALIFEPLAYS/FYR_code/tree/main/06_Archive) | `Joint_MILP_with_LCA/` holds the archived carbon-valuation joint model, allocation checker, model details and results manual. `PB_LCIA_legacy/` holds the older PB-LCIA implementation and workbooks. The archive index links to seven tagged snapshots of earlier branches, and the original source manifest is retained for provenance. |
-| [`07_MD`](https://github.com/ALIFEPLAYS/FYR_code/tree/main/07_MD) | The project overview, change log, progress and validation notes, PB-LCIA audit, SuperPro inventory gaps, and the previous layout description. Update the relevant Markdown here when inputs, methods, code paths or results change. |
-| [`08_Reports`](https://github.com/ALIFEPLAYS/FYR_code/tree/main/08_Reports) | Research documents. The current published folder contains the joint MILP mathematical formulation PDF. Analysis workbooks remain beside their runs, and the local workspace also holds research papers and report drafts. |
+```text
+01_SuperPro/                 SuperPro process model and extracted inventory
+  rawSP_reports/             original .spf project and exported reports (raw)
+  notebooks/                 extraction notebooks (code)
+  data/{interim,processed,templates}/   extracted and curated inventories, costs (processed)
+  plastic_composition/       SUT polymer composition support data
+02_LCA/                      LCA pipeline
+  run_lca_pipeline.py, lca_pipeline/, lca_parameters.json
+  electricity/{code,input_data,inputs}/   prospective electricity and price scenarios
+  outputs/                   licensed route-factor workbook (local only, gitignored)
+03_Sequential_Modelling/     Cian's original research
+  supply_chain/              upstream supply-chain MILP and reviewed allocation
+  industrial_symbiosis/{code,inputs}/   IS MILP, Pareto, OAT, Sobol/QMC, scenarios
+  parameters/                shared optimisation parameters (also read by 05)
+04_Planetary_Boundaries/     PB characterisation and downscaling
+  joint_milp_lcia/           PB factors and generator used by the joint MILP
+  lcia/                      standalone PBAESA characterisation, annual impacts
+  pb_allocation.py, tools/, tests/, data/
+  results_gva/               GVA downscaling (total GVA, Hartmann Eq. 7)
+  results_status_quo/        Status Quo downscaling prototype (Ehrenstein)
+  vendor/pbaesa/             pinned PBAESA
+05_Joint_MILP/               integrated supply-chain + IS MILP (main contribution)
+  cost_only/                 cost-minimisation benchmark and shared model (was without_LCA/)
+  planetary_boundaries/      PB-integrated joint MILP (was with_PB/)
+    models/  inputs/  pb_analysis_v2/  pb_analysis_v1/
+    results/{v1,v2}/  figures/v2/  documentation/  validation/
+  hgv_recycling_corrections_pending/   local worktree, pending PR (gitignored)
+06_Archive/                  superseded work by section, with archive_index.csv
+  01_SuperPro/  04_Planetary_Boundaries/  05_Joint_MILP/  07_MD/  08_Reports/
+  Collaboration_v2/          original collaboration checkout (gitignored)
+  run_logs/                  run_all.py logs (gitignored)
+07_MD/                       overview, progress, validation, change log
+  guides/  methodology/  pb_reviews/  research_notes/  development_history/
+08_Reports/                  formulations/, analysis_reports/, research_papers/
+```
 
-The root contains the GitHub landing README, VS Code workspace configuration, dependency list, shared path definitions, and compatibility links for older commands. Use the numbered folders for new work.
+The root holds `README.md`, `AGENTS.md`, `requirements.txt`, the master runner `run_all.py` (with `run_all.command`), `.gitignore` and the VS Code settings. The compatibility links for older paths were removed on 30 Nov 2026. [Folder_map.json](Folder_map.json) maps every old path, and [06_Archive/archive_index.csv](../06_Archive/archive_index.csv) records the removed links.
 
-The public GitHub layout mirrors the local VS Code organisation at the top level. The local workspace also holds separate collaboration checkouts, licensed inputs, and working files. The newer HGV and recycling-residue corrections are under separate review in [pull request #1](https://github.com/ALIFEPLAYS/FYR_code/pull/1).
+## Relation to the collaboration repository
+
+The joint model began in Alfie's [ALIFEPLAYS/FYR_code](https://github.com/ALIFEPLAYS/FYR_code). Its `main` branch (`e42de43`) uses the same eight numbered folders, but still names the joint folders `05_Joint_MILP/without_LCA/` and `with_PB/`. It also holds the v1 PB analysis only. This repository contains:
+- the v2 analysis from branch `pb-analysis-v2` (`ced7c66`), with SQ and GVA budgets, Method A and Method B, under the new names `cost_only/` and `planetary_boundaries/`;
+- the PB-LCIA files under `04_Planetary_Boundaries/joint_milp_lcia/` instead of `04_Planetary_Boundaries/` directly;
+- the archived carbon-valuation joint model under `06_Archive/05_Joint_MILP/with_LCA_carbon_valuation/`, which corresponds to `06_Archive/Joint_MILP_with_LCA/` on Alfie's `main`.
+
+The HGV and recycling-residue corrections are under separate review in [pull request #1](https://github.com/ALIFEPLAYS/FYR_code/pull/1), on branch `pb-v3-hgv-recycling`. They are not merged here.
+
+Not committed:
+- licensed ecoinvent-derived workbooks (`02_LCA/outputs/`, `02_LCA/electricity/input_data/current_canonical_lca*.xlsx`);
+- Brightway projects;
+- generated model results;
+- copyrighted reference papers;
+- the two local collaboration checkouts.

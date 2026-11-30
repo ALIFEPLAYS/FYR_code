@@ -2,7 +2,7 @@
 
 Mirrors calculate_planetary_boundary_impacts() in Alfie's 4_Joint_MILP/without_LCA/jointmodel_MILP
 (ALIFEPLAYS/FYR_code, feature/final-pb-allocation a183674, lines 1355-1475). It uses the same flows,
-pathways, units and credit conventions, but reads 05_Joint_MILP/results instead of a solved Pyomo model:
+pathways, units and credit conventions, but reads lcia/milp_decisions instead of a solved Pyomo model:
 
     site_batches       -> site_decisions.annual_batches
     E[j, grid|wind]    -> grid_kwh, wind_kwh
@@ -28,8 +28,10 @@ HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[1]
 FACTORS = HERE / "PB_LCIA_perkg.xlsx"
 MASTER = REPO / "02_LCA/outputs/master_lca_route_factor_database_ecoinvent_3_12.xlsx"
-DECISIONS = REPO / "05_Joint_MILP/results"
-ARCHIVED_IMPACTS = REPO / "06_Archive/PB/lcia_ahmed_20261124/results_final/annual_impacts.csv"
+# Saved decisions of the carbon-valuation joint benchmark (now archived in
+# 06_Archive/05_Joint_MILP/with_LCA_carbon_valuation); pinned here as inputs.
+DECISIONS = HERE / "milp_decisions"
+ARCHIVED_IMPACTS = REPO / "06_Archive/04_Planetary_Boundaries/lcia_ahmed_20261124/results_final/annual_impacts.csv"
 OUT = HERE / "results"
 CASES = {"two_stage": "saved two-stage optimised network", "joint": "saved joint optimised network"}
 STATUS = ("INCOMPLETE: Alfie PB_LCIA route factors (pbaesa UUID matching) x saved decisions, MILP reporting "

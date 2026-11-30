@@ -1,0 +1,221 @@
+BAU p=0.0: ok  cost=480,066,835.29
+BAU p=0.05: ok  cost=480,066,835.29
+cost-only p=0.0: ok  cost=479,752,294.02
+B1 GVA p=0.0: ok  cost=742,281,448.99
+B2 GVA p=0.0: ok  cost=479,752,294.02
+A GVA p=0.0 a=0.4281: ok  cost=479,752,294.02
+A GVA p=0.0 a=0.4276: ok  cost=479,752,652.22
+A GVA p=0.0 a=0.4270: ok  cost=479,753,017.34
+A GVA p=0.0 a=0.4265: ok  cost=479,753,453.48
+A GVA p=0.0 a=0.4259: ok  cost=479,753,731.19
+A GVA p=0.0 a=0.4254: ok  cost=479,754,096.31
+A GVA p=0.0 a=0.4248: ok  cost=479,754,484.74
+A GVA p=0.0 a=0.4243: ok  cost=479,754,831.75
+A GVA p=0.0 a=0.4237: ok  cost=479,755,202.61
+A GVA p=0.0 a=0.4232: ok  cost=479,755,567.73
+A GVA p=0.0 a=0.4226: ok  cost=479,756,184.94
+A GVA p=0.0 a=0.4221: ok  cost=479,756,892.34
+A GVA p=0.0 a=0.4215: ok  cost=479,757,599.74
+A GVA p=0.0 a=0.4210: ok  cost=479,758,307.14
+A GVA p=0.0 a=0.4204: ok  cost=479,759,015.62
+B1 SQ p=0.0: ok  cost=742,254,522.80
+B2 SQ p=0.0: ok  cost=479,756,018.94
+A SQ p=0.0 a=1.0805: ok  cost=479,752,294.02
+A SQ p=0.0 a=1.0793: ok  cost=479,752,560.24
+A SQ p=0.0 a=1.0780: ok  cost=479,752,825.92
+A SQ p=0.0 a=1.0767: ok  cost=479,753,092.14
+A SQ p=0.0 a=1.0755: ok  cost=479,753,357.82
+A SQ p=0.0 a=1.0742: ok  cost=479,753,624.04
+A SQ p=0.0 a=1.0729: ok  cost=479,753,889.72
+A SQ p=0.0 a=1.0717: ok  cost=479,754,155.94
+A SQ p=0.0 a=1.0704: ok  cost=479,754,421.62
+A SQ p=0.0 a=1.0691: ok  cost=479,754,687.84
+A SQ p=0.0 a=1.0679: ok  cost=479,754,953.52
+A SQ p=0.0 a=1.0666: ok  cost=479,755,219.20
+A SQ p=0.0 a=1.0654: ok  cost=479,755,485.42
+A SQ p=0.0 a=1.0641: ok  cost=479,755,751.10
+A SQ p=0.0 a=1.0628: ok  cost=479,756,018.94
+cost-only p=0.05: ok  cost=479,752,294.02
+B1 GVA p=0.05: ok  cost=742,857,891.44
+B2 GVA p=0.05: ok  cost=480,188,044.36
+A GVA p=0.05 a=2.7718: ok  cost=479,752,294.02
+A GVA p=0.05 a=2.6038: ok  cost=479,793,596.96
+A GVA p=0.05 a=2.4359: ok  cost=479,834,906.14
+A GVA p=0.05 a=2.2679: ok  cost=479,876,215.32
+A GVA p=0.05 a=2.1000: ok  cost=479,917,524.51
+A GVA p=0.05 a=1.9320: ok  cost=479,958,833.69
+A GVA p=0.05 a=1.7641: ok  cost=480,000,142.87
+A GVA p=0.05 a=1.5961: ok  cost=480,041,452.05
+A GVA p=0.05 a=1.4282: ok  cost=480,082,761.24
+A GVA p=0.05 a=1.2602: ok  cost=480,124,070.42
+A GVA p=0.05 a=1.0923: ok  cost=480,165,379.60
+A GVA p=0.05 a=1.0000: ok  cost=480,188,068.96
+A GVA p=0.05 a=0.9243: ok  cost=480,206,688.79
+A GVA p=0.05 a=0.7563: ok  cost=480,247,997.97
+A GVA p=0.05 a=0.5884: ok  cost=480,289,307.15
+A GVA p=0.05 a=0.4204: ok  cost=480,335,457.87
+B1 SQ p=0.05: ok  cost=742,830,965.24
+B2 SQ p=0.05: ok  cost=480,332,312.54
+A SQ p=0.05 a=2.9745: ok  cost=479,752,294.02
+A SQ p=0.05 a=2.8379: ok  cost=479,783,583.66
+A SQ p=0.05 a=2.7014: ok  cost=479,814,879.54
+A SQ p=0.05 a=2.5649: ok  cost=479,846,175.42
+A SQ p=0.05 a=2.4283: ok  cost=479,877,471.30
+A SQ p=0.05 a=2.2918: ok  cost=479,908,767.18
+A SQ p=0.05 a=2.1552: ok  cost=479,940,063.06
+A SQ p=0.05 a=2.0187: ok  cost=479,971,358.94
+A SQ p=0.05 a=1.8821: ok  cost=480,002,654.82
+A SQ p=0.05 a=1.7456: ok  cost=480,033,950.70
+A SQ p=0.05 a=1.6090: ok  cost=480,065,246.58
+A SQ p=0.05 a=1.4725: ok  cost=480,116,131.23
+A SQ p=0.05 a=1.3359: ok  cost=480,180,585.21
+A SQ p=0.05 a=1.1994: ok  cost=480,245,039.20
+A SQ p=0.05 a=1.0628: ok  cost=480,332,312.54
+cost-only p=0.1: ok  cost=479,752,294.02
+B1 GVA p=0.1: ok  cost=743,434,333.88
+A GVA p=0.1 a=2.7718: ok  cost=479,752,294.02
+A GVA p=0.1 a=2.6038: ok  cost=479,834,876.99
+A GVA p=0.1 a=2.4359: ok  cost=479,917,495.36
+A GVA p=0.1 a=2.2679: ok  cost=480,000,113.72
+A GVA p=0.1 a=2.1000: ok  cost=480,082,732.09
+A GVA p=0.1 a=1.9320: ok  cost=480,165,350.45
+A GVA p=0.1 a=1.7641: ok  cost=480,247,968.82
+A GVA p=0.1 a=1.5961: ok  cost=480,330,587.18
+A GVA p=0.1 a=1.4282: ok  cost=480,413,205.55
+A GVA p=0.1 a=1.2602: ok  cost=480,495,823.91
+A GVA p=0.1 a=1.0923: ok  cost=480,578,442.28
+A GVA p=0.1 a=1.0000: ok  cost=480,623,820.99
+A GVA p=0.1 a=0.9243: ok  cost=480,661,060.64
+A GVA p=0.1 a=0.7563: ok  cost=480,743,679.01
+A GVA p=0.1 a=0.5884: ok  cost=480,826,297.37
+A GVA p=0.1 a=0.4204: ok  cost=480,911,900.13
+B1 SQ p=0.1: ok  cost=743,407,407.69
+A SQ p=0.1 a=2.9745: ok  cost=479,752,294.02
+WARNING (W1001): Setting Var 'is_block.x[j1,LDPE,mechanical_recycling_polyolef
+ins,battery_electric_articulated_hgv]' to a value `-9.99732e-10` (float) not
+in domain NonNegativeReals.
+    See also https://pyomo.readthedocs.io/en/stable/errors.html#w1001
+WARNING (W1001): Setting Var 'is_block.x[j1,PP,mechanical_recycling_polyolefin
+s,battery_electric_articulated_hgv]' to a value `-9.72599e-10` (float) not in
+domain NonNegativeReals.
+    See also https://pyomo.readthedocs.io/en/stable/errors.html#w1001
+WARNING (W1001): Setting Var 'is_block.x[j2,LLDPE,mechanical_recycling_polyole
+fins,battery_electric_articulated_hgv]' to a value `-9.99997e-10` (float) not
+in domain NonNegativeReals.
+    See also https://pyomo.readthedocs.io/en/stable/errors.html#w1001
+WARNING (W1001): Setting Var 'is_block.x[j2,TPE,mechanical_recycling_tpe_tubin
+g,battery_electric_articulated_hgv]' to a value `-1.000004e-09` (float) not in
+domain NonNegativeReals.
+    See also https://pyomo.readthedocs.io/en/stable/errors.html#w1001
+A SQ p=0.1 a=2.8379: ok  cost=479,814,850.39
+A SQ p=0.1 a=2.7014: ok  cost=479,877,442.15
+A SQ p=0.1 a=2.5649: ok  cost=479,940,033.91
+A SQ p=0.1 a=2.4283: ok  cost=480,002,625.67
+A SQ p=0.1 a=2.2918: ok  cost=480,065,217.43
+A SQ p=0.1 a=2.1552: ok  cost=480,127,809.19
+A SQ p=0.1 a=2.0187: ok  cost=480,190,400.95
+A SQ p=0.1 a=1.8821: ok  cost=480,252,992.72
+A SQ p=0.1 a=1.7456: ok  cost=480,315,584.48
+A SQ p=0.1 a=1.6090: ok  cost=480,378,176.24
+A SQ p=0.1 a=1.4725: ok  cost=480,478,935.51
+A SQ p=0.1 a=1.3359: ok  cost=480,607,843.47
+A SQ p=0.1 a=1.1994: ok  cost=480,736,751.44
+A SQ p=0.1 a=1.0628: ok  cost=480,908,583.23
+cost-only p=0.15: ok  cost=479,752,294.02
+B1 GVA p=0.15: ok  cost=744,010,776.33
+A GVA p=0.15 a=2.7718: ok  cost=479,752,294.02
+A GVA p=0.15 a=2.6038: ok  cost=479,875,818.38
+A GVA p=0.15 a=2.4359: ok  cost=479,999,745.92
+A GVA p=0.15 a=2.2679: ok  cost=480,123,673.47
+A GVA p=0.15 a=2.1000: ok  cost=480,247,601.02
+A GVA p=0.15 a=1.9320: ok  cost=480,371,528.57
+A GVA p=0.15 a=1.7641: ok  cost=480,495,456.12
+A GVA p=0.15 a=1.5961: ok  cost=480,619,383.66
+A GVA p=0.15 a=1.4282: ok  cost=480,743,311.21
+A GVA p=0.15 a=1.2602: ok  cost=480,867,238.76
+A GVA p=0.15 a=1.0923: ok  cost=480,991,166.31
+A GVA p=0.15 a=1.0000: ok  cost=481,059,234.37
+A GVA p=0.15 a=0.9243: ok  cost=481,115,093.86
+A GVA p=0.15 a=0.7563: ok  cost=481,239,021.40
+A GVA p=0.15 a=0.5884: ok  cost=481,362,948.95
+A GVA p=0.15 a=0.4204: ok  cost=481,488,342.38
+B1 SQ p=0.15: ok  cost=743,983,850.14
+A SQ p=0.15 a=2.9745: ok  cost=479,752,294.02
+A SQ p=0.15 a=2.8379: ok  cost=479,845,778.47
+WARNING (W1001): Setting Var 'is_block.x[j1,LDPE,mechanical_recycling_polyolef
+ins,battery_electric_articulated_hgv]' to a value `-1e-09` (float) not in
+domain NonNegativeReals.
+    See also https://pyomo.readthedocs.io/en/stable/errors.html#w1001
+WARNING (W1001): Setting Var 'is_block.x[j1,PP,mechanical_recycling_polyolefin
+s,battery_electric_articulated_hgv]' to a value `-1.000004e-09` (float) not in
+domain NonNegativeReals.
+    See also https://pyomo.readthedocs.io/en/stable/errors.html#w1001
+WARNING (W1001): Setting Var
+'is_block.x[j2,Other,landfill_all,battery_electric_articulated_hgv]' to a
+value `-9.99519e-10` (float) not in domain NonNegativeReals.
+    See also https://pyomo.readthedocs.io/en/stable/errors.html#w1001
+A SQ p=0.15 a=2.7014: failed: GAMS did not reach the requested optimality tolerance: {'MODELSTAT': 8.0, 'SOLVESTAT': 3.0, 'OBJEST': 479944979.3231514, 'OBJVAL': 479945304.40299743, 'NUMVAR': 458.0, 'NUMEQU': 571.0, 'NUMDVAR': 189.0, 'NUMNZ': 3097.0, 'ETSOLVE': 300.70400037802756, 'relative_gap': 6.773268600447693e-07}.  cost=nan
+A SQ p=0.15 a=2.5649: ok  cost=480,033,553.75
+A SQ p=0.15 a=2.4283: ok  cost=480,127,441.40
+A SQ p=0.15 a=2.2918: ok  cost=480,221,329.04
+A SQ p=0.15 a=2.1552: ok  cost=480,315,216.68
+A SQ p=0.15 a=2.0187: ok  cost=480,409,104.32
+A SQ p=0.15 a=1.8821: ok  cost=480,502,991.96
+A SQ p=0.15 a=1.7456: ok  cost=480,596,879.61
+A SQ p=0.15 a=1.6090: ok  cost=480,690,767.25
+A SQ p=0.15 a=1.4725: ok  cost=480,840,382.34
+A SQ p=0.15 a=1.3359: ok  cost=481,033,744.29
+A SQ p=0.15 a=1.1994: ok  cost=481,227,106.24
+A SQ p=0.15 a=1.0628: ok  cost=481,484,853.92
+cost-only p=0.25: ok  cost=479,752,294.02
+B1 GVA p=0.25: ok  cost=745,163,661.22
+A GVA p=0.25 a=2.7718: ok  cost=479,752,294.02
+WARNING (W1001): Setting Var 'P_g[1,j1,L,3,mAb,S1]' to a value `-1.8106e-10`
+(float) not in domain NonNegativeReals.
+    See also https://pyomo.readthedocs.io/en/stable/errors.html#w1001
+WARNING (W1001): Setting Var 'P_g[1,j1,L,4,mAb,S1]' to a value `-1.8106e-10`
+(float) not in domain NonNegativeReals.
+    See also https://pyomo.readthedocs.io/en/stable/errors.html#w1001
+A GVA p=0.25 a=2.6038: ok  cost=479,955,966.04
+A GVA p=0.25 a=2.4359: ok  cost=480,162,511.95
+A GVA p=0.25 a=2.2679: ok  cost=480,369,057.87
+A GVA p=0.25 a=2.1000: ok  cost=480,575,603.78
+A GVA p=0.25 a=1.9320: ok  cost=480,782,149.69
+A GVA p=0.25 a=1.7641: ok  cost=480,988,695.61
+A GVA p=0.25 a=1.5961: ok  cost=481,195,241.52
+A GVA p=0.25 a=1.4282: ok  cost=481,401,787.43
+A GVA p=0.25 a=1.2602: ok  cost=481,608,333.35
+A GVA p=0.25 a=1.0923: ok  cost=481,814,879.26
+A GVA p=0.25 a=1.0000: ok  cost=481,928,326.03
+A GVA p=0.25 a=0.9243: ok  cost=482,021,425.17
+A GVA p=0.25 a=0.7563: ok  cost=482,227,971.08
+A GVA p=0.25 a=0.5884: ok  cost=482,434,517.00
+A GVA p=0.25 a=0.4204: ok  cost=482,641,226.89
+B1 SQ p=0.25: ok  cost=745,136,735.03
+A SQ p=0.25 a=2.9745: ok  cost=479,752,294.02
+A SQ p=0.25 a=2.8379: ok  cost=479,905,899.53
+WARNING (W1001): Setting Var 'is_block.x[j2,PP,mechanical_recycling_polyolefin
+s,battery_electric_articulated_hgv]' to a value `-1.000004e-09` (float) not in
+domain NonNegativeReals.
+    See also https://pyomo.readthedocs.io/en/stable/errors.html#w1001
+A SQ p=0.25 a=2.7014: ok  cost=480,062,378.93
+A SQ p=0.25 a=2.5649: ok  cost=480,218,858.34
+A SQ p=0.25 a=2.4283: ok  cost=480,375,337.74
+A SQ p=0.25 a=2.2918: ok  cost=480,531,817.14
+A SQ p=0.25 a=2.1552: ok  cost=480,688,296.55
+A SQ p=0.25 a=2.0187: ok  cost=480,844,775.95
+A SQ p=0.25 a=1.8821: ok  cost=481,001,255.35
+A SQ p=0.25 a=1.7456: ok  cost=481,157,734.75
+A SQ p=0.25 a=1.6090: ok  cost=481,314,214.39
+A SQ p=0.25 a=1.4725: ok  cost=481,563,276.00
+A SQ p=0.25 a=1.3359: ok  cost=481,885,545.91
+A SQ p=0.25 a=1.1994: ok  cost=482,207,815.83
+A SQ p=0.25 a=1.0628: ok  cost=482,637,395.30
+Traceback (most recent call last):
+  File "/Users/a/FYR/New Code/FYR(Code)/11_Collaboration/4_Joint_MILP/with_PB/PB Analysis/v2/pb_analysis_v2.py", line 561, in <module>
+    report(out)
+  File "/Users/a/FYR/New Code/FYR(Code)/11_Collaboration/4_Joint_MILP/with_PB/PB Analysis/v2/pb_analysis_v2.py", line 548, in report
+    write_xlsx(out, notes)
+  File "/Users/a/FYR/New Code/FYR(Code)/11_Collaboration/4_Joint_MILP/with_PB/PB Analysis/v2/pb_analysis_v2.py", line 420, in write_xlsx
+    bt.to_excel(xw, 'budgets', index=False)
+TypeError: NDFrame.to_excel() takes 2 positional arguments but 3 positional arguments (and 1 keyword-only argument) were given

@@ -231,7 +231,7 @@ class RawAuditTests(unittest.TestCase):
 
 class ExportTests(unittest.TestCase):
     def test_milp_budget_file_matches_module(self):
-        path = ROOT / "results_allocation_final/milp_budgets.json"
+        path = ROOT / "results_gva/milp_budgets.json"
         if not path.exists():
             self.skipTest("run tools/finalise_allocation.py first")
         rec = json.loads(path.read_text())
@@ -254,7 +254,7 @@ class FinalisationSensitivityTests(unittest.TestCase):
 
     def test_crossed_scenarios_reproduce_the_reference_and_extremes(self):
         import csv
-        out = ROOT / "results_allocation_final"
+        out = ROOT / "results_gva"
         with (out / "crossed_climate_sensitivity.csv").open(newline="") as stream:
             rows = list(csv.DictReader(stream))
         references = [r for r in rows if (r["weight_case"], r["value_basis"], r["input_origin"], r["inventory_case"]) ==

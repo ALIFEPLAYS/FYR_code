@@ -3,7 +3,7 @@
 Ability to pay and the FCE variants were archived on 24 Nov 2026 (archive/allocation_multimethod_20261124/,
 which also holds the earlier two-method version of this script and its outputs).
 
-Reads only committed files and writes 04_Planetary_Boundaries/results_allocation_final/:
+Reads only committed files and writes 04_Planetary_Boundaries/results_gva/:
   utilisation_summary.csv     nine indicators: budget, impact, % of budget used, exceeded flag
   budgets_long.csv            every value basis x indicator (budget, impact, utilisation)
   sensitivity_climate.csv     climate utilisation under every documented total-GVA variant
@@ -29,7 +29,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 import pb_allocation as pa  # noqa: E402
 
-OUT = ROOT / "results_allocation_final"
+OUT = ROOT / "results_gva"
 VERIFY = ROOT / "data/total_gva_verification_2022.json"
 IMPACTS_SHA256 = "4105bad8512fb919e2c079c6c5dc27a962d4f92ba9712d36cbf557f8144c4cd5"  # lcia/results/annual_impacts.csv
 AUDIT = ROOT / "data/audit_from_raw_2022.json"

@@ -2,11 +2,6 @@
 __pycache__/
 *.py[cod]
 .venv/
-LCA/outputs/
-MILP/results/
-electricity/outputs/
-mAb_SupplyChain_model/results/
-run_logs/
 .vscode/
 .ipynb_checkpoints/
 **/.ipynb_checkpoints/
@@ -16,55 +11,35 @@ run_logs/
 .env.*
 !.env.example
 
-# Locally supplied/generated LCA factors: review redistribution rights separately.
-electricity/input_data/current_canonical_lca*.xlsx
-SuperPro_Reports_Data_Extraction/plastic_composition/brightway_lca_results.xlsx
-SuperPro_Reports_Data_Extraction/plastic_composition/superpro_output_waste_lca_defensible.xlsx
-
-# Separate checkout of Alfie's collaboration repository.
-/ALIFEPLAYS_FYR_code/
-
-# Numbered project folders (same exclusions as legacy paths).
-02_LCA/outputs/
-04_Industrial_Symbiosis_MILP/results/
-06_Electricity/outputs/
-03_mAb_Supply_Chain/results/
-10_Run_Logs/
-06_Electricity/input_data/current_canonical_lca*.xlsx
-01_SuperPro/plastic_composition/brightway_lca_results.xlsx
-01_SuperPro/plastic_composition/superpro_output_waste_lca_defensible.xlsx
-/11_Collaboration/
-
-# Local generated assessments and reference-paper copies.
-/ALIFEPLAYS_FYR_code
-/07_PB/results/
-/07_PB/review/
-/05_Joint_MILP/results/
-/09_Documentation/01_Research_Papers/*.pdf
-/03_mAb_Supply_Chain/*.pdf
+# Licensed ecoinvent-derived workbooks and local LCA outputs (supplied locally, never committed).
+/02_LCA/outputs/
+/02_LCA/electricity/outputs/
+/02_LCA/electricity/input_data/current_canonical_lca*.xlsx
+/01_SuperPro/plastic_composition/brightway_lca_results.xlsx
+/01_SuperPro/plastic_composition/superpro_output_waste_lca_defensible.xlsx
 /01_SuperPro/data/interim/superpro_brightway_overall_inventory_review.xlsx
-# Retain a visible logs folder in fresh checkouts without uploading logs.
-!/10_Run_Logs/
-/10_Run_Logs/*
-!/10_Run_Logs/README.md
 
-# Compatibility link to PB spreadsheet exports.
-/outputs
+# Locally generated model results (rerun from the scripts; saved results are tracked elsewhere).
+/03_Sequential_Modelling/supply_chain/results/
+/03_Sequential_Modelling/industrial_symbiosis/results/
+/05_Joint_MILP/cost_only/results/
+/05_Joint_MILP/planetary_boundaries/pb_analysis_v1/.run/
+/05_Joint_MILP/planetary_boundaries/pb_analysis_v1/.run-bau-wind/
 
-# Canonical locations of local outputs, licensed inputs and nested checkouts.
-/03_Sequential_Modelling/Supply_Chain/results/
-/03_Sequential_Modelling/Industrial_Symbiosis/results/
-/02_LCA/Electricity/outputs/
-/02_LCA/Electricity/input_data/current_canonical_lca*.xlsx
-/05_Joint_MILP/Collaboration/
+# Separate Git worktrees of the collaboration repository (ALIFEPLAYS/FYR_code).
+/05_Joint_MILP/hgv_recycling_corrections_pending/
 /06_Archive/Collaboration_v2/
-/06_Archive/PB/lcia_ahmed_20261124/results/
-/06_Archive/PB/lcia_ahmed_20261124/results_v2/
-/06_Archive/PB/lcia_ahmed_20261124/exports/
-/06_Archive/PB/lcia_ahmed_20261124/.runtime/
-/06_Archive/PB/lcia_ahmed_20261124/review/
-/06_Archive/Run_Logs/*
-!/06_Archive/Run_Logs/README.md
-/08_Reports/Research_Papers/*.pdf
-/11_Collaboration_pb_v3
-/11_Collaboration
+
+# Archived PB pipeline: licensed-data derivatives, runtime copies and spreadsheet exports.
+/06_Archive/04_Planetary_Boundaries/lcia_ahmed_20261124/.runtime/
+/06_Archive/04_Planetary_Boundaries/lcia_ahmed_20261124/results/
+/06_Archive/04_Planetary_Boundaries/lcia_ahmed_20261124/results_v2/
+/06_Archive/04_Planetary_Boundaries/lcia_ahmed_20261124/review/
+/06_Archive/04_Planetary_Boundaries/lcia_ahmed_20261124/exports/
+
+# run_all.py logs: keep the folder and its README only.
+/06_Archive/run_logs/*
+!/06_Archive/run_logs/README.md
+
+# Copyrighted reference papers are kept locally only.
+/08_Reports/research_papers/*.pdf

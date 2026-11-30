@@ -1,46 +1,189 @@
 {
-  "date": "2026-11-29",
-  "before_after_identical_joint_csv_sha256": {
-    "manufacturing_lines.csv": "d17ed93e7d62980399c6555b313026fb1174cef993c720ea757f8e7b24cc40fe",
-    "polymer_routing.csv": "5c4ed2d6222cb7c9e3e87f48b943a53172a23e5df4c9637af5ebee33a8389ff1",
-    "comparison.csv": "ef40012361b881c26195ac7dd9020a95413b7abc5f28363ae4dcfc1487e2d5a3",
-    "site_decisions.csv": "d1597f803fd24f568be42c57bb1b4eaa75181c8bb793df91cd8cda4156a8dc0d",
-    "route_mix.csv": "074d0b5669b7a6e99ff7bb24015c15bab6a224cb6df1fcd6c943d6d9d3cb269a",
-    "is_breakdown.csv": "f226d4b1a2250bd6edcb9319628e3009a6b8c856e04c43d08588d1280cc08f22"
+  "latest": {
+    "date": "2026-11-30",
+    "scope": "Final-report repository cleanup (branch cleanup/final-report-structure). Baseline: committed v2 replica (ALIFEPLAYS/FYR_code ced7c66) and FYR-Code pre-cleanup snapshot 5c682a9; after: reorganised tree.",
+    "solver": "GAMS 54.5.0 / CPLEX for the joint models; SciPy HiGHS for the sequential IS MILP; HiGHS/auto for the supply chain",
+    "joint_milp": {
+      "cost_only_exported_gams_model_sha256": "be95cb4efcf8539464338edc7ef4ef3e0a3b5afb751a5777f724ad40eed893d2",
+      "gams_model_identical_before_after": true,
+      "pb_batch_inventory_sha256": "e0a166b29b7aedc72722a861eb9005ca87894f06efadc53d2892daf8dc31c9b2",
+      "runs_v2_json_sha256": "e45cb759adb54e57c479d2a1bf4295874e5a1cb84e20fb9bee1baa96465abb51",
+      "inputs": {
+        "eligibility": {
+          "path": "03_Sequential_Modelling/industrial_symbiosis/inputs/polymer_route_eligibility_20260722.xlsx",
+          "sha256": "818b84837a8d3fb62640f78b33acae1c48703c2284ed0fec87c1e07fae6673de",
+          "identical_to_v2_run_input": true
+        },
+        "lca": {
+          "path": "02_LCA/outputs/master_lca_route_factor_database_ecoinvent_3_12.xlsx",
+          "sha256": "7700c3575d016f2c5d20e194caa9ecd7dffc6cc94a7077783320b872ad82cb5b",
+          "identical_to_v2_run_input": true
+        },
+        "params": {
+          "path": "03_Sequential_Modelling/parameters/MILP_central_params.json",
+          "sha256": "7ff22afb71303a8a7db8781be8ddd00d353fd078cd4ab07e6f8e79020d644ed9",
+          "identical_to_v2_run_input": true
+        },
+        "itemised_costs": {
+          "path": "01_SuperPro/data/processed/itemised_costs_20261110.csv",
+          "sha256": "28d11387e9d8ad478742b2743c723cf2374b182e7b1434da17195adea9f0642e",
+          "identical_to_v2_run_input": true
+        },
+        "pb_factor": {
+          "path": "04_Planetary_Boundaries/joint_milp_lcia/PB_LCIA_perkg.xlsx",
+          "sha256": "9fa1333c5a408a6595cf5a7b7d0dee58266a39dc6b82604d1068f3eef6f8165d",
+          "identical_to_v2_run_input": true
+        },
+        "pb_budget": {
+          "path": "04_Planetary_Boundaries/joint_milp_lcia/FYR_Economic_Allocation.xlsx",
+          "sha256": "d315c6a2363c80f20b2d87e9f60ff16a2e984948a5c5d917dddc5f059e6de12e",
+          "identical_to_v2_run_input": true
+        },
+        "mab_fedbatch_1000_sut_EIR.xls": {
+          "path": "01_SuperPro/rawSP_reports/mab_fedbatch_1000_sut_EIR.xls",
+          "sha256": "0d7822470a6cb44892dbb085fd4a803c41cd3e67f3abbd5f99a2ace12f9cea17",
+          "identical_to_v2_run_input": true
+        },
+        "mab_fedbatch_1000_sut_EMS.xls": {
+          "path": "01_SuperPro/rawSP_reports/mab_fedbatch_1000_sut_EMS.xls",
+          "sha256": "0f1b1e08c9cb491f0c1a7d3c3272dc61f1c768df7c5f407a69b8fee4bb1265a3",
+          "identical_to_v2_run_input": true
+        },
+        "mab_fedbatch_1000_sut_EQR.xls": {
+          "path": "01_SuperPro/rawSP_reports/mab_fedbatch_1000_sut_EQR.xls",
+          "sha256": "a6e326914cfa9d253758bceb9588df4b248af092fd7f0f636050cbedf1ae5309",
+          "identical_to_v2_run_input": true
+        },
+        "mab_fedbatch_1000_sut_ICR.xls": {
+          "path": "01_SuperPro/rawSP_reports/mab_fedbatch_1000_sut_ICR.xls",
+          "sha256": "0abeda42cd701be608056b3a956989d173fe6de046114882724af57c3959d544",
+          "identical_to_v2_run_input": true
+        },
+        "mab_fedbatch_1000_sut_IDR.xls": {
+          "path": "01_SuperPro/rawSP_reports/mab_fedbatch_1000_sut_IDR.xls",
+          "sha256": "53dbb0f19d443473016bfaf0de72e5c69a6e192408d8b16847573cab2652790c",
+          "identical_to_v2_run_input": true
+        },
+        "mab_fedbatch_1000_sut_SR.xls": {
+          "path": "01_SuperPro/rawSP_reports/mab_fedbatch_1000_sut_SR.xls",
+          "sha256": "7f827efe18e7afc4510eec855249002f0c644e0ec1452bf882f730a578384452",
+          "identical_to_v2_run_input": false
+        }
+      },
+      "reference_solves": {
+        "BAU_p0": {
+          "total_cost_gbp_per_year": 480066835.2931585,
+          "equal_before_after": true,
+          "abs_cost_diff_vs_saved_runs_v2": 0.0,
+          "max_rel_impact_diff_vs_saved_runs_v2": 0.0
+        },
+        "cost_only_p0": {
+          "total_cost_gbp_per_year": 479752294.0167342,
+          "equal_before_after": true,
+          "abs_cost_diff_vs_saved_runs_v2": 0.0,
+          "max_rel_impact_diff_vs_saved_runs_v2": 0.0
+        },
+        "cost_only_p0.05": {
+          "total_cost_gbp_per_year": 479752294.0167342,
+          "equal_before_after": true,
+          "abs_cost_diff_vs_saved_runs_v2": 0.0,
+          "max_rel_impact_diff_vs_saved_runs_v2": 0.0
+        },
+        "A_GVA_p0_tightest": {
+          "total_cost_gbp_per_year": 479759015.62076056,
+          "equal_before_after": true,
+          "abs_cost_diff_vs_saved_runs_v2": 0.0,
+          "max_rel_impact_diff_vs_saved_runs_v2": 0.0
+        },
+        "A_SQ_p0_tightest": {
+          "total_cost_gbp_per_year": 479756018.9367342,
+          "equal_before_after": true,
+          "abs_cost_diff_vs_saved_runs_v2": 0.0,
+          "max_rel_impact_diff_vs_saved_runs_v2": 0.0
+        },
+        "B1_GVA_p0": {
+          "total_cost_gbp_per_year": 742281448.9892155,
+          "equal_before_after": true,
+          "abs_cost_diff_vs_saved_runs_v2": 0.0,
+          "max_rel_impact_diff_vs_saved_runs_v2": 0.0
+        },
+        "B2_SQ_p0": {
+          "total_cost_gbp_per_year": 479756018.9367342,
+          "equal_before_after": true,
+          "abs_cost_diff_vs_saved_runs_v2": 0.0,
+          "max_rel_impact_diff_vs_saved_runs_v2": 0.0
+        }
+      },
+      "results_v2_xlsx_report_rebuild": "all 16 sheets equal to the saved workbook and to the baseline rebuild",
+      "cli_runs": "joint_PB_BAU.py and run_cost_only.py: solution .dat, exported .gms and all result CSVs byte-identical before/after; only solver timing/log files differ. run_cost_only.py stops in validate_solution (max violation 9.85654) both before and after (pre-existing).",
+      "v1_runner": "Climate Change sheet stops at the PB source-SHA check both before and after (pre-existing); saved v1 workbooks retained as results of record."
+    },
+    "sequential_and_other": {
+      "supply_chain_csv_sha256": "cc7983645f3f42758195e59ca54f257e53bea6fd8711c8a613fb3150da97d378",
+      "supply_chain_identical_before_after": true,
+      "industrial_symbiosis_master_and_routing_csvs_identical_before_after": true,
+      "industrial_symbiosis_csv_count": 19,
+      "pb_annual_impacts_sha256": "4105bad8512fb919e2c079c6c5dc27a962d4f92ba9712d36cbf557f8144c4cd5",
+      "pb_allocation_tests_passed": 30,
+      "lca_validate_inputs": "passed (873.168 kg SUT polymer per batch, 3 unmapped SUT rows)",
+      "electricity_validators": "validate_results and validate_roadmap PASS (saved outputs)",
+      "run_all_dry_run": "passed; differs from baseline only by the renamed supply_chain path"
+    },
+    "not_run": [
+      "SuperPro notebook re-execution",
+      "Brightway LCA/LCIA rebuilds (licensed ecoinvent)",
+      "full PB v2 re-solve (several hundred solves)",
+      "v1 PB workbook regeneration (blocked by pre-existing SHA check)",
+      "IS epsilon/OAT/Sobol/scenario long runs",
+      "electricity transition re-solves (validators on saved outputs only)"
+    ]
   },
-  "non_provenance_validation_identical": true,
-  "pb_annual_impacts_sha256": "4105bad8512fb919e2c079c6c5dc27a962d4f92ba9712d36cbf557f8144c4cd5",
-  "pb_allocation_tests_passed": 30,
-  "collaboration_eight_solve_verification_passed": true,
-  "collaboration_additional_checks": [
+  "history": [
     {
-      "scenario": "S0_original",
-      "case": "Method A SQ parity",
-      "alpha": 1.071682,
-      "cost_gbp_per_year": 479754155.9367342
-    },
-    {
-      "scenario": "S0_original",
-      "case": "Method B SQ parity stage 2",
-      "cap": 1.0628289390525816,
-      "cost_gbp_per_year": 479756018.9367342
-    },
-    {
-      "scenario": "HR_bev_grid_residue",
-      "case": "Method A SQ parity",
-      "alpha": 1.080634,
-      "cost_gbp_per_year": 479768186.29340017
-    },
-    {
-      "scenario": "HR_bev_grid_residue",
-      "case": "Method B SQ parity stage 2",
-      "cap": 1.0793668985756188,
-      "cost_gbp_per_year": 494691040.58909357
+      "date": "2026-11-29",
+      "before_after_identical_joint_csv_sha256": {
+        "manufacturing_lines.csv": "d17ed93e7d62980399c6555b313026fb1174cef993c720ea757f8e7b24cc40fe",
+        "polymer_routing.csv": "5c4ed2d6222cb7c9e3e87f48b943a53172a23e5df4c9637af5ebee33a8389ff1",
+        "comparison.csv": "ef40012361b881c26195ac7dd9020a95413b7abc5f28363ae4dcfc1487e2d5a3",
+        "site_decisions.csv": "d1597f803fd24f568be42c57bb1b4eaa75181c8bb793df91cd8cda4156a8dc0d",
+        "route_mix.csv": "074d0b5669b7a6e99ff7bb24015c15bab6a224cb6df1fcd6c943d6d9d3cb269a",
+        "is_breakdown.csv": "f226d4b1a2250bd6edcb9319628e3009a6b8c856e04c43d08588d1280cc08f22"
+      },
+      "non_provenance_validation_identical": true,
+      "pb_annual_impacts_sha256": "4105bad8512fb919e2c079c6c5dc27a962d4f92ba9712d36cbf557f8144c4cd5",
+      "pb_allocation_tests_passed": 30,
+      "collaboration_eight_solve_verification_passed": true,
+      "collaboration_additional_checks": [
+        {
+          "scenario": "S0_original",
+          "case": "Method A SQ parity",
+          "alpha": 1.071682,
+          "cost_gbp_per_year": 479754155.9367342
+        },
+        {
+          "scenario": "S0_original",
+          "case": "Method B SQ parity stage 2",
+          "cap": 1.0628289390525816,
+          "cost_gbp_per_year": 479756018.9367342
+        },
+        {
+          "scenario": "HR_bev_grid_residue",
+          "case": "Method A SQ parity",
+          "alpha": 1.080634,
+          "cost_gbp_per_year": 479768186.29340017
+        },
+        {
+          "scenario": "HR_bev_grid_residue",
+          "case": "Method B SQ parity stage 2",
+          "cap": 1.0793668985756188,
+          "cost_gbp_per_year": 494691040.58909357
+        }
+      ],
+      "collaboration_additional_check_tolerances": {
+        "cost_absolute_gbp": 0.1,
+        "per_category_relative": 0.0001,
+        "per_category_absolute": 1e-14
+      }
     }
-  ],
-  "collaboration_additional_check_tolerances": {
-    "cost_absolute_gbp": 0.1,
-    "per_category_relative": 0.0001,
-    "per_category_absolute": 1e-14
-  }
+  ]
 }

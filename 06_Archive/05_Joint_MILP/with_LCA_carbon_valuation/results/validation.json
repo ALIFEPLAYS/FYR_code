@@ -1,0 +1,40 @@
+{
+  "two_stage_is": {
+    "max_core_constraint_violation": 1.862645149230957e-09,
+    "max_integrality_violation": 0.0,
+    "max_bound_violation": 0.0
+  },
+  "two_stage_replay": {
+    "active_rows": 504,
+    "max_row_violation": 1.4901161193847656e-08,
+    "max_bound_violation": 0.0,
+    "max_integrality_error": 0.0
+  },
+  "joint": {
+    "active_rows": 504,
+    "max_row_violation": 5.960464477539063e-08,
+    "max_bound_violation": 0.0,
+    "max_integrality_error": 5.684341886080802e-14
+  },
+  "joint_solver": "HiGHS",
+  "termination": "optimal",
+  "objective_lower_bound_gbp": 481277104.336256,
+  "objective_gap_gbp": 0.0,
+  "shared_recycler_caps_t_per_year": {
+    "mechanical_recycling_polyolefins": 464.80583036999997,
+    "mechanical_recycling_tpe_tubing": 268.8102270000001
+  },
+  "usd2019_to_gbp2026": 1.022785,
+  "removed_power_usd_per_batch": 7328.59132231405,
+  "carbon_gbp_per_t": 328.71405599999997,
+  "input_sha256": {
+    "mAb_SupplyChain_model/mab_supply_chain_superpro_v2_results.csv": "86f721d002071e82c3742d072b8c316b0c178784e0526e9d4b742f2d599d321f",
+    "MILP/inputs/polymer_route_eligibility_20260722.xlsx": "818b84837a8d3fb62640f78b33acae1c48703c2284ed0fec87c1e07fae6673de",
+    "LCA/outputs/master_lca_route_factor_database_ecoinvent_3_12.xlsx": "7700c3575d016f2c5d20e194caa9ecd7dffc6cc94a7077783320b872ad82cb5b",
+    "SuperPro_Reports_Data_Extraction/data/processed/SP_master_dataset.xlsx": "a1dd674bbe8f7d96cfebc3252a1f49f64c332f9d3cf48388e170fd4b9ef3cb8e",
+    "parameters/MILP_central_params.json": "7ff22afb71303a8a7db8781be8ddd00d353fd078cd4ab07e6f8e79020d644ed9",
+    "SuperPro_Reports_Data_Extraction/data/processed/manufacturing_footprint_inputs_and_costs_20260703.xlsx": "fb56e3bf6d8f96aa696e6d25899459196d19a9a7c74a5a060e34a8607e5f876f",
+    "mAb_SupplyChain_model/mAb_SupplyChain_v1.py": "b2b02212047a2f813493fb079f2f9876814298b0e0ecc381ca97c6aea5cc7c25",
+    "MILP/code/run_master_MILP.py": "0e4ad3794c0672f419823b1cc8b6ec549d4c1d8f83964b3ad71c4b46b2af6e75"
+  }
+}

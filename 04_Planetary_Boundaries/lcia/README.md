@@ -1,7 +1,7 @@
 # PB characterisation (Alfie's code — current)
 
 PBAESA characterisation of every route in the master LCA workbook, per optimisation unit.
-This replaces the archived pipeline in [`../archive/lcia_ahmed_20261124/`](../../06_Archive/PB/lcia_ahmed_20261124/README.md).
+This replaces the archived pipeline in [`06_Archive/04_Planetary_Boundaries/lcia_ahmed_20261124/`](../../06_Archive/04_Planetary_Boundaries/lcia_ahmed_20261124/README.md).
 
 ## Source
 
@@ -18,6 +18,7 @@ Keep local changes limited to path wiring. The source blobs below identify the u
 | `hh.py` | local | Shim only. Upstream renamed `hh.py` but `PB_LCIA.py` still imports `hh`. |
 | `PB_LCIA_perkg.xlsx` | local | **Current factors**: `PB_LCIA.py` run on 24 Nov 2026 against our master workbook (SHA 7700c3…). Log: `run_20261124.log` |
 | `annual_impacts.py` | local | Factors × saved MILP decisions → `results/annual_impacts.csv`, using the accounting of Alfie's `jointmodel_MILP` PB reporting |
+| `milp_decisions/` | pinned | `site_decisions.csv`, `polymer_routing.csv` and `comparison.csv` from the carbon-valuation joint benchmark (`06_Archive/05_Joint_MILP/with_LCA_carbon_valuation/results`). Copied 30 Nov 2026 so that this active pipeline does not read the archive. SHA-256 hashes match `results/provenance.json`. |
 
 ## Method
 

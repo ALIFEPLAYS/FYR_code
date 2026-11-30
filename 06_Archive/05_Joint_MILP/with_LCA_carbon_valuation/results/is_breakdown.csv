@@ -1,0 +1,19 @@
+case_id,case_name,reporting_block,category,annual_cost_gbp,annualised_capex_gbp,annual_gwp_kgco2e,net_freshwater_withdrawal_m3,annual_opex_and_net_revenue_gbp
+two_stage,Two Stage,Manufacturing electricity - reported separately,Electricity,11528848.93545,0.0,889696.6995247548,0.0,11528848.93545
+two_stage,Two Stage,SUT plastics life cycle,Virgin polymer production,0.0,0.0,2439125.4521917435,0.0,0.0
+two_stage,Two Stage,SUT plastics life cycle,Pharmaceutical-grade SUT component manufacturing,0.0,0.0,1428415.9074569999,0.0,0.0
+two_stage,Two Stage,SUT plastics life cycle,Avoided virgin polymer production credit,0.0,0.0,-1440885.1241962174,0.0,0.0
+two_stage,Two Stage,Industrial symbiosis routing,"Plastic end-of-life, autoclave and energy-credit balance",-90739.19466846026,0.0,629215.7242474381,0.0,-90739.19466846026
+two_stage,Two Stage,Industrial symbiosis routing,Water,24646.548870000002,7209.0,4942.44198785729,9475.459980000001,17437.548870000002
+two_stage,Two Stage,Industrial symbiosis routing,Biomass,138.0,0.0,-11555.726605282576,0.0,138.0
+two_stage,Two Stage,Industrial symbiosis routing,Transport,38642.799999999996,0.0,16859.6,0.0,38642.799999999996
+two_stage,Two Stage,Fixed manufacturing background,Fixed non-electric manufacturing,0.0,0.0,674116.2626645766,0.0,0.0
+joint,Joint,Manufacturing electricity - reported separately,Electricity,11528848.93545,0.0,889696.6995247548,0.0,11528848.93545
+joint,Joint,SUT plastics life cycle,Virgin polymer production,0.0,0.0,2439125.452191744,0.0,0.0
+joint,Joint,SUT plastics life cycle,Pharmaceutical-grade SUT component manufacturing,0.0,0.0,1428415.9074569996,0.0,0.0
+joint,Joint,SUT plastics life cycle,Avoided virgin polymer production credit,0.0,0.0,-1440885.1241962174,0.0,0.0
+joint,Joint,Industrial symbiosis routing,"Plastic end-of-life, autoclave and energy-credit balance",-90739.19466846027,0.0,629215.7242474374,0.0,-90739.19466846027
+joint,Joint,Industrial symbiosis routing,Water,24646.54887,7209.0,4942.44198785729,9475.459980000001,17437.54887
+joint,Joint,Industrial symbiosis routing,Biomass,138.0,0.0,-11555.726605282578,0.0,138.0
+joint,Joint,Industrial symbiosis routing,Transport,35742.0,0.0,15593.999999999998,0.0,35742.0
+joint,Joint,Fixed manufacturing background,Fixed non-electric manufacturing,0.0,0.0,674116.2626645766,0.0,0.0

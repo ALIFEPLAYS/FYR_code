@@ -1,4 +1,4 @@
-> **Status, 24 Nov 2026: only total GVA is current.** Ability to pay and all total-FCE variants have been archived with their code, tests and results in `archive/allocation_multimethod_20261124/`. Sections on those methods below are kept as the record of the 19 Nov decision. Current outputs in `results_allocation_final/` contain total GVA only, and the budgets are unchanged. **The utilisation figures below use the archived impacts.** The current impacts come from Alfie's characterisation (`07_PB/lcia/results/annual_impacts.csv`) and give a total GVA climate utilisation of 39.53%, not 64.90%. Astra's `audit/` is archived in `07_PB/archive/allocation_multimethod_20261124/audit/`.
+> **Status, 24 Nov 2026: only total GVA is current.** Ability to pay and all total-FCE variants have been archived with their code, tests and results in `06_Archive/04_Planetary_Boundaries/allocation_multimethod_20261124/`. Sections on those methods below are kept as the record of the 19 Nov decision. Current outputs in `results_allocation_final/` contain total GVA only, and the budgets are unchanged. **The utilisation figures below use the archived impacts.** The current impacts come from Alfie's characterisation (`07_PB/lcia/results/annual_impacts.csv`) and give a total GVA climate utilisation of 39.53%, not 64.90%. Astra's `audit/` is archived in `07_PB/06_Archive/04_Planetary_Boundaries/allocation_multimethod_20261124/audit/`.
 
 # Planetary-boundary allocation for the UK mAb network: final methodology
 
@@ -7,9 +7,9 @@ Consolidated 19 November 2026 on branch `feature/final-pb-allocation`. This docu
 | | |
 |---|---|
 | Code | [`pb_allocation.py`](pb_allocation.py): one entry point, committed data only |
-| Results | [`results_allocation_final/`](results_allocation_final/) |
+| Results | [`results_gva/`](results_gva) |
 | Tests | [`tests/test_pb_allocation.py`](tests/test_pb_allocation.py): 42 tests pass; 24 export checks pass |
-| Independent checks | [`tools/audit_from_raw.py`](tools/audit_from_raw.py) (Claude), [`audit/`](archive/allocation_multimethod_20261124/audit/) (Astra) |
+| Independent checks | [`tools/audit_from_raw.py`](tools/audit_from_raw.py) (Claude), [`audit/`](../06_Archive/04_Planetary_Boundaries/allocation_multimethod_20261124/audit) (Astra) |
 | Traceability | §12 |
 
 ## 1. Final results
@@ -28,9 +28,9 @@ Both central values agree between the two reviews and are reproduced from raw so
 
 | | Total GVA | Ability to pay |
 |---|---:|---:|
-| One assumption at a time ([`sensitivity_climate.csv`](results_allocation_final/sensitivity_climate.csv)) | 51.5–93.3% | 106.1–1,539% |
-| Value basis × input origin, 36 combinations ([`envelope_climate.csv`](results_allocation_final/envelope_climate.csv)) | 46.3–106.9% (6 of 36 exceed) | 84.2–1,763% (34 of 36 exceed) |
-| Also × weight cases × 9 physical inventory cases ([`crossed_climate_sensitivity.csv`](results_allocation_final/crossed_climate_sensitivity.csv)) | **39.5–108.2%** (114 of 1,440 exceed) | **70.4–1,773%** (2,312 of 2,520 exceed) |
+| One assumption at a time ([`sensitivity_climate.csv`](results_gva/sensitivity_climate.csv)) | 51.5–93.3% | 106.1–1,539% |
+| Value basis × input origin, 36 combinations ([`envelope_climate.csv`](results_gva/envelope_climate.csv)) | 46.3–106.9% (6 of 36 exceed) | 84.2–1,763% (34 of 36 exceed) |
+| Also × weight cases × 9 physical inventory cases ([`crossed_climate_sensitivity.csv`](results_gva/crossed_climate_sensitivity.csv)) | **39.5–108.2%** (114 of 1,440 exceed) | **70.4–1,773%** (2,312 of 2,520 exceed) |
 | Physical inventory cases only (materials × electricity), central budget | 55.5–65.3% | 131–154% |
 
 These are discrete scenario ranges, not probability intervals. Over all cases, total GVA is within budget in 92% and ability to pay exceeds it in 92%. The most robust research finding is the one Astra stated: **the reference plan moves from below to above its climate threshold when entitlement changes from equal per-capita to income-weighted producer-region allocation**, before any design decision changes.
@@ -156,7 +156,7 @@ Tests confirm it on synthetic economies: one sector gets exactly 1, where PBAESA
 
 ## 7. Results by boundary
 
-Reference valuation and origins. † = exceeded. Full table: [`utilisation_summary.csv`](results_allocation_final/utilisation_summary.csv).
+Reference valuation and origins. † = exceeded. Full table: [`utilisation_summary.csv`](results_gva/utilisation_summary.csv).
 
 | PB indicator | Unit | Annual impact | Budget, total GVA | **Total GVA** | Budget, ATP | **ATP** | Total FCE |
 |---|---|---:|---:|---:|---:|---:|---:|
@@ -170,9 +170,9 @@ Reference valuation and origins. † = exceeded. Full table: [`utilisation_summa
 | Nitrogen cycle | Tg N/yr | 1.220e-07 | 1.034e-04 | 0.12% | 4.375e-05 | 0.28% | 0.05% |
 | Land-system change | Mkm² | 1.519e-07 | 1.420e-04 | 0.11% | 6.005e-05 | 0.25% | 0.05% |
 
-![Utilisation by boundary](results_allocation_final/utilisation_by_boundary.svg)
+![Utilisation by boundary](results_gva/utilisation_by_boundary.svg)
 
-![Climate sensitivity](results_allocation_final/climate_sensitivity.svg)
+![Climate sensitivity](results_gva/climate_sensitivity.svg)
 
 SOS values (PBAESA, pinned): climate 1 W/m², biosphere 10 BII %-points, ocean acidification 0.688 Ωarag, ozone 14.5 DU, P 10 Tg/yr, N 62 Tg/yr, freshwater 4,000 km³/yr, aerosols 0.11 AOD, land 85.1 Mkm². Native units are preserved. Annual activity yields W/m² with no extra annual divisor. Climate forcing is not interchangeable with kg CO₂e, and the indicator set omits novel entities and regional water criteria.
 
@@ -199,7 +199,7 @@ import pb_allocation as pa
 B = pa.budget_vector("total_gva")          # primary; or "ability_to_pay"
 ```
 
-The same vectors are in [`milp_budgets.json`](results_allocation_final/milp_budgets.json), which contains only the two decision methods.
+The same vectors are in [`milp_budgets.json`](results_gva/milp_budgets.json), which contains only the two decision methods.
 1. **Fix outside the optimiser:** functional demand (4,000 kg/yr delivered), the bulk-product gate, the 2022 budget year, valuation and geography. The solver must not enlarge its entitlement by spending more, producing surplus or relabelling purchase origins.
 2. **Rows:** Σ_k a_ck q_k / B_c ≤ 1 (dimensionless), including fixed burdens on the left. Each activity is counted once (electricity, treatment, reuse, credits), and decisions without coefficients are controlled so that an uncharacterised activity cannot win by default.
 3. **Validate** row evaluations against the frozen plan (climate 1.0828×10⁻⁶ W/m²) and recompute residuals in native units.
@@ -239,7 +239,7 @@ Optional rebuilds: `tools/build_ability_to_pay_weights.py`, `tools/extract_netwo
 |---|---|
 | Claude implementation | branch `feature/pb-allocation-methods`, commit 7b0a4bb; its outputs in `results_allocation_final/pre_audit_20261119/` |
 | Claude audit | same branch, commit 035538e; text in `audit/METHODOLOGY_pre_consolidation_20261119.md` §12 |
-| Astra audit and finalisation | branch `codex/pb-allocation-final`, commit 3c07961; [`audit/INDEPENDENT_AUDIT_ASTRA.md`](archive/allocation_multimethod_20261124/audit/INDEPENDENT_AUDIT_ASTRA.md), [`FINALISATION.md`](archive/allocation_multimethod_20261124/FINALISATION.md) |
+| Astra audit and finalisation | branch `codex/pb-allocation-final`, commit 3c07961; [`audit/INDEPENDENT_AUDIT_ASTRA.md`](../06_Archive/04_Planetary_Boundaries/allocation_multimethod_20261124/audit/INDEPENDENT_AUDIT_ASTRA.md), [`FINALISATION.md`](../06_Archive/04_Planetary_Boundaries/allocation_multimethod_20261124/FINALISATION.md) |
 | Consolidation (this document) | branch `feature/final-pb-allocation` |
 
 ## References
