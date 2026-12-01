@@ -1,5 +1,9 @@
 # Change log
 
+## 30 November 2026: Section 2.3.3 method check
+
+Documentation only. [pb_reviews/PB_233_method_check.md](pb_reviews/PB_233_method_check.md) checks each claim in report Section 2.3.3 against the v2 code on `pb-analysis-v2` and the saved `runs_v2.json`, and gives a corrected LaTeX version. Nothing was changed or re-solved. Known gaps it records: the report's Eqs. 1, 3–5 and 7 are not in the workspace, and the GAMS, CPLEX and Pyomo versions used for v2 were not recorded.
+
 ## 30 November 2026: final-report cleanup
 
 Branch `cleanup/final-report-structure`. The pre-cleanup workspace, including all previously uncommitted work, is preserved in commit `5c682a9` (tag `pre-cleanup-20261130`). [Folder_map.json](Folder_map.json) lists every move, and [06_Archive/archive_index.csv](../06_Archive/archive_index.csv) lists every archived item. No scientific assumption, coefficient, equation or solver setting was changed. See [Progress.md](Progress.md) for validation.

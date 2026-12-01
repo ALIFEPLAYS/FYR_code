@@ -6,6 +6,7 @@ These are dated records of the joint-model PB work. Their text is kept as writte
 |---|---|
 | [PB_analysis_v2_handoff.md](PB_analysis_v2_handoff.md) | **Current reference** for the v2 analysis: model setup, GVA and SQ budgets, Methods A and B, and every saved result |
 | [PB_v2_checks.md](PB_v2_checks.md) | Independent replay and checks of v2. The code is in `05_Joint_MILP/planetary_boundaries/validation/v2_review_20261129`. |
+| [PB_233_method_check.md](PB_233_method_check.md) | Read-only check of report Section 2.3.3 (PB constraint method) against the v2 code, with a corrected LaTeX version |
 | [PB_v2_HGV_and_SQ_investigation.md](PB_v2_HGV_and_SQ_investigation.md), [PB_v2_HGV_SQ_summary.md](PB_v2_HGV_SQ_summary.md) | Investigation of the HGV and Status Quo results |
 | [PB_v3_inventory_corrections.md](PB_v3_inventory_corrections.md), [PB_v4_HGV_recycling_TPE.md](PB_v4_HGV_recycling_TPE.md) | The battery-electric HGV, recycling-residue and TPE corrections. They are **unresolved**, and their code is on the pending branch `pb-v3-hgv-recycling`. |
 
